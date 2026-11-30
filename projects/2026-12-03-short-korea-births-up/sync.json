@@ -1,0 +1,86 @@
+[
+ {
+  "phrase": "number one south",
+  "time": 0.08,
+  "match": 1.0,
+  "heard": "number one south"
+ },
+ {
+  "phrase": "zero point",
+  "time": 2.44,
+  "match": 1.0,
+  "heard": "zero point"
+ },
+ {
+  "phrase": "the lowest of any country",
+  "time": 4.56,
+  "match": 1.0,
+  "heard": "the lowest of any country"
+ },
+ {
+  "phrase": "fifty one point seven million",
+  "time": 8.96,
+  "match": 1.0,
+  "heard": "fifty one point seven million"
+ },
+ {
+  "phrase": "fewer than three children",
+  "time": 11.6,
+  "match": 1.0,
+  "heard": "fewer than three children"
+ },
+ {
+  "phrase": "but here is the twist",
+  "time": 14.44,
+  "match": 1.0,
+  "heard": "but here is the twist"
+ },
+ {
+  "phrase": "in twenty twenty five",
+  "time": 16.16,
+  "match": 1.0,
+  "heard": "in twenty twenty five"
+ },
+ {
+  "phrase": "about zero point eight",
+  "time": 19.32,
+  "match": 1.0,
+  "heard": "about zero point eight"
+ },
+ {
+  "phrase": "two hundred fifty four thousand",
+  "time": 21.12,
+  "match": 1.0,
+  "heard": "two hundred fifty four thousand"
+ },
+ {
+  "phrase": "up sixteen thousand",
+  "time": 25.72,
+  "match": 1.0,
+  "heard": "up sixteen thousand"
+ },
+ {
+  "phrase": "the most since twenty twenty one",
+  "time": 29.4,
+  "match": 1.0,
+  "heard": "the most since twenty twenty one"
+ },
+ {
+  "phrase": "biggest yearly rise",
+  "time": 31.76,
+  "match": 1.0,
+  "heard": "biggest yearly rise"
+ },
+ {
+  "phrase": "one year is not a trend",
+  "time": 34.32,
+  "match": 1.0,
+  "heard": "one year is not a trend"
+ },
+ {
+  "phrase": "but the line moved up",
+  "time": 36.4,
+  "match": 1.0,
+  "heard": "but the line moved up"
+ }
+]
