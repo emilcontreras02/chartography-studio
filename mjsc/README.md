@@ -21,7 +21,7 @@ episodes/<date>-<slug>/
 ## Build steps
 
 1. Research facts (WebSearch), write `script.json` (about 6 to 7 min, 10 to 13 scenes: hook, intro, story beats, "is it true?", listen, outro with CTA and next-episode tease).
-2. `python3 voice.py` (about 4 min) then `python3 music.py`, copy `timing.json music_cue.json` to `rm/src/`, copy `mix.m4a` to `rm/public/`.
+2. (fresh container: `pip install --break-system-packages soundfile` first) `python3 voice.py` (about 4 min) then `python3 music.py`, copy `timing.json music_cue.json` to `rm/src/`, copy `mix.m4a` to `rm/public/`.
 3. Edit the `CUES` dict in `cues.py`, run it until `missing: []`.
 4. Write scenes; `cd rm && npm i` (first time), then check frames: `node render.mjs stills "hook:5,tomb:20"` and look at them.
 5. `node render.mjs scene hook,intro,...` (about 6x realtime on 2 CPUs), then concat:
