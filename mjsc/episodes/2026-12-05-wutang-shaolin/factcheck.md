@@ -1,0 +1,8 @@
+# Fact check: Once Upon a Time in Shaolin (2026-12-05)
+- 31 tracks; one copy; RZA: significant portion to charity; 7.4M forfeiture - NPR 2021-07-27
+- Recorded in secret ~6 years; Staten Island recording, Marrakech production; pressed on 2 CDs 2014, vault in Casablanca; master files deleted; Paddle8; bid accepted May 3 2015, sale completed Aug 26 2015; Dec 9 2015 Bloomberg Businessweek named Shkreli (CEO Turing), $2M; "most expensive work of music ever sold"; no commercial exploitation for 88 years / until 2103; playable at listening parties; Bill Murray heist clause = unfounded rumor; June 9 2024 livestream on X ~5,000; PleasrDAO sued, TRO (Judge Pamela Chen); Aug 27 2024 judge ordered him to surrender copies; MONA waiver - Wikipedia (via Wikiwand)
+- Aug 2017 six-week Brooklyn trial, securities fraud conviction; Sept 2017 tried to sell album online; Mar 2018 7 years + ~$7.4M forfeiture, album forfeited; Jul 27 2021 sale, buyer and price confidential; quote "With today's sale of this one-of-a-kind album, his payment of the forfeiture is now complete." - DOJ EDNY press release
+- hand-carved nickel-silver box, leather-bound manuscript with lyrics, certificate of authenticity - DOJ EDNY
+- Daraprim $13.50 -> $750 per pill; MONA "Namedropping" 15-24 June 2024, twice a day, personalised Wu-Tang PlayStation 1; PleasrDAO reportedly paid US$4m (reported Oct 2021) - RNZ 2024-05-28
+- Private listening event for art collectors in NYC before auction; MONA sessions Jun 15-24 - Stereogum
+- Cilvaringz = Tarik Azzougarh, Dutch Moroccan superfan, inner circle; The Disciple: A Wu-Tang Fable, Sundance 2026, Netflix - Netflix Tudum

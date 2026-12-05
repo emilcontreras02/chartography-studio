@@ -5,10 +5,12 @@ Each outro teases the NEXT episode in this list, so keep the order. When an epis
 When fewer than 4 topics are left, add new ones: pick what competitors' biggest videos and random-scroll virality suggest (mysteries, curses, "oldest/first/banned/most expensive" music stories, Philippines tie-ins work for MJ's audience).
 
 ## Next up
-1. The $2 Million Album Only One Person Could Own: Wu-Tang Clan "Once Upon a Time in Shaolin" (Shkreli, seized, later sold). Verify facts; no song audio.
-2. "Happy Birthday" was copyrighted until 2015/2016. Melody is public domain now, can be played (synth).
-3. The Voyager Golden Record: music sent to aliens in 1977.
-4. The oldest recorded human voice: 1860 phonautograph "Au Clair de la Lune". Use our own synth, not the recording.
+1. "Happy Birthday" was copyrighted until 2015/2016. Melody is public domain now, can be played (synth).
+2. The Voyager Golden Record: music sent to aliens in 1977.
+3. The oldest recorded human voice: 1860 phonautograph "Au Clair de la Lune". Use our own synth, not the recording.
+4. The most expensive musical instrument ever sold (record-price Stradivarius/Guarneri violins): who paid, and why. Verify prices; our own synth only.
+5. "Lupang Hinirang": the Philippine national anthem started as an instrumental march in 1898 and got its words later. Philippines tie-in; 1898 melody is public domain (synth).
+6. Is the "Mozart effect" real? Does classical music make babies smarter? ("is it true" format; public-domain Mozart via synth).
 
 ## Done
 - 2026-11-24 The Oldest Song Ever Found (3,400 Years Old) https://www.youtube.com/watch?v=FnrtMbeA408. Shorts Nov 26 to Nov 29.
@@ -16,3 +18,4 @@ When fewer than 4 topics are left, add new ones: pick what competitors' biggest 
 - 2026-11-30 The Most Mysterious Song on the Internet: 17 Years, Then the Band Had No Idea (7:42, scheduled 10:00 PM). Shorts Dec 3, Dec 4, Dec 5.
 - 2026-12-02 The Town That Couldn't Stop Dancing (So They Hired a Band) — Dancing Plague of 1518 (6:35, scheduled 10:00 PM). Shorts Dec 6, Dec 7, Dec 8.
 - 2026-12-04 Did a Filipino Invent Karaoke? The Man Who Got the Patent (7:11, scheduled 10:00 PM). Shorts Dec 9, Dec 10, Dec 11.
+- 2026-12-05 Only ONE Copy Exists. It Sold for $2 Million. Then the Government Seized It. (Wu-Tang Clan "Once Upon a Time in Shaolin", 6:31, scheduled 10:00 PM). Shorts Dec 12, Dec 13, Dec 14.
