@@ -34,3 +34,9 @@ episodes/<date>-<slug>/
 9. Schedule in Metricool brand 8331796 (MJ Sound Chronicles, youtube): long-form 10:00 PM Asia/Manila, Shorts about 1:00 AM Asia/Manila daily.
 
 Shorts need the source mp4 at the path in `make_shorts.py`; compress Shorts to under ~8 MB (CRF 28) before hosting.
+
+## Gotchas (learned 2026-12-05)
+- Kokoro reads some respellings as letters (e.g. "Shkreh-lee" -> "S-H-kreh-lee"). Check names before voice.py with
+  `ce._kokoro().tokenizer.phonemize("Martin Schkrelly.", "en-us")` and pick a spelling that gives clean phonemes.
+- If ChatGPT's Download button saves nothing to ~/Downloads, capture the image from the browser instead: overlay the image at
+  2048x1152 CSS px with javascript_tool, take 4 `zoom` captures of region [0,0,800,450] at offsets (0|-1024, 0|-576), stitch to 1600x900.
