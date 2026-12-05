@@ -1,0 +1,554 @@
+[
+ {
+  "phrase": "december first twenty",
+  "time": 0.0,
+  "match": 1.0,
+  "heard": "december first twenty"
+ },
+ {
+  "phrase": "puts out a statement",
+  "time": 5.34,
+  "match": 1.0,
+  "heard": "puts out a statement"
+ },
+ {
+  "phrase": "passed away peacefully",
+  "time": 7.94,
+  "match": 1.0,
+  "heard": "passed away peacefully"
+ },
+ {
+  "phrase": "he was ninety six",
+  "time": 9.38,
+  "match": 1.0,
+  "heard": "he was ninety six"
+ },
+ {
+  "phrase": "forbes put his",
+  "time": 11.1,
+  "match": 1.0,
+  "heard": "forbes put his"
+ },
+ {
+  "phrase": "one hundred fifty eight billion",
+  "time": 13.3,
+  "match": 1.0,
+  "heard": "one hundred fifty eight billion"
+ },
+ {
+  "phrase": "seventh richest",
+  "time": 16.47,
+  "match": 1.0,
+  "heard": "seventh richest"
+ },
+ {
+  "phrase": "his house cost",
+  "time": 18.75,
+  "match": 1.0,
+  "heard": "his house cost"
+ },
+ {
+  "phrase": "wait thirty one",
+  "time": 21.67,
+  "match": 1.0,
+  "heard": "wait thirty one"
+ },
+ {
+  "phrase": "bought it in nineteen",
+  "time": 24.07,
+  "match": 1.0,
+  "heard": "bought it in nineteen"
+ },
+ {
+  "phrase": "nearly seventy years",
+  "time": 26.75,
+  "match": 1.0,
+  "heard": "nearly seventy years"
+ },
+ {
+  "phrase": "has to go somewhere",
+  "time": 29.55,
+  "match": 1.0,
+  "heard": "has to go somewhere"
+ },
+ {
+  "phrase": "there is a deadline",
+  "time": 31.11,
+  "match": 1.0,
+  "heard": "there is a deadline"
+ },
+ {
+  "phrase": "december thirty first twenty",
+  "time": 32.65,
+  "match": 1.0,
+  "heard": "december thirty first twenty"
+ },
+ {
+  "phrase": "chapter one the",
+  "time": 35.37,
+  "match": 1.0,
+  "heard": "chapter one the"
+ },
+ {
+  "phrase": "five bedrooms in",
+  "time": 39.13,
+  "match": 1.0,
+  "heard": "five bedrooms in"
+ },
+ {
+  "phrase": "five hundred dollars in nineteen",
+  "time": 42.61,
+  "match": 1.0,
+  "heard": "five hundred dollars in nineteen"
+ },
+ {
+  "phrase": "three hundred twenty nine",
+  "time": 46.01,
+  "match": 1.0,
+  "heard": "three hundred twenty nine"
+ },
+ {
+  "phrase": "five million of those",
+  "time": 51.97,
+  "match": 1.0,
+  "heard": "five million of those"
+ },
+ {
+  "phrase": "breakfast came from",
+  "time": 54.09,
+  "match": 1.0,
+  "heard": "breakfast came from"
+ },
+ {
+  "phrase": "picked the order",
+  "time": 56.25,
+  "match": 1.0,
+  "heard": "picked the order"
+ },
+ {
+  "phrase": "two dollars sixty one",
+  "time": 58.57,
+  "match": 1.0,
+  "heard": "two dollars sixty one"
+ },
+ {
+  "phrase": "two ninety five",
+  "time": 60.13,
+  "match": 1.0,
+  "heard": "two ninety five"
+ },
+ {
+  "phrase": "three seventeen",
+  "time": 61.57,
+  "match": 1.0,
+  "heard": "three seventeen"
+ },
+ {
+  "phrase": "chapter two the",
+  "time": 62.65,
+  "match": 1.0,
+  "heard": "chapter two the"
+ },
+ {
+  "phrase": "started in nineteen forty",
+  "time": 66.1,
+  "match": 1.0,
+  "heard": "started in nineteen forty"
+ },
+ {
+  "phrase": "he was eleven",
+  "time": 68.22,
+  "match": 1.0,
+  "heard": "he was eleven"
+ },
+ {
+  "phrase": "saved one hundred fourteen",
+  "time": 69.9,
+  "match": 1.0,
+  "heard": "saved one hundred fourteen"
+ },
+ {
+  "phrase": "bought three shares",
+  "time": 74.86,
+  "match": 1.0,
+  "heard": "bought three shares"
+ },
+ {
+  "phrase": "thirty eight dollars each",
+  "time": 77.14,
+  "match": 1.0,
+  "heard": "thirty eight dollars each"
+ },
+ {
+  "phrase": "sold when they hit",
+  "time": 79.02,
+  "match": 1.0,
+  "heard": "sold when they hit"
+ },
+ {
+  "phrase": "climb several times",
+  "time": 81.98,
+  "match": 1.0,
+  "heard": "climb several times"
+ },
+ {
+  "phrase": "in nineteen fifty six",
+  "time": 83.74,
+  "match": 1.0,
+  "heard": "in nineteen fifty six"
+ },
+ {
+  "phrase": "seven relatives and",
+  "time": 87.86,
+  "match": 1.0,
+  "heard": "seven relatives and"
+ },
+ {
+  "phrase": "one hundred five thousand",
+  "time": 89.9,
+  "match": 1.0,
+  "heard": "one hundred five thousand"
+ },
+ {
+  "phrase": "buffett put in one",
+  "time": 91.98,
+  "match": 1.0,
+  "heard": "buffett put in one"
+ },
+ {
+  "phrase": "if this already surprised",
+  "time": 94.3,
+  "match": 1.0,
+  "heard": "if this already surprised"
+ },
+ {
+  "phrase": "next part gets bigger",
+  "time": 97.5,
+  "match": 1.0,
+  "heard": "next part gets bigger"
+ },
+ {
+  "phrase": "chapter three the",
+  "time": 99.3,
+  "match": 1.0,
+  "heard": "chapter three the"
+ },
+ {
+  "phrase": "in nineteen sixty two",
+  "time": 101.86,
+  "match": 1.0,
+  "heard": "in nineteen sixty two"
+ },
+ {
+  "phrase": "in nineteen sixty five",
+  "time": 107.18,
+  "match": 1.0,
+  "heard": "in nineteen sixty five"
+ },
+ {
+  "phrase": "struggling new england",
+  "time": 110.86,
+  "match": 1.0,
+  "heard": "struggling new england"
+ },
+ {
+  "phrase": "grew about twenty",
+  "time": 114.78,
+  "match": 1.0,
+  "heard": "grew about twenty"
+ },
+ {
+  "phrase": "in twenty twenty four it",
+  "time": 116.72,
+  "match": 1.0,
+  "heard": "in twenty twenty four it"
+ },
+ {
+  "phrase": "one point two",
+  "time": 124.92,
+  "match": 1.0,
+  "heard": "one point two"
+ },
+ {
+  "phrase": "if your grandpa",
+  "time": 126.36,
+  "match": 1.0,
+  "heard": "if your grandpa"
+ },
+ {
+  "phrase": "six hundred ninety seven million",
+  "time": 133.64,
+  "match": 1.0,
+  "heard": "six hundred ninety seven million"
+ },
+ {
+  "phrase": "same ten thousand",
+  "time": 138.2,
+  "match": 1.0,
+  "heard": "same ten thousand"
+ },
+ {
+  "phrase": "dividends about five million",
+  "time": 141.0,
+  "match": 1.0,
+  "heard": "dividends about five million"
+ },
+ {
+  "phrase": "nineteen point seven",
+  "time": 143.48,
+  "match": 1.0,
+  "heard": "nineteen point seven"
+ },
+ {
+  "phrase": "against ten point five",
+  "time": 145.84,
+  "match": 1.0,
+  "heard": "against ten point five"
+ },
+ {
+  "phrase": "for sixty one years",
+  "time": 147.4,
+  "match": 1.0,
+  "heard": "for sixty one years"
+ },
+ {
+  "phrase": "one small gap",
+  "time": 149.03,
+  "match": 1.0,
+  "heard": "one small gap"
+ },
+ {
+  "phrase": "one hundred thirty eight times",
+  "time": 153.19,
+  "match": 1.0,
+  "heard": "one hundred thirty eight times"
+ },
+ {
+  "phrase": "past returns",
+  "time": 155.84,
+  "match": 1.0,
+  "heard": "past returns"
+ },
+ {
+  "phrase": "what compounding did",
+  "time": 159.28,
+  "match": 1.0,
+  "heard": "what compounding did"
+ },
+ {
+  "phrase": "chapter four the",
+  "time": 162.24,
+  "match": 1.0,
+  "heard": "chapter four the"
+ },
+ {
+  "phrase": "where does it go",
+  "time": 165.94,
+  "match": 1.0,
+  "heard": "where does it go"
+ },
+ {
+  "phrase": "one last gift",
+  "time": 167.86,
+  "match": 1.0,
+  "heard": "one last gift"
+ },
+ {
+  "phrase": "one hundred eighty two thousand",
+  "time": 170.54,
+  "match": 1.0,
+  "heard": "one hundred eighty two thousand"
+ },
+ {
+  "phrase": "one thousand one hundred sixty two",
+  "time": 174.78,
+  "match": 1.0,
+  "heard": "one thousand one hundred sixty two"
+ },
+ {
+  "phrase": "more than one hundred sixty billion",
+  "time": 179.38,
+  "match": 1.0,
+  "heard": "more than one hundred sixty billion"
+ },
+ {
+  "phrase": "four family foundations",
+  "time": 183.6,
+  "match": 1.0,
+  "heard": "four family foundations"
+ },
+ {
+  "phrase": "susan thompson",
+  "time": 185.6,
+  "match": 1.0,
+  "heard": "susan thompson"
+ },
+ {
+  "phrase": "three foundations run",
+  "time": 188.16,
+  "match": 1.0,
+  "heard": "three foundations run"
+ },
+ {
+  "phrase": "susie howard and peter",
+  "time": 190.64,
+  "match": 1.0,
+  "heard": "susie howard and peter"
+ },
+ {
+  "phrase": "have to get there",
+  "time": 193.48,
+  "match": 1.0,
+  "heard": "have to get there"
+ },
+ {
+  "phrase": "by december thirty first",
+  "time": 195.76,
+  "match": 1.0,
+  "heard": "by december thirty first"
+ },
+ {
+  "phrase": "his children are seventy",
+  "time": 198.56,
+  "match": 1.0,
+  "heard": "his children are seventy"
+ },
+ {
+  "phrase": "he wrote it himself",
+  "time": 202.72,
+  "match": 1.0,
+  "heard": "he wrote it himself"
+ },
+ {
+  "phrase": "above normal retirement",
+  "time": 205.72,
+  "match": 1.0,
+  "heard": "above normal retirement"
+ },
+ {
+  "phrase": "money moved evenly",
+  "time": 208.04,
+  "match": 1.0,
+  "heard": "money moved evenly"
+ },
+ {
+  "phrase": "roughly twenty billion",
+  "time": 209.8,
+  "match": 1.0,
+  "heard": "roughly twenty billion"
+ },
+ {
+  "phrase": "that is our math",
+  "time": 213.32,
+  "match": 1.0,
+  "heard": "that is our math"
+ },
+ {
+  "phrase": "and the gate foundation",
+  "time": 214.44,
+  "match": 1.0,
+  "heard": "and the gate foundation"
+ },
+ {
+  "phrase": "it gets nothing",
+  "time": 216.04,
+  "match": 1.0,
+  "heard": "it gets nothing"
+ },
+ {
+  "phrase": "gates foundation has no money",
+  "time": 220.68,
+  "match": 1.0,
+  "heard": "gates foundation has no money"
+ },
+ {
+  "phrase": "signed the giving pledge",
+  "time": 225.64,
+  "match": 1.0,
+  "heard": "signed the giving pledge"
+ },
+ {
+  "phrase": "ninety nine per cent of his",
+  "time": 227.6,
+  "match": 1.0,
+  "heard": "ninety nine per cent of his"
+ },
+ {
+  "phrase": "more than sixty billion",
+  "time": 231.16,
+  "match": 1.0,
+  "heard": "more than sixty billion"
+ },
+ {
+  "phrase": "his son howard",
+  "time": 234.62,
+  "match": 1.0,
+  "heard": "his son howard"
+ },
+ {
+  "phrase": "gregg abel",
+  "time": 236.7,
+  "match": 1.0,
+  "heard": "gregg abel"
+ },
+ {
+  "phrase": "a fortune of about",
+  "time": 240.86,
+  "match": 1.0,
+  "heard": "a fortune of about"
+ },
+ {
+  "phrase": "a thirty one thousand dollar house",
+  "time": 244.86,
+  "match": 1.0,
+  "heard": "a thirty one thousand dollar house"
+ },
+ {
+  "phrase": "three dollar breakfast",
+  "time": 247.58,
+  "match": 1.0,
+  "heard": "three dollar breakfast"
+ },
+ {
+  "phrase": "promised away long",
+  "time": 250.48,
+  "match": 1.0,
+  "heard": "promised away long"
+ },
+ {
+  "phrase": "three siblings",
+  "time": 252.96,
+  "match": 1.0,
+  "heard": "three siblings"
+ },
+ {
+  "phrase": "which buffet lesson",
+  "time": 258.4,
+  "match": 1.0,
+  "heard": "which buffet lesson"
+ },
+ {
+  "phrase": "tell us in the",
+  "time": 261.04,
+  "match": 1.0,
+  "heard": "tell us in the"
+ },
+ {
+  "phrase": "follow the money",
+  "time": 262.36,
+  "match": 1.0,
+  "heard": "follow the money"
+ },
+ {
+  "phrase": "subscribe for a new",
+  "time": 263.36,
+  "match": 1.0,
+  "heard": "subscribe for a new"
+ },
+ {
+  "phrase": "see you next",
+  "time": 266.85,
+  "match": 1.0,
+  "heard": "see you next"
+ }
+]
