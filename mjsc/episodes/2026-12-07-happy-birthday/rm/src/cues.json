@@ -1,0 +1,149 @@
+{
+"hook": {
+"sung": 0.84,
+"parties": 3.04,
+"claimed": 7.84,
+"giant": 9.88,
+"bill": 16.72,
+"fought": 19.62,
+"stick": 21.18,
+"who": 23.66,
+"judge": 25.78,
+"hear": 28.1
+},
+"intro": {
+"name": 2.52,
+"tag": 4.6
+},
+"sisters": {
+"start": 0.6,
+"ky": 1.68,
+"mildred": 4.48,
+"patty": 7.16,
+"melody": 11.24,
+"words": 12.48,
+"tested": 14.8,
+"y1893": 17.48,
+"book": 20.48,
+"not": 23.8,
+"gm": 26.4
+},
+"words": {
+"where": 0.6,
+"nobody": 2.76,
+"y1911": 5.6,
+"book": 9.76,
+"noauthor": 11.96,
+"y1920": 14.88,
+"same": 18.12,
+"spread": 20.4
+},
+"broadway": {
+"show": 0.76,
+"y1933": 3.48,
+"cheer": 7.28,
+"scene": 10.0,
+"y1934": 12.44,
+"jessica": 15.04,
+"sued": 16.76,
+"gm": 18.36,
+"fox": 21.23,
+"temple": 23.27,
+"money": 26.99
+},
+"copyright": {
+"y1935": 0.6,
+"summy": 2.04,
+"reg": 4.24,
+"paper": 7.96,
+"arr": 9.28,
+"piano": 10.6,
+"fortune": 15.56,
+"y1988": 18.33,
+"warner": 19.09,
+"birch": 21.21,
+"price": 23.25
+},
+"money": {
+"meter": 0.76,
+"movie": 2.92,
+"tv": 5.0,
+"two": 9.92,
+"james": 13.64,
+"restaurants": 20.56,
+"own": 21.4,
+"royal": 23.16,
+"law": 27.56,
+"y2030": 31.72
+},
+"lawsuit": {
+"y2013": 1.16,
+"nelson": 4.08,
+"doc": 5.32,
+"cost": 9.72,
+"sued": 12.36,
+"others": 14.12,
+"marya": 16.05,
+"f455": 19.54,
+"album": 22.66
+},
+"ruling": {
+"date": 0.64,
+"king": 3.48,
+"pages": 5.6,
+"reg": 9.32,
+"piano": 10.84,
+"face": 13.04,
+"evidence": 16.04,
+"conclusion": 23.08,
+"novalid": 24.68
+},
+"settle": {
+"settled": 1.0,
+"june": 2.04,
+"drop": 7.0,
+"refund": 8.32,
+"fourteen": 8.84,
+"lawyer": 13.0,
+"victory": 14.36,
+"pd": 18.4
+},
+"truth": {
+"q": 0.8,
+"party": 5.24,
+"no": 7.72,
+"fees": 8.84,
+"melody": 14.76,
+"y1949": 20.25,
+"words": 21.65,
+"what": 23.97,
+"kinder": 25.57,
+"valuable": 29.45,
+"everyone": 32.21
+},
+"listen": {
+"here": 0.6,
+"synth": 2.76,
+"hill": 4.8,
+"y1893": 7.24,
+"norec": 10.36
+},
+"outro": {
+"sisters": 0.6,
+"kinder": 1.8,
+"y1935": 3.32,
+"money": 5.76,
+"said": 7.88,
+"what": 10.28,
+"paid": 14.16,
+"everyone": 15.8,
+"comments": 18.8,
+"sub": 22.4,
+"next": 25.84,
+"golden": 27.72,
+"space": 29.72,
+"finds": 32.4,
+"mj": 35.85,
+"end": 38.17
+}
+}

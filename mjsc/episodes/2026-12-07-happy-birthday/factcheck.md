@@ -1,0 +1,11 @@
+# Fact check: Happy Birthday copyright (2026-12-07) - script gate passed before voice.py
+- Warner/Chappell reportedly as much as $2M a year; ~$14M refund; Judge George H. King ruled Sept 2015 copyright invalid; plaintiffs' attorney Mark Rifkin: "huge, huge victory for artists and the public around the world" - Fortune 2016-06-27
+- Jennifer Nelson billed $1,500, sued 2013; Rupa Marya told $455 for live album; June 2016 order approving settlement, song public domain; Warner bought the company in 1988 for reported $25M - NBC Los Angeles
+- 1893 Song Stories for the Kindergarten incl. Good Morning; Mildred melody, Patty lyrics; 1911 first publication of full Happy Birthday lyrics in a book for elementary teachers, no author; 1934 Jessica Hill sued producers of As Thousands Cheer (first performed 1933) over the Good Morning melody; 1935 Clayton F. Summy Co. registration E51990 "arrangement as easy piano solo, with text"; melody PD since 1949 (Warner concedes); Sept 22 2015 43-page memorandum: E51990 did not on its face cover lyrics; no credible evidence Hill sisters transferred lyrics; 2013 challenge, $1,500 license - WIPO Magazine (Loomis, 2016)
+- Mildred 1859-1916 pianist and songwriter; Patty 1868-1946 kindergarten teacher/reformer; Patty tested the song on her kindergarten students in Louisville; variations in several 1920s songbooks; 2016 settlement put song in public domain - Smithsonian Magazine
+- 1933 Irving Berlin revue As Thousands Cheer birthday scene; 1934 Fox paid to use tune in Shirley Temple's Baby Take a Bow; 1988 Birch Tree Group -> Warner ~$25M; copyright extension -> could hold until no sooner than 2030 - TIME
+- Restaurants write their own birthday songs to avoid royalties; performing commercially required payment - Fortune 2015-09-23
+- Birch Tree Group; Hoop Dreams (Steve James) paid $5,000; "highest-earning single song" (~$2M/yr) - Euronews 2023-10-13
+- "about eighty years": 1935 registration to 2016 settlement = 81 years (arithmetic)
+- Melody played = Mildred Hill 1893 tune (PD); our own numpy synth, labelled "our recreation". No lyrics sung or shown beyond the title.
+- Names checked: Mildred Hill, Patty Smith Hill, Jessica Hill, Clayton F. Summy, Birch Tree Group, Jennifer Nelson, Rupa Marya, George H. King, Steve James, Irving Berlin, Shirley Temple.
