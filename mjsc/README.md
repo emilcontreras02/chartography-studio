@@ -40,3 +40,5 @@ Shorts need the source mp4 at the path in `make_shorts.py`; compress Shorts to u
   `ce._kokoro().tokenizer.phonemize("Martin Schkrelly.", "en-us")` and pick a spelling that gives clean phonemes.
 - If ChatGPT's Download button saves nothing to ~/Downloads, capture the image from the browser instead: overlay the image at
   2048x1152 CSS px with javascript_tool, take 4 `zoom` captures of region [0,0,800,450] at offsets (0|-1024, 0|-576), stitch to 1600x900.
+- (2026-12-07) If no Mac folder is connected (device_bash says "No folders are connected"), skip the Download button and use the
+  zoom-capture fallback above: the zoom images land as files in the session's tool-results folder, stitch them with PIL.
