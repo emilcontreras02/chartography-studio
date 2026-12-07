@@ -1,0 +1,116 @@
+[
+ {
+  "phrase": "if your grandpa",
+  "time": 0.0,
+  "match": 1.0,
+  "heard": "if your grandpa"
+ },
+ {
+  "phrase": "ten thousand dollars",
+  "time": 1.1,
+  "match": 1.0,
+  "heard": "ten thousand dollars"
+ },
+ {
+  "phrase": "nineteen sixty four",
+  "time": 4.3,
+  "match": 1.0,
+  "heard": "nineteen sixty four"
+ },
+ {
+  "phrase": "six hundred ninety seven million",
+  "time": 7.1,
+  "match": 1.0,
+  "heard": "six hundred ninety seven million"
+ },
+ {
+  "phrase": "december first close",
+  "time": 9.78,
+  "match": 1.0,
+  "heard": "december first close"
+ },
+ {
+  "phrase": "the same ten thousand",
+  "time": 11.42,
+  "match": 1.0,
+  "heard": "the same ten thousand"
+ },
+ {
+  "phrase": "sn p five hundred",
+  "time": 12.98,
+  "match": 1.0,
+  "heard": "sn p five hundred"
+ },
+ {
+  "phrase": "with dividends",
+  "time": 14.22,
+  "match": 1.0,
+  "heard": "with dividends"
+ },
+ {
+  "phrase": "about five million",
+  "time": 15.38,
+  "match": 1.0,
+  "heard": "about five million"
+ },
+ {
+  "phrase": "nineteen point seven",
+  "time": 16.94,
+  "match": 1.0,
+  "heard": "nineteen point seven"
+ },
+ {
+  "phrase": "ten point five",
+  "time": 19.74,
+  "match": 1.0,
+  "heard": "ten point five"
+ },
+ {
+  "phrase": "sixty one years",
+  "time": 21.14,
+  "match": 1.0,
+  "heard": "sixty one years"
+ },
+ {
+  "phrase": "one small gap",
+  "time": 22.49,
+  "match": 1.0,
+  "heard": "one small gap"
+ },
+ {
+  "phrase": "every year",
+  "time": 24.13,
+  "match": 1.0,
+  "heard": "every year"
+ },
+ {
+  "phrase": "at the end about",
+  "time": 25.29,
+  "match": 1.0,
+  "heard": "at the end about"
+ },
+ {
+  "phrase": "one hundred thirty eight",
+  "time": 26.65,
+  "match": 1.0,
+  "heard": "one hundred thirty eight"
+ },
+ {
+  "phrase": "past returns",
+  "time": 29.29,
+  "match": 1.0,
+  "heard": "past returns"
+ },
+ {
+  "phrase": "compounding did",
+  "time": 33.02,
+  "match": 1.0,
+  "heard": "compounding did"
+ },
+ {
+  "phrase": "one man's company",
+  "time": 34.42,
+  "match": 1.0,
+  "heard": "one man's company"
+ }
+]
