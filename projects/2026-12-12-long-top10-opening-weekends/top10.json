@@ -1,0 +1,18 @@
+{
+ "title": ["THE 10 BIGGEST OPENING WEEKENDS EVER", "first 3 days · US + Canada · nominal dollars, not adjusted for inflation"],
+ "valueLabel": "3-day domestic opening (US + Canada)",
+ "items": [
+  {"rank": 10, "name": "Black Panther", "year": 2018, "value": 202003951, "label": "$202.0M", "note": "clears $200M by about $2M", "seg": 3, "cue": "two hundred two million"},
+  {"rank": 9, "name": "The Avengers", "year": 2012, "value": 207438708, "label": "$207.4M", "note": "the oldest film on the list", "seg": 4, "cue": "two hundred seven million"},
+  {"rank": 8, "name": "Jurassic World", "year": 2015, "value": 208806270, "label": "$208.8M", "note": "about $1.4M more than #9", "seg": 5, "cue": "two hundred eight point"},
+  {"rank": 7, "name": "Deadpool & Wolverine", "year": 2024, "value": 211435291, "label": "$211.4M", "note": "1 of 3 films here from the 2020s", "seg": 6, "cue": "two hundred eleven million"},
+  {"rank": 6, "name": "Star Wars: The Last Jedi", "year": 2017, "value": 220009584, "label": "$220.0M", "note": "", "seg": 7, "cue": "two hundred twenty million"},
+  {"rank": 5, "name": "Star Wars: The Force Awakens", "year": 2015, "value": 247966675, "label": "$248.0M", "note": "about $28M more than its sequel (#6)", "seg": 8, "cue": "two hundred forty eight"},
+  {"rank": 4, "name": "Avengers: Infinity War", "year": 2018, "value": 257698183, "label": "about $258M", "note": "", "seg": 11, "cue": "about two hundred fifty eight"},
+  {"rank": 3, "name": "Spider-Man: No Way Home", "year": 2021, "value": 260138569, "label": "$260.1M", "note": "still the biggest December opening ever", "seg": 12, "cue": "hundred sixty million only"},
+  {"rank": 2, "name": "Avengers: Endgame", "year": 2019, "value": 357115007, "label": "$357.1M", "note": "almost $97M more than #3", "seg": 13, "cue": "three hundred fifty seven"},
+  {"rank": 1, "name": "Spider-Man: Brand New Day", "year": 2026, "value": 360091572, "label": "$360.1M", "note": "weekend ending Aug 2, 2026", "seg": 14, "cue": "by sunday three hundred sixty"}
+ ],
+ "source": "Source: Box Office Mojo via Wikipedia, 'List of highest-grossing openings for films' (checked Dec 9, 2026) · domestic 3-day openings, nominal $",
+ "cta": {"question": "What will Avengers: Doomsday open to?", "next": "Next Tuesday: the 10 public companies holding the most bitcoin"}
+}
