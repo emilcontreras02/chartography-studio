@@ -1,0 +1,128 @@
+[
+ {
+  "phrase": "three hundred sixty million",
+  "time": 2.17,
+  "match": 1.0,
+  "heard": "three hundred sixty million"
+ },
+ {
+  "phrase": "in three days",
+  "time": 5.93,
+  "match": 1.0,
+  "heard": "in three days"
+ },
+ {
+  "phrase": "that is the biggest",
+  "time": 7.53,
+  "match": 1.0,
+  "heard": "that is the biggest"
+ },
+ {
+  "phrase": "it won by",
+  "time": 10.55,
+  "match": 1.0,
+  "heard": "it won by"
+ },
+ {
+  "phrase": "three million dollars",
+  "time": 11.87,
+  "match": 1.0,
+  "heard": "three million dollars"
+ },
+ {
+  "phrase": "it started on thursday",
+  "time": 13.43,
+  "match": 1.0,
+  "heard": "it started on thursday"
+ },
+ {
+  "phrase": "seventy two million",
+  "time": 15.2,
+  "match": 1.0,
+  "heard": "seventy two million"
+ },
+ {
+  "phrase": "a record",
+  "time": 18.35,
+  "match": 1.0,
+  "heard": "a record"
+ },
+ {
+  "phrase": "opening day",
+  "time": 19.55,
+  "match": 1.0,
+  "heard": "opening day"
+ },
+ {
+  "phrase": "one hundred sixty nine",
+  "time": 22.04,
+  "match": 1.0,
+  "heard": "one hundred sixty nine"
+ },
+ {
+  "phrase": "another record",
+  "time": 24.55,
+  "match": 1.0,
+  "heard": "another record"
+ },
+ {
+  "phrase": "by sunday",
+  "time": 25.99,
+  "match": 1.0,
+  "heard": "by sunday"
+ },
+ {
+  "phrase": "three hundred sixty million",
+  "time": 27.31,
+  "match": 1.0,
+  "heard": "three hundred sixty million"
+ },
+ {
+  "phrase": "it beat",
+  "time": 29.99,
+  "match": 1.0,
+  "heard": "it beat"
+ },
+ {
+  "phrase": "three million",
+  "time": 31.59,
+  "match": 1.0,
+  "heard": "three million"
+ },
+ {
+  "phrase": "less than one per cent",
+  "time": 32.51,
+  "match": 1.0,
+  "heard": "less than one per cent"
+ },
+ {
+  "phrase": "less than one per cent",
+  "time": 34.07,
+  "match": 1.0,
+  "heard": "less than one per cent"
+ },
+ {
+  "phrase": "after seven years",
+  "time": 35.91,
+  "match": 1.0,
+  "heard": "after seven years"
+ },
+ {
+  "phrase": "photo finish",
+  "time": 37.91,
+  "match": 1.0,
+  "heard": "photo finish"
+ },
+ {
+  "phrase": "and next week end",
+  "time": 39.27,
+  "match": 1.0,
+  "heard": "and next week end"
+ },
+ {
+  "phrase": "already be gone",
+  "time": 41.21,
+  "match": 1.0,
+  "heard": "already be gone"
+ }
+]
