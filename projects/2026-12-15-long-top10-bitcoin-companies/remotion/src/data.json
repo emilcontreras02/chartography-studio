@@ -1,0 +1,105 @@
+{
+ "title": [
+  "THE 10 PUBLIC COMPANIES HOLDING THE MOST BITCOIN",
+  "ranked by coins held \u00b7 BitcoinTreasuries.net \u00b7 as of Dec 9, 2026"
+ ],
+ "valueLabel": "bitcoin held",
+ "price": 48060,
+ "source": "Source: BitcoinTreasuries.net (public companies, opened Dec 9, 2026) \u00b7 values at $48,060 per BTC \u00b7 not investment advice",
+ "items": [
+  {
+   "rank": 10,
+   "name": "CleanSpark",
+   "tag": "bitcoin miner \u00b7 US",
+   "btc": 13530,
+   "label": "about $650M",
+   "seg": 4,
+   "cue": "thirteen thousand five hundred thirty"
+  },
+  {
+   "rank": 9,
+   "name": "Trump Media & Technology Group",
+   "tag": "Truth Social's parent \u00b7 US",
+   "btc": 15649,
+   "label": "about $752M",
+   "seg": 5,
+   "cue": "fifteen thousand six hundred forty nine"
+  },
+  {
+   "rank": 8,
+   "name": "Coinbase",
+   "tag": "crypto exchange \u00b7 US",
+   "btc": 18000,
+   "label": "about $865M",
+   "seg": 6,
+   "cue": "eighteen thousand coins"
+  },
+  {
+   "rank": 7,
+   "name": "SpaceX",
+   "tag": "rocket company \u00b7 US",
+   "btc": 18712,
+   "label": "about $899M",
+   "seg": 7,
+   "cue": "eighteen thousand seven hundred twelve"
+  },
+  {
+   "rank": 6,
+   "name": "MARA Holdings",
+   "tag": "bitcoin miner \u00b7 US",
+   "btc": 20415,
+   "label": "about $981M",
+   "seg": 8,
+   "cue": "twenty thousand four hundred fifteen"
+  },
+  {
+   "rank": 5,
+   "name": "Bullish",
+   "tag": "crypto exchange",
+   "btc": 22000,
+   "label": "about $1.06B",
+   "seg": 9,
+   "cue": "twenty two thousand bit"
+  },
+  {
+   "rank": 4,
+   "name": "Metaplanet",
+   "tag": "Japan",
+   "btc": 44000,
+   "label": "about $2.12B",
+   "seg": 12,
+   "cue": "forty four thousand bit"
+  },
+  {
+   "rank": 3,
+   "name": "Twenty One Capital",
+   "tag": "US",
+   "btc": 44035,
+   "label": "about $2.12B",
+   "seg": 13,
+   "cue": "forty four thousand and thirty five"
+  },
+  {
+   "rank": 2,
+   "name": "Strive",
+   "tag": "US",
+   "btc": 44210,
+   "label": "about $2.13B",
+   "seg": 14,
+   "cue": "forty four thousand two hundred ten"
+  },
+  {
+   "rank": 1,
+   "name": "Strategy",
+   "tag": "formerly MicroStrategy \u00b7 US",
+   "btc": 853000,
+   "label": "about $41.0B",
+   "seg": 16,
+   "cue": "eight hundred fifty three thousand"
+  }
+ ],
+ "cta": {
+  "question": "Would you hold a company that holds bitcoin?",
+  "next": "A new money story every Tuesday and Saturday"
+ }
+}
