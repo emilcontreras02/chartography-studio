@@ -1,0 +1,104 @@
+[
+ {
+  "phrase": "elon musks two companies",
+  "time": 0.0,
+  "match": 1.0,
+  "heard": "elon musks two companies"
+ },
+ {
+  "phrase": "thirty thousand",
+  "time": 2.18,
+  "match": 1.0,
+  "heard": "thirty thousand"
+ },
+ {
+  "phrase": "still above what they paid",
+  "time": 4.58,
+  "match": 1.0,
+  "heard": "still above what they paid"
+ },
+ {
+  "phrase": "number seven paid about",
+  "time": 7.22,
+  "match": 1.0,
+  "heard": "number seven paid about"
+ },
+ {
+  "phrase": "thirty five thousand three hundred",
+  "time": 8.86,
+  "match": 1.0,
+  "heard": "thirty five thousand three hundred"
+ },
+ {
+  "phrase": "sits just outside",
+  "time": 12.8,
+  "match": 1.0,
+  "heard": "sits just outside"
+ },
+ {
+  "phrase": "at number eleven",
+  "time": 14.8,
+  "match": 1.0,
+  "heard": "at number eleven"
+ },
+ {
+  "phrase": "eleven thousand five hundred nine",
+  "time": 16.4,
+  "match": 1.0,
+  "heard": "eleven thousand five hundred nine"
+ },
+ {
+  "phrase": "it paid about thirty three",
+  "time": 19.12,
+  "match": 1.0,
+  "heard": "it paid about thirty three"
+ },
+ {
+  "phrase": "at forty eight thousand dollars",
+  "time": 22.72,
+  "match": 1.0,
+  "heard": "at forty eight thousand dollars"
+ },
+ {
+  "phrase": "is about thirty six per cent up",
+  "time": 25.32,
+  "match": 1.0,
+  "heard": "is about thirty six per cent up"
+ },
+ {
+  "phrase": "is about forty three per cent up",
+  "time": 27.88,
+  "match": 1.0,
+  "heard": "is about forty three per cent up"
+ },
+ {
+  "phrase": "metaplanet paid about",
+  "time": 29.96,
+  "match": 1.0,
+  "heard": "metaplanet paid about"
+ },
+ {
+  "phrase": "is about forty six per cent down",
+  "time": 34.4,
+  "match": 1.0,
+  "heard": "is about forty six per cent down"
+ },
+ {
+  "phrase": "same coin same price",
+  "time": 36.76,
+  "match": 1.0,
+  "heard": "same coin same price"
+ },
+ {
+  "phrase": "the difference was",
+  "time": 39.04,
+  "match": 1.0,
+  "heard": "the difference was"
+ },
+ {
+  "phrase": "when they bought",
+  "time": 40.0,
+  "match": 1.0,
+  "heard": "when they bought"
+ }
+]
