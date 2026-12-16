@@ -1,0 +1,18 @@
+{
+ "title": ["THE 10 MOST EXPENSIVE GIFTS IN THE 12 DAYS OF CHRISTMAS", "ranked by PNC's 2026 Christmas Price Index · traditional prices · released Dec 1, 2026"],
+ "valueLabel": "2026 price",
+ "source": "Source: PNC Christmas Price Index 2026 (traditional prices), via PR Newswire, Dec 1, 2026",
+ "items": [
+  {"rank": 10, "name": "A Partridge in a Pear Tree", "day": 1, "qty": 1, "unit": "partridge + tree", "price": "$430.18", "v": 430.18, "chg": "+2.4%", "seg": 4, "cue": "four hundred thirty dollars"},
+  {"rank": 9, "name": "Four Calling Birds", "day": 4, "qty": 4, "unit": "birds", "price": "$599.96", "v": 599.96, "chg": "unchanged", "seg": 5, "cue": "five hundred ninety nine"},
+  {"rank": 8, "name": "Two Turtle Doves", "day": 2, "qty": 2, "unit": "doves", "price": "$750.00", "v": 750, "chg": "unchanged", "seg": 6, "cue": "seven hundred fifty"},
+  {"rank": 7, "name": "Six Geese-a-Laying", "day": 6, "qty": 6, "unit": "geese", "price": "$930.00", "v": 930, "chg": "unchanged", "seg": 7, "cue": "nine hundred thirty"},
+  {"rank": 6, "name": "Five Gold Rings", "day": 5, "qty": 5, "unit": "rings", "price": "$1,649.90", "v": 1649.9, "chg": "unchanged", "seg": 8, "cue": "six hundred forty nine"},
+  {"rank": 5, "name": "Eleven Pipers Piping", "day": 11, "qty": 11, "unit": "pipers", "price": "$4,076.10", "v": 4076.1, "chg": "+7.3%", "seg": 11, "cue": "four thousand seventy six"},
+  {"rank": 4, "name": "Twelve Drummers Drumming", "day": 12, "qty": 12, "unit": "drummers", "price": "$4,450.00", "v": 4450, "chg": "+8.4%", "seg": 12, "cue": "four hundred fifty dollars"},
+  {"rank": 3, "name": "Nine Ladies Dancing", "day": 9, "qty": 9, "unit": "ladies", "price": "$9,193.44", "v": 9193.44, "chg": "+3.8%", "seg": 14, "cue": "one hundred ninety three"},
+  {"rank": 2, "name": "Seven Swans-a-Swimming", "day": 7, "qty": 7, "unit": "swans", "price": "$13,387.50", "v": 13387.5, "chg": "+2.0%", "seg": 15, "cue": "three hundred eighty seven"},
+  {"rank": 1, "name": "Ten Lords-a-Leaping", "day": 10, "qty": 10, "unit": "lords", "price": "$17,000.00", "v": 17000, "chg": "+1.0%", "seg": 16, "cue": "seventeen thousand dollars"}
+ ],
+ "cta": {"question": "Which gift would you actually want?", "next": "A new money story every Tuesday and Saturday"}
+}
