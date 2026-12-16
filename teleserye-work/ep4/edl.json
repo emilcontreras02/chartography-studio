@@ -1,0 +1,567 @@
+[
+ {
+  "id": "c01",
+  "key": "ep4_c01",
+  "cut": 6.0,
+  "line": "Nasa bahay ako. Maraming lalaki rito ang may ganyang damit.",
+  "speaker": "Temyong",
+  "scene": 1,
+  "opener": true,
+  "end": false
+ },
+ {
+  "id": "c02",
+  "key": "ep4_c02",
+  "cut": 6.28,
+  "line": "Pero kapareho talaga ng suot mo 'yang punit na tela, Temyong.",
+  "speaker": "Aling Cora",
+  "scene": 1,
+  "opener": false,
+  "end": false,
+  "s0": 1.68
+ },
+ {
+  "id": "c04",
+  "key": "ep4_c04",
+  "cut": 8.1,
+  "line": "Hindi ako gaganti. Pero hindi rin ako mananahimik.",
+  "speaker": "Dante",
+  "scene": 1,
+  "opener": false,
+  "end": false,
+  "s0": 2.9
+ },
+ {
+  "id": "c06",
+  "key": "ep4_c06_t2",
+  "cut": 7.3,
+  "line": "Wala akong kinalaman diyan. Hindi ko sisirain ang hanapbuhay mo.",
+  "speaker": "Temyong",
+  "scene": 1,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c07",
+  "key": "ep4_c07",
+  "cut": 6.6,
+  "line": "Ewan ko, Dante. Ilang taon mo kaming binigo.",
+  "speaker": "Aling Cora",
+  "scene": 1,
+  "opener": false,
+  "end": false,
+  "sents": [
+   [
+    1.63,
+    2.35
+   ],
+   [
+    3.7,
+    4.7
+   ]
+  ]
+ },
+ {
+  "id": "c08",
+  "key": "ep4_c08",
+  "cut": 6.55,
+  "line": "Aayusin ko ulit 'to. Hindi dito matatapos ang lahat.",
+  "speaker": "Dante",
+  "scene": 1,
+  "opener": false,
+  "end": true,
+  "sents": [
+   [
+    1.6,
+    2.6
+   ],
+   [
+    3.95,
+    5.4
+   ]
+  ]
+ },
+ {
+  "id": "c09",
+  "key": "ep4_c09",
+  "cut": 6.0,
+  "line": "",
+  "speaker": "SILENT",
+  "scene": 2,
+  "opener": true,
+  "end": false,
+  "s0": 3.0
+ },
+ {
+  "id": "c10",
+  "key": "ep4_c10",
+  "cut": 8.1,
+  "line": "Ito 'yung bag na inihanda ko noong gusto na kitang iwan.",
+  "speaker": "Liza",
+  "scene": 2,
+  "opener": false,
+  "end": false,
+  "s0": 1.68
+ },
+ {
+  "id": "c11",
+  "key": "ep4_c11",
+  "cut": 8.1,
+  "line": "Handa kong isuko ang kariton, basta maging payapa lang tayo.",
+  "speaker": "Dante",
+  "scene": 2,
+  "opener": false,
+  "end": false,
+  "s0": 1.08
+ },
+ {
+  "id": "c12",
+  "key": "ep4_c12",
+  "cut": 6.6,
+  "line": "Hindi mo kailangang isuko ang pangarap mo, Dante.",
+  "speaker": "Liza",
+  "scene": 2,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c13",
+  "key": "ep4_c13",
+  "cut": 5.5,
+  "line": "Akala ko, aalis ka na talaga.",
+  "speaker": "Dante",
+  "scene": 2,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c14",
+  "key": "ep4_c14",
+  "cut": 7.68,
+  "line": "Hindi na. Dito lang ako. Sabay nating itatayo ulit.",
+  "speaker": "Liza",
+  "scene": 2,
+  "opener": false,
+  "end": true,
+  "sents": [
+   [
+    2.5,
+    3.1
+   ],
+   [
+    3.4,
+    4.3
+   ],
+   [
+    5.14,
+    6.6
+   ]
+  ],
+  "s0": 1.3
+ },
+ {
+  "id": "c15",
+  "key": "ep4_c15_t4",
+  "cut": 8.2,
+  "line": "Dante! May nakita ako noong gabing nasunog ang kariton mo.",
+  "speaker": "Nardo",
+  "scene": 3,
+  "opener": true,
+  "end": false,
+  "blur": [
+   [
+    0,
+    0,
+    1000,
+    170
+   ]
+  ],
+  "s0": 2.4
+ },
+ {
+  "id": "c16",
+  "key": "ep4_c16",
+  "cut": 5.8,
+  "line": "Ano'ng nakita mo, Nardo? Sabihin mo.",
+  "speaker": "Dante",
+  "scene": 3,
+  "opener": false,
+  "end": false,
+  "blur": [
+   [
+    0,
+    0,
+    1000,
+    170
+   ]
+  ],
+  "s0": 2.68
+ },
+ {
+  "id": "c17",
+  "key": "ep4_c17",
+  "cut": 6.4,
+  "line": "May binatilyong tumakbo, tumakbo palabas ng likod-bahay ninyo.",
+  "speaker": "Nardo",
+  "scene": 3,
+  "opener": false,
+  "end": false,
+  "blur": [
+   [
+    0,
+    0,
+    1000,
+    170
+   ]
+  ]
+ },
+ {
+  "id": "c18",
+  "key": "ep4_c18",
+  "cut": 8.2,
+  "line": "Binatilyo? Payat ba? Parang si Jun-Jun, 'yung pamangkin ni Temyong.",
+  "speaker": "Boyet",
+  "scene": 3,
+  "opener": false,
+  "end": false,
+  "blur": [
+   [
+    0,
+    0,
+    1000,
+    170
+   ]
+  ],
+  "sents": [
+   [
+    1.55,
+    2.3
+   ],
+   [
+    3.38,
+    4.3
+   ],
+   [
+    4.52,
+    6.65
+   ]
+  ]
+ },
+ {
+  "id": "c19",
+  "key": "ep4_c19",
+  "cut": 7.7,
+  "line": "Hindi ko nakita ang mukha. Pero punit ang manggas ng damit niya.",
+  "speaker": "Nardo",
+  "scene": 3,
+  "opener": false,
+  "end": false,
+  "blur": [
+   [
+    0,
+    0,
+    1000,
+    170
+   ]
+  ],
+  "sents": [
+   [
+    1.58,
+    3.3
+   ],
+   [
+    3.9,
+    5.9
+   ]
+  ]
+ },
+ {
+  "id": "c20",
+  "key": "ep4_c20",
+  "cut": 6.38,
+  "line": "Kakausapin ko siya. Nang mahinahon, walang gulo.",
+  "speaker": "Dante",
+  "scene": 3,
+  "opener": false,
+  "end": true,
+  "blur": [
+   [
+    0,
+    0,
+    1000,
+    170
+   ]
+  ],
+  "wmclone": 110
+ },
+ {
+  "id": "c21",
+  "key": "ep4_c21_t2",
+  "cut": 8.1,
+  "line": "Jun-Jun, sandali lang. May itatanong lang ako sa 'yo.",
+  "speaker": "Dante",
+  "scene": 4,
+  "opener": true,
+  "end": false,
+  "s0": 2.9,
+  "sents": [
+   [
+    3.7,
+    5.49
+   ],
+   [
+    5.49,
+    7.04
+   ]
+  ]
+ },
+ {
+  "id": "c22",
+  "key": "ep4_c22_t2",
+  "cut": 6.8,
+  "line": "Bakit punit ang manggas ng damit mo?",
+  "speaker": "Dante",
+  "scene": 4,
+  "opener": false,
+  "end": false,
+  "s0": 2.68,
+  "sents": [
+   [
+    3.32,
+    5.3
+   ]
+  ]
+ },
+ {
+  "id": "c23",
+  "key": "ep4_c23_t2",
+  "cut": 6.9,
+  "line": "Wala po 'to, Kuya Dante. Sumabit lang po.",
+  "speaker": "Jun-Jun",
+  "scene": 4,
+  "opener": false,
+  "end": false,
+  "sents": [
+   [
+    1.5,
+    2.4
+   ],
+   [
+    4.45,
+    5.69
+   ]
+  ]
+ },
+ {
+  "id": "c24",
+  "key": "ep4_c24_t3",
+  "cut": 6,
+  "line": "Jun-Jun, tingnan mo ako. Bakit ka nanginginig?",
+  "speaker": "Temyong",
+  "scene": 4,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c25",
+  "key": "ep4_c25",
+  "cut": 7.1,
+  "line": "Ako po ang nagtanggal ng piyesa. Gusto ko lang pong makatulong kay Tito.",
+  "speaker": "Jun-Jun",
+  "scene": 4,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c26",
+  "key": "ep4_c26_t2",
+  "cut": 8,
+  "line": "Natumba po ang gasera ko sa dilim. Tumakbo po ako sa takot.",
+  "speaker": "Jun-Jun",
+  "scene": 4,
+  "opener": false,
+  "end": false,
+  "sents": [
+   [
+    1.65,
+    3.5
+   ],
+   [
+    5.14,
+    6.84
+   ]
+  ]
+ },
+ {
+  "id": "c27",
+  "key": "ep4_c27",
+  "cut": 6.9,
+  "line": "Hindi ko alam na ginawa mo 'yan. Bakit hindi mo sinabi sa akin?",
+  "speaker": "Temyong",
+  "scene": 4,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c28",
+  "key": "ep4_c28",
+  "cut": 8.2,
+  "line": "Bata pa siya. Ayokong masira ang buhay niya dahil lang sa kariton.",
+  "speaker": "Dante",
+  "scene": 4,
+  "opener": false,
+  "end": false,
+  "sents": [
+   [
+    1.85,
+    2.7
+   ],
+   [
+    3.6,
+    6.4
+   ]
+  ]
+ },
+ {
+  "id": "c29",
+  "key": "ep4_c29",
+  "cut": 7.0,
+  "line": "Dante, patawarin mo kami. Hindi ko akalaing aabot sa ganito.",
+  "speaker": "Temyong",
+  "scene": 4,
+  "opener": false,
+  "end": true
+ },
+ {
+  "id": "c31",
+  "key": "ep4_c31",
+  "cut": 5.95,
+  "line": "Kuya Dante, dala po namin",
+  "speaker": "Jun-Jun",
+  "scene": 5,
+  "opener": true,
+  "end": false,
+  "s0": 2.48,
+  "sents": [
+   [
+    4.3,
+    5.95
+   ]
+  ]
+ },
+ {
+  "id": "c31b",
+  "key": "ep4_c31",
+  "cut": 8.1,
+  "line": "ang dalawang gulong ni Tito.",
+  "speaker": "Jun-Jun",
+  "scene": 5,
+  "opener": false,
+  "end": false,
+  "s0": 5.95,
+  "sents": [
+   [
+    5.95,
+    6.8
+   ]
+  ],
+  "crop": 1.8,
+  "cx": 1.0,
+  "cy": 0.35
+ },
+ {
+  "id": "c34",
+  "key": "ep4_c34",
+  "cut": 8,
+  "line": "Magpahinga muna kayo. Ako na ang bahala sa merienda ninyo.",
+  "speaker": "Aling Cora",
+  "scene": 5,
+  "opener": false,
+  "end": false,
+  "s0": 2.38
+ },
+ {
+  "id": "c35",
+  "key": "ep4_c35",
+  "cut": 8.8,
+  "line": "Nagkamali ako sa paghusga sa 'yo, Dante. Pasensya ka na.",
+  "speaker": "Aling Cora",
+  "scene": 5,
+  "opener": false,
+  "end": true
+ },
+ {
+  "id": "c36",
+  "key": "ep4_c36",
+  "cut": 6,
+  "line": "Dante, ang haba na naman ng pila natin!",
+  "speaker": "Boyet",
+  "scene": 6,
+  "opener": true,
+  "end": false,
+  "s0": 1.2
+ },
+ {
+  "id": "c37",
+  "key": "ep4_c37",
+  "cut": 6.6,
+  "line": "Dito na po ang susunod. Salamat sa paghihintay ninyo.",
+  "speaker": "Liza",
+  "scene": 6,
+  "opener": false,
+  "end": false
+ },
+ {
+  "id": "c38",
+  "key": "ep4_c38",
+  "cut": 7.2,
+  "line": "Dante! Bukas, sabay na tayong magbukas, ha?",
+  "speaker": "Temyong",
+  "scene": 6,
+  "opener": true,
+  "end": false,
+  "s0": 1.4
+ },
+ {
+  "id": "c39",
+  "key": "ep4_c39_t2",
+  "cut": 8.4,
+  "line": "Mas masarap pala kapag magkakasama tayo.",
+  "speaker": "Dante",
+  "scene": 6,
+  "opener": false,
+  "end": true,
+  "s0": 3.7
+ },
+ {
+  "id": "c40",
+  "key": "ep4_c40_t2",
+  "cut": 3.0,
+  "line": "",
+  "speaker": "SILENT",
+  "scene": 7,
+  "opener": true,
+  "end": false
+ },
+ {
+  "id": "c41",
+  "key": "ep4_c41_t2",
+  "cut": 8.4,
+  "line": "Parang ibang tao ka na talaga ngayon, Dante.",
+  "speaker": "Liza",
+  "scene": 7,
+  "opener": false,
+  "end": false,
+  "s0": 3.58
+ },
+ {
+  "id": "c42",
+  "key": "ep4_c42",
+  "cut": 7.6,
+  "line": "Iba na nga ako, Liza. Ito ang buhay na pipiliin ko araw-araw.",
+  "speaker": "Dante",
+  "scene": 7,
+  "opener": false,
+  "end": true
+ }
+]
