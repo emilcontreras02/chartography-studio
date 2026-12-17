@@ -11,6 +11,8 @@ ALPHA = np.load('wm_alpha.npy') if os.path.exists('wm_alpha.npy') else None   # 
 WM_XY = (840, 1680)
 WMASK = cv2.dilate((ALPHA > 0.03).astype(np.uint8) * 255, np.ones((7, 7), np.uint8)) if ALPHA is not None else None
 ONLY = sys.argv[1:]
+HITS = {'c01', 'c08', 'c21', 'c25', 'c28', 'c35', 'c42'}
+TENSE = {'c22', 'c23', 'c24'}
 
 def sh(cmd):
     r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
@@ -176,20 +178,39 @@ for c, st in zip(edl, starts):
         tt += dd
 open('subs.ass', 'w').write(sty + '\n'.join(ev) + '\n')
 
-# ---- music pad (Am F C G), ducked under dialogue
-n = int(total * SR); tt_ = np.arange(n) / SR
-chords = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [130.81, 164.81, 196.0], [196.0, 246.94, 293.66]]
-pad = np.zeros(n, np.float32)
-for k in range(int(total // 4) + 1):
-    i0 = int(k * 4 * SR); i1 = min(n, int((k + 1) * 4 * SR) + SR // 2)
-    if i0 >= n: break
-    seg = tt_[i0:i1] - k * 4
-    env = np.minimum(1, seg / 0.8) * np.minimum(1, np.maximum(0, (4.5 - seg) / 0.8))
-    for f in chords[k % 4]:
-        pad[i0:i1] += (np.sin(2 * np.pi * f * tt_[i0:i1]) + 0.3 * np.sin(2 * np.pi * f * 2 * tt_[i0:i1])) * env
-pad /= np.abs(pad).max() + 1e-9
-pad *= 0.042
-pad[-int(3 * SR):] *= np.linspace(1, 0, int(3 * SR))
+# ---- drama sound design (no music bed): whooshes on scene changes, low hits on key beats
+n = int(total * SR); pad = np.zeros(n, np.float32); rng = np.random.default_rng(7)
+def put(t, sig):
+    i0 = int(t * SR); i1 = min(n, i0 + len(sig))
+    if 0 <= i0 < n: pad[i0:i1] += sig[:i1 - i0]
+def whoosh(d=0.7):
+    m = int(d * SR); x = rng.standard_normal(m).astype(np.float32)
+    k = np.linspace(0, 1, m); env = np.sin(np.pi * k) ** 2
+    y = np.zeros(m, np.float32); a = 0.0
+    for i in range(m):  # one-pole low-pass sweeping up
+        c = 0.02 + 0.25 * k[i]; a += c * (x[i] - a); y[i] = a
+    return (y / (np.abs(y).max() + 1e-9) * env * 0.55).astype(np.float32)
+def hit(d=1.6, f0=55):
+    m = int(d * SR); tt = np.arange(m) / SR
+    body = np.sin(2 * np.pi * (f0 * tt + 18 * (1 - np.exp(-tt * 9)) / 9)) * np.exp(-tt * 2.2)
+    cl = rng.standard_normal(m) * np.exp(-tt * 45) * 0.5
+    return ((body + cl) * 0.9).astype(np.float32)
+def tense(d, f=46):
+    m = int(d * SR); tt = np.arange(m) / SR
+    pulse = (np.sin(2 * np.pi * f * tt) * np.exp(-(tt % 0.75) * 7)) * np.minimum(1, tt / 1.5) * np.minimum(1, (d - tt) / 0.6)
+    return (pulse * 0.35).astype(np.float32)
+W8 = whoosh()
+for c, stt in zip(edl, starts):
+    if c['opener'] and stt > 1: put(max(0, stt - 0.35), W8)
+for c, stt in zip(edl, starts):
+    if c['id'] in HITS:
+        s0 = c.get('s0', 0 if c['opener'] else 2 / FPS); sp = ana[c['id']]['spans']
+        t0 = (sp[0][0] - s0) if sp else 0.2
+        put(stt + max(0, t0 - 0.15), hit())
+    if c['id'] in TENSE:
+        put(stt, tense(c['_dur']))
+pad[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR))
+pad *= 0.32
 np.stack([pad, pad], 1).astype(np.float32).tofile('pad.raw')
 sh(f"ffmpeg -v error -y -i joined.mov -f f32le -ar {SR} -ac 2 -i pad.raw -filter_complex "
    f"\"[1:a]lowpass=f=1800[p];[0:a]asplit=2[d][sc];[p][sc]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[pd];"
