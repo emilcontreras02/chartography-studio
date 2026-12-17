@@ -1,0 +1,254 @@
+[
+ {
+  "id": "c01",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Bakit ako? Hindi mo naman ako kilala."
+ },
+ {
+  "id": "c02",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Kailangan ko rin ng pamilyang makakasama ngayong Pasko."
+ },
+ {
+  "id": "c03",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Pero wala ka bang ibang puwedeng lapitan?"
+ },
+ {
+  "id": "c04",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Wala akong hihingin sa 'yo. Hindi kita sasaktan."
+ },
+ {
+  "id": "c05",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Isang kondisyon. Hanggang Noche Buena lang ang kasunduan natin."
+ },
+ {
+  "id": "c06",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Sang-ayon ako. Ikaw ang masusunod."
+ },
+ {
+  "id": "c07",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Sige. Pero huwag mong pagsisisihan ito."
+ },
+ {
+  "id": "c08",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Salamat, Isay."
+ },
+ {
+  "id": "c09",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Hindi ko akalaing dito magsisimula ang lahat."
+ },
+ {
+  "id": "c10",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Minsan, ang pinakamagandang simula ay hindi inaasahan."
+ },
+ {
+  "id": "c11",
+  "scene": 2,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c12",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Handa ka na ba sa susunod nating gagawin?"
+ },
+ {
+  "id": "c13",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Kung kasama kita, handa ako."
+ },
+ {
+  "id": "c14",
+  "scene": 2,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c15",
+  "scene": 3,
+  "speaker": "Ate Linda",
+  "line": "Isay, anak, siguraduhin mong ito talaga ang gusto mo."
+ },
+ {
+  "id": "c16",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Opo, Ate. Paninindigan ko ang desisyon ko."
+ },
+ {
+  "id": "c17",
+  "scene": 3,
+  "speaker": "Mang Boy",
+  "line": "Ely, alagaan mo si Isay. Mabuting bata 'yan."
+ },
+ {
+  "id": "c18",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Pangako po. Hindi ko sasayangin ang tiwala niya."
+ },
+ {
+  "id": "c19",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c20",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c21",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "So... kasal na talaga tayo?"
+ },
+ {
+  "id": "c22",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Oo, misis. Maligayang Pasko."
+ },
+ {
+  "id": "c23",
+  "scene": 4,
+  "speaker": "Mang Boy",
+  "line": "Sandali lang, Ely. Tingnan natin ang tunay mong mukha."
+ },
+ {
+  "id": "c24",
+  "scene": 4,
+  "speaker": "Ely",
+  "line": "Maikli lang po. Huwag lang gagalawin ang peklat."
+ },
+ {
+  "id": "c25",
+  "scene": 4,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c26",
+  "scene": 4,
+  "speaker": "Clarisse",
+  "line": "Sandali... ikaw ba talaga 'yan, Ely?"
+ },
+ {
+  "id": "c27",
+  "scene": 4,
+  "speaker": "Ate Linda",
+  "line": "Susmaryosep! Ang guwapo mo pala, iho!"
+ },
+ {
+  "id": "c28",
+  "scene": 4,
+  "speaker": "Ely",
+  "line": "Ganito lang talaga ako kapag maayos ang buhok."
+ },
+ {
+  "id": "c29",
+  "scene": 4,
+  "speaker": "Clarisse",
+  "line": "Hindi ko alam kung saan ako titingin ngayon."
+ },
+ {
+  "id": "c30",
+  "scene": 4,
+  "speaker": "Mang Boy",
+  "line": "Bagay sa 'yo, iho. Ingatan mo ang bagong ayos."
+ },
+ {
+  "id": "c31",
+  "scene": 5,
+  "speaker": "Clarisse",
+  "line": "Hindi ko alam kung paano kita ipakikilala sa pamilya ko."
+ },
+ {
+  "id": "c32",
+  "scene": 6,
+  "speaker": "Nanay Cora",
+  "line": "Isay! Anak! Sa wakas, nakauwi ka rin!"
+ },
+ {
+  "id": "c33",
+  "scene": 6,
+  "speaker": "Clarisse",
+  "line": "Nay, may gusto po akong ipakilala sa inyo."
+ },
+ {
+  "id": "c34",
+  "scene": 6,
+  "speaker": "Nanay Cora",
+  "line": "Sandali... siya ba ang asawa mong sinasabi mo?"
+ },
+ {
+  "id": "c35",
+  "scene": 6,
+  "speaker": "Clarisse",
+  "line": "Opo, Nay. Asawa ko po si Ely."
+ },
+ {
+  "id": "c36",
+  "scene": 6,
+  "speaker": "Ely",
+  "line": "Magandang gabi po. Salamat sa pagtanggap sa akin."
+ },
+ {
+  "id": "c37",
+  "scene": 6,
+  "speaker": "Nanay Cora",
+  "line": "Halika muna. Marami pa tayong kailangang pag-usapan."
+ },
+ {
+  "id": "c38",
+  "scene": 6,
+  "speaker": "a relative (the aunt in the floral blouse)",
+  "line": "Siya raw ang napangasawa ni Isay? Pulubi daw 'yan."
+ },
+ {
+  "id": "c39",
+  "scene": 7,
+  "speaker": "Trixie",
+  "line": "Uy, Isay! Ito na ba 'yung napulot mo sa simbahan?"
+ },
+ {
+  "id": "c40",
+  "scene": 7,
+  "speaker": "Carlo",
+  "line": "Sa Christmas Day, ang CEO mismo ng Saavedra Group ang magpo-promote sa akin!"
+ },
+ {
+  "id": "c41",
+  "scene": 7,
+  "speaker": "Carlo",
+  "line": "Makikita n'yo kung sino ang may future."
+ },
+ {
+  "id": "c42",
+  "scene": 7,
+  "speaker": "SILENT",
+  "line": ""
+ }
+]

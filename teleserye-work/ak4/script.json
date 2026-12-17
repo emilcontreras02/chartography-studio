@@ -1,0 +1,254 @@
+[
+ {
+  "id": "c01",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Ngayong araw, magsisimula na ang pinakamagandang yugto ng career ko!"
+ },
+ {
+  "id": "c02",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Babe, bagay na bagay sa 'yo ang bagong posisyon!"
+ },
+ {
+  "id": "c03",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Hintayin n'yo lang. Ako na ang susunod na lider dito."
+ },
+ {
+  "id": "c04",
+  "scene": 1,
+  "speaker": "the host (the emcee in the gold dress)",
+  "line": "Ladies and gentlemen, salubungin natin ang CEO ng Saavedra Group!"
+ },
+ {
+  "id": "c05",
+  "scene": 1,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c06",
+  "scene": 1,
+  "speaker": "Mr. Teddy Lim",
+  "line": "Sir Elias, handa na po ang lahat."
+ },
+ {
+  "id": "c07",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Sandali... siya ba ang CEO?"
+ },
+ {
+  "id": "c08",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Carlo, bakit parang kilala mo siya?"
+ },
+ {
+  "id": "c09",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Magandang araw sa inyong lahat."
+ },
+ {
+  "id": "c10",
+  "scene": 1,
+  "speaker": "Mr. Teddy Lim",
+  "line": "Mga panauhin, ipakikilala ko po si Mr. Elias Saavedra."
+ },
+ {
+  "id": "c11",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Sir Elias... magandang araw po!"
+ },
+ {
+  "id": "c12",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Mr. Dizon. Matagal na rin tayong hindi nagkikita."
+ },
+ {
+  "id": "c13",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Sir, excited na po akong simulan ang bagong responsibilidad."
+ },
+ {
+  "id": "c14",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "May desisyon akong kailangang ipaalam sa lahat ngayong araw."
+ },
+ {
+  "id": "c15",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Hindi matutuloy ang promotion ni Mr. Dizon."
+ },
+ {
+  "id": "c16",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Sir, may nagawa po ba akong mali?"
+ },
+ {
+  "id": "c17",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Ang lider, marunong rumespeto, hindi manghiya ng kapwa."
+ },
+ {
+  "id": "c18",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Sir, isang pagkakamali lang po iyon. Puwede pa bang ayusin?"
+ },
+ {
+  "id": "c19",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Ang paggalang ay hindi lang para sa mga taong may posisyon."
+ },
+ {
+  "id": "c20",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Sir Elias, congratulations po! Ang galing ninyo talaga!"
+ },
+ {
+  "id": "c21",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Sana po, magkaroon tayo ng pagkakataong magkakilala."
+ },
+ {
+  "id": "c22",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Salamat, Miss Montemayor. Excuse me, may aasikasuhin pa ako."
+ },
+ {
+  "id": "c23",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Carlo... parang hindi niya ako kilala."
+ },
+ {
+  "id": "c24",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Bakit hindi mo sinabi sa akin ang totoo, Ely?"
+ },
+ {
+  "id": "c25",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Isay, sandali! Pakinggan mo naman ako."
+ },
+ {
+  "id": "c26",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Bakit mo itinago sa akin ang pagkatao mo?"
+ },
+ {
+  "id": "c27",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Gusto ko lang makita kung may magmamahal sa akin kahit wala ako. Ikaw lang."
+ },
+ {
+  "id": "c28",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Kaya pala... gusto mong mahalin kita bilang ikaw lang."
+ },
+ {
+  "id": "c29",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Hindi ko alam kung paano sasabihin nang hindi ka mawawala."
+ },
+ {
+  "id": "c30",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Nasaktan ako. Pero mahal kita, Ely."
+ },
+ {
+  "id": "c31",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Patawarin mo ako. Maaari ba kitang ligawan ulit?"
+ },
+ {
+  "id": "c32",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Hindi mo na kailangang magsimula sa ligaw. Nandito na ako."
+ },
+ {
+  "id": "c33",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Isay, pakasalan mo ako ulit. Ngayon, sa simbahan naman."
+ },
+ {
+  "id": "c34",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Oo, Ely. Sa pagkakataong ito, buong puso kong oo."
+ },
+ {
+  "id": "c35",
+  "scene": 2,
+  "speaker": "Ely",
+  "line": "Salamat, misis. Panghabambuhay na kitang pipiliin."
+ },
+ {
+  "id": "c36",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Ngayon, wala nang sikreto sa pagitan nating dalawa."
+ },
+ {
+  "id": "c37",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Ikaw ang pinakamagandang nangyari sa buhay ko, Isay."
+ },
+ {
+  "id": "c38",
+  "scene": 3,
+  "speaker": "Nanay Cora",
+  "line": "Salamat, Diyos ko. Napakasaya ko para sa anak ko."
+ },
+ {
+  "id": "c39",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Isay, tatanggapin mo ba akong makasama habang-buhay?"
+ },
+ {
+  "id": "c40",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Oo. Sa hirap, ginhawa, at bawat Paskong darating."
+ },
+ {
+  "id": "c41",
+  "scene": 3,
+  "speaker": "the priest",
+  "line": "Maaari na ninyong simulan ang inyong bagong buhay bilang mag-asawa."
+ },
+ {
+  "id": "c42",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ }
+]

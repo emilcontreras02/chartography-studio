@@ -1,0 +1,254 @@
+[
+ {
+  "id": "c01",
+  "scene": 1,
+  "speaker": "Nanay Cora",
+  "line": "Halika na kayo! Handa na ang ating Noche Buena!"
+ },
+ {
+  "id": "c02",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Tita, tingnan mo naman ang suot kong regalo ni Carlo!"
+ },
+ {
+  "id": "c03",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "May espesyal din po akong regalo para sa inyo, Nay Cora."
+ },
+ {
+  "id": "c04",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Para po sa inyo. Sana magustuhan ninyo."
+ },
+ {
+  "id": "c05",
+  "scene": 1,
+  "speaker": "Nanay Cora",
+  "line": "Ay, Carlo! Napakaganda naman nito! Maraming salamat, anak!"
+ },
+ {
+  "id": "c06",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Tita, bagay na bagay sa inyo! Ang classy talaga!"
+ },
+ {
+  "id": "c07",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Deserve n'yo po ang pinakamagandang bagay, Nay Cora."
+ },
+ {
+  "id": "c08",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Nay, may maliit din kaming regalo para sa inyo."
+ },
+ {
+  "id": "c09",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Ako po ang gumawa nito. Sana magustuhan ninyo."
+ },
+ {
+  "id": "c10",
+  "scene": 1,
+  "speaker": "Nanay Cora",
+  "line": "Ikaw mismo ang gumawa nito, Ely?"
+ },
+ {
+  "id": "c11",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Opo. Naalala ko po ang mga parol noong bata ako."
+ },
+ {
+  "id": "c12",
+  "scene": 1,
+  "speaker": "Nanay Cora",
+  "line": "Ang ganda... parang may kuwento ang bawat detalye."
+ },
+ {
+  "id": "c13",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Pinaglaanan niya talaga ng oras para sa inyo, Nay."
+ },
+ {
+  "id": "c14",
+  "scene": 1,
+  "speaker": "Nanay Cora",
+  "line": "Salamat, anak. Matagal nang walang gumawa nito para sa akin."
+ },
+ {
+  "id": "c15",
+  "scene": 1,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c16",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Parol lang? Akala ko ba may espesyal kang regalo?"
+ },
+ {
+  "id": "c17",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Baka sa pinagpulutan lang niya nakuha ang materyales!"
+ },
+ {
+  "id": "c18",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Hindi po kailangang mahal ang regalo para maging espesyal."
+ },
+ {
+  "id": "c19",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Madaling sabihin 'yan kapag wala kang kayang ibigay."
+ },
+ {
+  "id": "c20",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Tama na, Carlo. Hindi mo kailangang maliitin ang asawa ko."
+ },
+ {
+  "id": "c21",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Asawa mo? Isay, seryoso ka ba sa lalaking 'yan?"
+ },
+ {
+  "id": "c22",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Mas mayaman siya sa puso kaysa sa 'yo."
+ },
+ {
+  "id": "c23",
+  "scene": 1,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c24",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Sige. Pasko naman. Pero huwag mong sabihing hindi kita binalaan."
+ },
+ {
+  "id": "c25",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Isay, huwag kang magpadala sa awa. Hindi pag-ibig 'yan."
+ },
+ {
+  "id": "c26",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Hindi mo alam ang pinagdaanan namin. Huwag kang manghusga."
+ },
+ {
+  "id": "c27",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Salamat, Isay. Hindi ko makakalimutan ang ginawa mo."
+ },
+ {
+  "id": "c28",
+  "scene": 1,
+  "speaker": "Nanay Cora",
+  "line": "Tama na muna. Pasko ngayon. Kumain na tayong lahat."
+ },
+ {
+  "id": "c29",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Halika, Ely. Dito ka sa tabi ko."
+ },
+ {
+  "id": "c30",
+  "scene": 1,
+  "speaker": "Ely",
+  "line": "Mas masaya pala ang Pasko kapag may tumatanggap sa 'yo."
+ },
+ {
+  "id": "c31",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Tahimik na rin. Nakakapagod ang gabing ito."
+ },
+ {
+  "id": "c32",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Pasensya na kung napahiya ka dahil sa akin."
+ },
+ {
+  "id": "c33",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Hindi ako napahiya. Masaya akong ipinagtanggol kita."
+ },
+ {
+  "id": "c34",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Bakit mo ako ipinagtanggol kahit halos hindi mo ako kilala?"
+ },
+ {
+  "id": "c35",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Kasi... parang unti-unti na kitang nagugustuhan."
+ },
+ {
+  "id": "c36",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Isay, may kailangan kang malaman tungkol sa akin..."
+ },
+ {
+  "id": "c37",
+  "scene": 3,
+  "speaker": "Nanay Cora",
+  "line": "Isay! Anak, halika muna rito!"
+ },
+ {
+  "id": "c38",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Sandali lang, Ely. Balikan natin ang usapan mamaya."
+ },
+ {
+  "id": "c39",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Hindi ko na puwedeng ipagpaliban pa."
+ },
+ {
+  "id": "c40",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c41",
+  "scene": 4,
+  "speaker": "Mr. Teddy Lim",
+  "line": "Magandang umaga po, Sir Elias."
+ },
+ {
+  "id": "c42",
+  "scene": 5,
+  "speaker": "SILENT",
+  "line": ""
+ }
+]
