@@ -1,0 +1,86 @@
+[
+ {
+  "phrase": "true love bought",
+  "time": 0.26,
+  "match": 1.0,
+  "heard": "true love bought"
+ },
+ {
+  "phrase": "every single gift",
+  "time": 1.34,
+  "match": 1.0,
+  "heard": "every single gift"
+ },
+ {
+  "phrase": "three hundred sixty four",
+  "time": 4.42,
+  "match": 1.0,
+  "heard": "three hundred sixty four"
+ },
+ {
+  "phrase": "the bill this year",
+  "time": 6.43,
+  "match": 1.0,
+  "heard": "the bill this year"
+ },
+ {
+  "phrase": "two hundred twenty three thousand",
+  "time": 7.87,
+  "match": 1.0,
+  "heard": "two hundred twenty three thousand"
+ },
+ {
+  "phrase": "seventy six cents",
+  "time": 11.31,
+  "match": 1.0,
+  "heard": "seventy six cents"
+ },
+ {
+  "phrase": "the gifts repeat",
+  "time": 12.71,
+  "match": 1.0,
+  "heard": "the gifts repeat"
+ },
+ {
+  "phrase": "partridge arrives twelve times",
+  "time": 14.43,
+  "match": 1.0,
+  "heard": "partridge arrives twelve times"
+ },
+ {
+  "phrase": "lords arrive three times",
+  "time": 16.71,
+  "match": 1.0,
+  "heard": "lords arrive three times"
+ },
+ {
+  "phrase": "that bill is up",
+  "time": 18.51,
+  "match": 1.0,
+  "heard": "that bill is up"
+ },
+ {
+  "phrase": "two point one",
+  "time": 19.51,
+  "match": 1.0,
+  "heard": "two point one"
+ },
+ {
+  "phrase": "from last year",
+  "time": 20.75,
+  "match": 1.0,
+  "heard": "from last year"
+ },
+ {
+  "phrase": "most of us would",
+  "time": 21.79,
+  "match": 1.0,
+  "heard": "most of us would"
+ },
+ {
+  "phrase": "take the cash",
+  "time": 23.1,
+  "match": 1.0,
+  "heard": "take the cash"
+ }
+]
