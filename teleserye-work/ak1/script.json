@@ -1,0 +1,254 @@
+[
+ {
+  "id": "c01",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Ngayong gabi, gusto kong ipakilala ang babaeng tunay kong mahal!"
+ },
+ {
+  "id": "c02",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Para sa 'yo 'yan, Carlo. Ako mismo ang gumawa."
+ },
+ {
+  "id": "c03",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Trixie, halika rito. Ikaw ang gusto kong makasama."
+ },
+ {
+  "id": "c04",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Finally, hindi na natin kailangang magtago, babe."
+ },
+ {
+  "id": "c05",
+  "scene": 1,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c06",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Carlo... ano'ng ibig sabihin nito?"
+ },
+ {
+  "id": "c07",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Tapos na tayo, Isay. Huwag ka nang mag-eksena."
+ },
+ {
+  "id": "c08",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Palagi kang nasa feeding program. Hindi ka na bagay sa mundo ko."
+ },
+ {
+  "id": "c09",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Pinsan, hindi lahat nadadaan sa pagiging mabait."
+ },
+ {
+  "id": "c10",
+  "scene": 1,
+  "speaker": "Carlo",
+  "line": "Ayan na naman ang scarf mo. Parang charity work lang."
+ },
+ {
+  "id": "c11",
+  "scene": 1,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c12",
+  "scene": 1,
+  "speaker": "Trixie",
+  "line": "Ay, Isay. Baka gusto mong pulutin. Gawa mo 'yan, eh."
+ },
+ {
+  "id": "c13",
+  "scene": 1,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c14",
+  "scene": 1,
+  "speaker": "Clarisse",
+  "line": "Hindi ko deserve 'to..."
+ },
+ {
+  "id": "c15",
+  "scene": 2,
+  "speaker": "Clarisse",
+  "line": "Pitong taon... gano'n lang pala kadaling itapon."
+ },
+ {
+  "id": "c16",
+  "scene": 2,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c17",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Mukhang mabigat ang gabi mo."
+ },
+ {
+  "id": "c18",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Hindi naman halata, 'no?"
+ },
+ {
+  "id": "c19",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c20",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Hati tayo. Mainit pa."
+ },
+ {
+  "id": "c21",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Sa 'yo na lang. Baka gutom ka rin."
+ },
+ {
+  "id": "c22",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Mas masarap kapag may kasalo."
+ },
+ {
+  "id": "c23",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Iniwan ako ng taong akala ko makakasama ko habang-buhay."
+ },
+ {
+  "id": "c24",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Minsan, ang pag-alis nila ang simula ng paglaya mo."
+ },
+ {
+  "id": "c25",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Parang ang dali mong magsalita. Naranasan mo na ba?"
+ },
+ {
+  "id": "c26",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Oo. Dati, akala ko nasa akin na ang lahat."
+ },
+ {
+  "id": "c27",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Tapos, nawala lahat?"
+ },
+ {
+  "id": "c28",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Hindi lahat ng nawawala, kailangang habulin."
+ },
+ {
+  "id": "c29",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Ang lalim mo naman magsalita para sa isang estranghero."
+ },
+ {
+  "id": "c30",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Estranghero lang ako ngayong gabi. Siguro."
+ },
+ {
+  "id": "c31",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c32",
+  "scene": 4,
+  "speaker": "Nanay Cora",
+  "line": "Anak! Excited na kami sa Noche Buena! Darating na si Carlo, 'di ba?"
+ },
+ {
+  "id": "c33",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Opo, Nay. Kumusta po kayo diyan?"
+ },
+ {
+  "id": "c34",
+  "scene": 4,
+  "speaker": "Nanay Cora",
+  "line": "Sabi ni Trixie, ipakikilala na raw natin siya sa buong angkan!"
+ },
+ {
+  "id": "c35",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Nay, may sasabihin po sana ako..."
+ },
+ {
+  "id": "c36",
+  "scene": 4,
+  "speaker": "Nanay Cora",
+  "line": "Ano 'yon, anak? May problema ba?"
+ },
+ {
+  "id": "c37",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Nay... may asawa na po ako."
+ },
+ {
+  "id": "c38",
+  "scene": 4,
+  "speaker": "Nanay Cora",
+  "line": "Ha?! Anak, ano'ng sinabi mo? May asawa ka na?!"
+ },
+ {
+  "id": "c39",
+  "scene": 3,
+  "speaker": "SILENT",
+  "line": ""
+ },
+ {
+  "id": "c40",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Diyos ko... ano'ng ginawa ko?"
+ },
+ {
+  "id": "c41",
+  "scene": 3,
+  "speaker": "Ely",
+  "line": "Pakasalan mo ako."
+ },
+ {
+  "id": "c42",
+  "scene": 3,
+  "speaker": "Clarisse",
+  "line": "Ha?! Ikaw? Seryoso ka ba? Hindi kita kilala!"
+ }
+]
