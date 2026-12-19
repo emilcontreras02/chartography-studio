@@ -1,0 +1,338 @@
+[
+ {
+  "phrase": "about eighty three dollars",
+  "time": 9.1,
+  "match": 1.0,
+  "heard": "about eighty three dollars"
+ },
+ {
+  "phrase": "costs about forty two",
+  "time": 12.5,
+  "match": 1.0,
+  "heard": "costs about forty two"
+ },
+ {
+  "phrase": "tracts the average price",
+  "time": 21.55,
+  "match": 1.0,
+  "heard": "tracts the average price"
+ },
+ {
+  "phrase": "three dollars and forty",
+  "time": 28.99,
+  "match": 1.0,
+  "heard": "three dollars and forty"
+ },
+ {
+  "phrase": "forty three cents less",
+  "time": 31.55,
+  "match": 1.0,
+  "heard": "forty three cents less"
+ },
+ {
+  "phrase": "forty nine cents more",
+  "time": 34.96,
+  "match": 1.0,
+  "heard": "forty nine cents more"
+ },
+ {
+  "phrase": "ten states paying",
+  "time": 38.08,
+  "match": 1.0,
+  "heard": "ten states paying"
+ },
+ {
+  "phrase": "your own station",
+  "time": 48.72,
+  "match": 1.0,
+  "heard": "your own station"
+ },
+ {
+  "phrase": "fifty nine cents",
+  "time": 57.03,
+  "match": 1.0,
+  "heard": "fifty nine cents"
+ },
+ {
+  "phrase": "only midwest state",
+  "time": 59.47,
+  "match": 1.0,
+  "heard": "only midwest state"
+ },
+ {
+  "phrase": "nineteen cents above",
+  "time": 62.19,
+  "match": 1.0,
+  "heard": "nineteen cents above"
+ },
+ {
+  "phrase": "three sixty three",
+  "time": 66.67,
+  "match": 1.0,
+  "heard": "three sixty three"
+ },
+ {
+  "phrase": "new york three seventy",
+  "time": 69.35,
+  "match": 1.0,
+  "heard": "new york three seventy"
+ },
+ {
+  "phrase": "three seventy three",
+  "time": 74.07,
+  "match": 1.0,
+  "heard": "three seventy three"
+ },
+ {
+  "phrase": "that makes three",
+  "time": 75.63,
+  "match": 1.0,
+  "heard": "that makes three"
+ },
+ {
+  "phrase": "within about ten cents",
+  "time": 78.47,
+  "match": 1.0,
+  "heard": "within about ten cents"
+ },
+ {
+  "phrase": "eighty five cents",
+  "time": 85.85,
+  "match": 1.0,
+  "heard": "eighty five cents"
+ },
+ {
+  "phrase": "one footnote here",
+  "time": 87.29,
+  "match": 1.0,
+  "heard": "one footnote here"
+ },
+ {
+  "phrase": "is not a state",
+  "time": 93.53,
+  "match": 1.0,
+  "heard": "is not a state"
+ },
+ {
+  "phrase": "three ninety four",
+  "time": 98.07,
+  "match": 1.0,
+  "heard": "three ninety four"
+ },
+ {
+  "phrase": "four dollars and twenty",
+  "time": 102.23,
+  "match": 1.0,
+  "heard": "four dollars and twenty"
+ },
+ {
+  "phrase": "first state on the list",
+  "time": 104.95,
+  "match": 1.0,
+  "heard": "first state on the list"
+ },
+ {
+  "phrase": "thirty four cents",
+  "time": 121.05,
+  "match": 1.0,
+  "heard": "thirty four cents"
+ },
+ {
+  "phrase": "california five dollars",
+  "time": 123.33,
+  "match": 1.0,
+  "heard": "california five dollars"
+ },
+ {
+  "phrase": "biggest jump anywhere",
+  "time": 127.93,
+  "match": 1.0,
+  "heard": "biggest jump anywhere"
+ },
+ {
+  "phrase": "seven dollars and four",
+  "time": 135.33,
+  "match": 1.0,
+  "heard": "seven dollars and four"
+ },
+ {
+  "phrase": "fifty four cents",
+  "time": 140.57,
+  "match": 1.0,
+  "heard": "fifty four cents"
+ },
+ {
+  "phrase": "about seven eighteen",
+  "time": 142.97,
+  "match": 1.0,
+  "heard": "about seven eighteen"
+ },
+ {
+  "phrase": "two dollars and fourteen",
+  "time": 145.41,
+  "match": 1.0,
+  "heard": "two dollars and fourteen"
+ },
+ {
+  "phrase": "first six states",
+  "time": 152.0,
+  "match": 1.0,
+  "heard": "first six states"
+ },
+ {
+  "phrase": "one ordinary fifteen",
+  "time": 160.24,
+  "match": 1.0,
+  "heard": "one ordinary fifteen"
+ },
+ {
+  "phrase": "costs about eighty three",
+  "time": 164.4,
+  "match": 1.0,
+  "heard": "costs about eighty three"
+ },
+ {
+  "phrase": "about seventy eight",
+  "time": 167.29,
+  "match": 1.0,
+  "heard": "about seventy eight"
+ },
+ {
+  "phrase": "about fifty one",
+  "time": 170.09,
+  "match": 1.0,
+  "heard": "about fifty one"
+ },
+ {
+  "phrase": "about forty two dollars",
+  "time": 174.49,
+  "match": 1.0,
+  "heard": "about forty two dollars"
+ },
+ {
+  "phrase": "seventy four cents more",
+  "time": 178.21,
+  "match": 1.0,
+  "heard": "seventy four cents more"
+ },
+ {
+  "phrase": "forty one dollars more",
+  "time": 182.01,
+  "match": 1.0,
+  "heard": "forty one dollars more"
+ },
+ {
+  "phrase": "nearly double the price",
+  "time": 184.32,
+  "match": 1.0,
+  "heard": "nearly double the price"
+ },
+ {
+  "phrase": "cheap end of the list",
+  "time": 186.16,
+  "match": 1.0,
+  "heard": "cheap end of the list"
+ },
+ {
+  "phrase": "oklahoma at two",
+  "time": 191.24,
+  "match": 1.0,
+  "heard": "oklahoma at two"
+ },
+ {
+  "phrase": "georgia at two",
+  "time": 193.44,
+  "match": 1.0,
+  "heard": "georgia at two"
+ },
+ {
+  "phrase": "texas at about",
+  "time": 196.4,
+  "match": 1.0,
+  "heard": "texas at about"
+ },
+ {
+  "phrase": "prices are falling",
+  "time": 198.56,
+  "match": 1.0,
+  "heard": "prices are falling"
+ },
+ {
+  "phrase": "was a record year",
+  "time": 205.58,
+  "match": 1.0,
+  "heard": "was a record year"
+ },
+ {
+  "phrase": "august september and october",
+  "time": 209.98,
+  "match": 1.0,
+  "heard": "august september and october"
+ },
+ {
+  "phrase": "most expensive november",
+  "time": 215.3,
+  "match": 1.0,
+  "heard": "most expensive november"
+ },
+ {
+  "phrase": "forty three cent drop",
+  "time": 218.75,
+  "match": 1.0,
+  "heard": "forty three cent drop"
+ },
+ {
+  "phrase": "more than last christmas",
+  "time": 224.39,
+  "match": 1.0,
+  "heard": "more than last christmas"
+ },
+ {
+  "phrase": "a quick recap",
+  "time": 225.78,
+  "match": 1.0,
+  "heard": "a quick recap"
+ },
+ {
+  "phrase": "four states are above",
+  "time": 232.45,
+  "match": 1.0,
+  "heard": "four states are above"
+ },
+ {
+  "phrase": "top six are all",
+  "time": 235.01,
+  "match": 1.0,
+  "heard": "top six are all"
+ },
+ {
+  "phrase": "two in ohio",
+  "time": 239.97,
+  "match": 1.0,
+  "heard": "two in ohio"
+ },
+ {
+  "phrase": "what did you pay",
+  "time": 241.05,
+  "match": 1.0,
+  "heard": "what did you pay"
+ },
+ {
+  "phrase": "follow the money",
+  "time": 244.45,
+  "match": 1.0,
+  "heard": "follow the money"
+ },
+ {
+  "phrase": "subscribe for a new",
+  "time": 245.57,
+  "match": 1.0,
+  "heard": "subscribe for a new"
+ },
+ {
+  "phrase": "next saturday one more",
+  "time": 249.19,
+  "match": 1.0,
+  "heard": "next saturday one more"
+ }
+]

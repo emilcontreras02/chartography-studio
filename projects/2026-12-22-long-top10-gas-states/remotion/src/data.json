@@ -1,0 +1,114 @@
+{
+ "title": [
+  "THE 10 STATES PAYING THE MOST FOR GAS",
+  "AAA state average, regular unleaded, as of Dec 15, 2026"
+ ],
+ "valueLabel": "regular, per gallon",
+ "source": "Source: AAA state gas price averages, regular unleaded, as of Dec 15, 2026",
+ "items": [
+  {
+   "rank": 10,
+   "name": "Illinois",
+   "abbr": "IL",
+   "region": "Midwest",
+   "price": "$3.59",
+   "v": 3.5906,
+   "seg": 4,
+   "cue": "fifty nine cents"
+  },
+  {
+   "rank": 9,
+   "name": "Vermont",
+   "abbr": "VT",
+   "region": "Northeast",
+   "price": "$3.63",
+   "v": 3.6332,
+   "seg": 5,
+   "cue": "three sixty three"
+  },
+  {
+   "rank": 8,
+   "name": "New York",
+   "abbr": "NY",
+   "region": "Northeast",
+   "price": "$3.70",
+   "v": 3.703,
+   "seg": 6,
+   "cue": "new york three seventy"
+  },
+  {
+   "rank": 7,
+   "name": "Pennsylvania",
+   "abbr": "PA",
+   "region": "Northeast",
+   "price": "$3.73",
+   "v": 3.7267,
+   "seg": 7,
+   "cue": "three seventy three"
+  },
+  {
+   "rank": 6,
+   "name": "Oregon",
+   "abbr": "OR",
+   "region": "West",
+   "price": "$3.85",
+   "v": 3.8451,
+   "seg": 9,
+   "cue": "eighty five cents"
+  },
+  {
+   "rank": 5,
+   "name": "Alaska",
+   "abbr": "AK",
+   "region": "West",
+   "price": "$3.94",
+   "v": 3.94,
+   "seg": 10,
+   "cue": "three ninety four"
+  },
+  {
+   "rank": 4,
+   "name": "Washington",
+   "abbr": "WA",
+   "region": "West",
+   "price": "$4.20",
+   "v": 4.2012,
+   "seg": 11,
+   "cue": "four dollars and twenty"
+  },
+  {
+   "rank": 3,
+   "name": "Nevada",
+   "abbr": "NV",
+   "region": "West",
+   "price": "$4.34",
+   "v": 4.3403,
+   "seg": 14,
+   "cue": "thirty four cents"
+  },
+  {
+   "rank": 2,
+   "name": "California",
+   "abbr": "CA",
+   "region": "West",
+   "price": "$5.19",
+   "v": 5.1916,
+   "seg": 15,
+   "cue": "california five dollars"
+  },
+  {
+   "rank": 1,
+   "name": "Hawaii",
+   "abbr": "HI",
+   "region": "West",
+   "price": "$5.54",
+   "v": 5.538,
+   "seg": 16,
+   "cue": "fifty four cents"
+  }
+ ],
+ "cta": {
+  "question": "What did you pay per gallon this week?",
+  "next": "A new money story every Tuesday and Saturday"
+ }
+}
