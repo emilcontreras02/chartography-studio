@@ -1,0 +1,98 @@
+[
+ {
+  "phrase": "eighty three dollars",
+  "time": 3.15,
+  "match": 1.0,
+  "heard": "eighty three dollars"
+ },
+ {
+  "phrase": "in ohio the same tank",
+  "time": 4.47,
+  "match": 1.0,
+  "heard": "in ohio the same tank"
+ },
+ {
+  "phrase": "costs about forty two",
+  "time": 6.27,
+  "match": 1.0,
+  "heard": "costs about forty two"
+ },
+ {
+  "phrase": "weight double for the same tank",
+  "time": 7.75,
+  "match": 1.0,
+  "heard": "weight double for the same tank"
+ },
+ {
+  "phrase": "nearly double",
+  "time": 10.37,
+  "match": 1.0,
+  "heard": "nearly double"
+ },
+ {
+  "phrase": "and the gap runs",
+  "time": 11.81,
+  "match": 1.0,
+  "heard": "and the gap runs"
+ },
+ {
+  "phrase": "the cheap end",
+  "time": 14.47,
+  "match": 1.0,
+  "heard": "the cheap end"
+ },
+ {
+  "phrase": "ohio at two eighty",
+  "time": 17.78,
+  "match": 1.0,
+  "heard": "ohio at two eighty"
+ },
+ {
+  "phrase": "oklahoma at two",
+  "time": 19.66,
+  "match": 1.0,
+  "heard": "oklahoma at two"
+ },
+ {
+  "phrase": "georgia at two",
+  "time": 21.86,
+  "match": 1.0,
+  "heard": "georgia at two"
+ },
+ {
+  "phrase": "arkansas and texas",
+  "time": 24.02,
+  "match": 0.67,
+  "heard": "arkansas in texas"
+ },
+ {
+  "phrase": "hawaii pays about",
+  "time": 27.19,
+  "match": 1.0,
+  "heard": "hawaii pays about"
+ },
+ {
+  "phrase": "two dollars and seventy four",
+  "time": 28.21,
+  "match": 1.0,
+  "heard": "two dollars and seventy four"
+ },
+ {
+  "phrase": "that comes to",
+  "time": 31.73,
+  "match": 1.0,
+  "heard": "that comes to"
+ },
+ {
+  "phrase": "forty one dollars more",
+  "time": 32.85,
+  "match": 1.0,
+  "heard": "forty one dollars more"
+ },
+ {
+  "phrase": "for nearly double",
+  "time": 34.91,
+  "match": 1.0,
+  "heard": "for nearly double"
+ }
+]
