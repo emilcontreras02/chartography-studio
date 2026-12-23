@@ -1,0 +1,134 @@
+{
+ "title": [
+  "THE 10 BEST-SELLING VIDEO GAMES OF ALL TIME",
+  "Lifetime copies sold, Wikipedia list as of Dec 23, 2026"
+ ],
+ "valueLabel": "copies sold",
+ "source": "Source: Wikipedia, List of best-selling video games (publisher and press figures), as of Dec 23, 2026",
+ "items": [
+  {
+   "rank": 10,
+   "name": "The Witcher 3: Wild Hunt",
+   "short": "The Witcher 3",
+   "year": 2015,
+   "pub": "CD Projekt",
+   "m": 65,
+   "label": "65M",
+   "col": "#8fb6ff",
+   "seg": 4,
+   "cue": "sixty five million copies"
+  },
+  {
+   "rank": 9,
+   "name": "The Elder Scrolls V: Skyrim",
+   "short": "Skyrim",
+   "year": 2011,
+   "pub": "Bethesda",
+   "m": 65,
+   "label": "65M",
+   "col": "#b9a2ff",
+   "seg": 5,
+   "cue": "also sixty five million"
+  },
+  {
+   "rank": 8,
+   "name": "Terraria",
+   "short": "Terraria",
+   "year": 2011,
+   "pub": "Re-Logic",
+   "m": 70,
+   "label": "70M",
+   "col": "#3fd6a0",
+   "seg": 6,
+   "cue": "seventy million"
+  },
+  {
+   "rank": 7,
+   "name": "PUBG: Battlegrounds",
+   "short": "PUBG",
+   "year": 2017,
+   "pub": "Krafton",
+   "m": 80,
+   "label": "80M",
+   "col": "#f2b544",
+   "seg": 7,
+   "cue": "eighty million"
+  },
+  {
+   "rank": 6,
+   "name": "Mario Kart 8 / Deluxe",
+   "short": "Mario Kart 8",
+   "year": 2014,
+   "pub": "Nintendo",
+   "m": 80.46,
+   "label": "80.46M",
+   "col": "#ff6b6b",
+   "seg": 9,
+   "cue": "eighty point four six"
+  },
+  {
+   "rank": 5,
+   "name": "Wii Sports",
+   "short": "Wii Sports",
+   "year": 2006,
+   "pub": "Nintendo",
+   "m": 82.9,
+   "label": "82.9M",
+   "col": "#cfd6df",
+   "seg": 10,
+   "cue": "eighty two point nine"
+  },
+  {
+   "rank": 4,
+   "name": "Red Dead Redemption 2",
+   "short": "Red Dead 2",
+   "year": 2018,
+   "pub": "Rockstar",
+   "m": 89,
+   "label": "89M",
+   "col": "#ff8a65",
+   "seg": 13,
+   "cue": "eighty nine million"
+  },
+  {
+   "rank": 3,
+   "name": "Grand Theft Auto V",
+   "short": "GTA V",
+   "year": 2013,
+   "pub": "Rockstar",
+   "m": 235,
+   "label": "235M",
+   "col": "#ff8a65",
+   "seg": 14,
+   "cue": "two hundred and thirty five"
+  },
+  {
+   "rank": 2,
+   "name": "Minecraft",
+   "short": "Minecraft",
+   "year": 2011,
+   "pub": "Mojang",
+   "m": 425,
+   "label": "425M",
+   "col": "#3fd6a0",
+   "seg": 16,
+   "cue": "four hundred and twenty five"
+  },
+  {
+   "rank": 1,
+   "name": "Tetris (all versions)",
+   "short": "Tetris",
+   "year": 1988,
+   "pub": "all versions combined",
+   "m": 520,
+   "label": "520M",
+   "col": "#f2b544",
+   "seg": 17,
+   "cue": "five hundred and twenty million"
+  }
+ ],
+ "cta": {
+  "question": "Which game on this list did you actually buy?",
+  "next": "A new money story every Tuesday and Saturday"
+ }
+}
