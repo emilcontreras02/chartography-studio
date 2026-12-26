@@ -1,0 +1,356 @@
+[
+ {
+  "phrase": "closing bell rings",
+  "time": 1.66,
+  "match": 1.0,
+  "heard": "closing bell rings"
+ },
+ {
+  "phrase": "twenty seven trillion",
+  "time": 6.18,
+  "match": 1.0,
+  "heard": "twenty seven trillion"
+ },
+ {
+  "phrase": "two of them did not",
+  "time": 9.98,
+  "match": 1.0,
+  "heard": "two of them did not"
+ },
+ {
+  "phrase": "these are the ten",
+  "time": 15.89,
+  "match": 1.0,
+  "heard": "these are the ten"
+ },
+ {
+  "phrase": "one measure for all",
+  "time": 21.73,
+  "match": 1.0,
+  "heard": "one measure for all"
+ },
+ {
+  "phrase": "private companies are not",
+  "time": 28.69,
+  "match": 1.0,
+  "heard": "private companies are not"
+ },
+ {
+  "phrase": "rounding error",
+  "time": 34.36,
+  "match": 1.0,
+  "heard": "rounding error"
+ },
+ {
+  "phrase": "seven seven eight",
+  "time": 43.48,
+  "match": 1.0,
+  "heard": "seven seven eight"
+ },
+ {
+  "phrase": "that is not american",
+  "time": 48.36,
+  "match": 1.0,
+  "heard": "that is not american"
+ },
+ {
+  "phrase": "eight three seven",
+  "time": 52.85,
+  "match": 1.0,
+  "heard": "eight three seven"
+ },
+ {
+  "phrase": "eighty three dollars a share",
+  "time": 57.57,
+  "match": 1.0,
+  "heard": "eighty three dollars a share"
+ },
+ {
+  "phrase": "largest i p o",
+  "time": 59.53,
+  "match": 1.0,
+  "heard": "largest i p o"
+ },
+ {
+  "phrase": "its record close was",
+  "time": 66.18,
+  "match": 1.0,
+  "heard": "its record close was"
+ },
+ {
+  "phrase": "eighty seven per cent",
+  "time": 71.02,
+  "match": 1.0,
+  "heard": "eighty seven per cent"
+ },
+ {
+  "phrase": "down to one hundred and thirty",
+  "time": 78.78,
+  "match": 1.0,
+  "heard": "down to one hundred and thirty"
+ },
+ {
+  "phrase": "sixty six per cent",
+  "time": 83.36,
+  "match": 1.0,
+  "heard": "sixty six per cent"
+ },
+ {
+  "phrase": "fifty nine billion",
+  "time": 86.24,
+  "match": 1.0,
+  "heard": "fifty nine billion"
+ },
+ {
+  "phrase": "eight three eight",
+  "time": 92.08,
+  "match": 1.0,
+  "heard": "eight three eight"
+ },
+ {
+  "phrase": "anthropic are about one",
+  "time": 94.68,
+  "match": 1.0,
+  "heard": "anthropic are about one"
+ },
+ {
+  "phrase": "at this size that",
+  "time": 97.49,
+  "match": 1.0,
+  "heard": "at this size that"
+ },
+ {
+  "phrase": "busy afternoon",
+  "time": 101.65,
+  "match": 1.0,
+  "heard": "busy afternoon"
+ },
+ {
+  "phrase": "eight seven three",
+  "time": 111.33,
+  "match": 1.0,
+  "heard": "eight seven three"
+ },
+ {
+  "phrase": "zero zero eight",
+  "time": 116.32,
+  "match": 1.0,
+  "heard": "zero zero eight"
+ },
+ {
+  "phrase": "had no stock price",
+  "time": 120.68,
+  "match": 1.0,
+  "heard": "had no stock price"
+ },
+ {
+  "phrase": "public on june",
+  "time": 122.84,
+  "match": 1.0,
+  "heard": "public on june"
+ },
+ {
+  "phrase": "elon musk",
+  "time": 125.64,
+  "match": 1.0,
+  "heard": "elon musk"
+ },
+ {
+  "phrase": "anthropic followed in",
+  "time": 129.91,
+  "match": 1.0,
+  "heard": "anthropic followed in"
+ },
+ {
+  "phrase": "were private this spring",
+  "time": 133.19,
+  "match": 1.0,
+  "heard": "were private this spring"
+ },
+ {
+  "phrase": "next spot up",
+  "time": 139.23,
+  "match": 1.0,
+  "heard": "next spot up"
+ },
+ {
+  "phrase": "nine three two",
+  "time": 150.38,
+  "match": 1.0,
+  "heard": "nine three two"
+ },
+ {
+  "phrase": "almost a trillion dollars more",
+  "time": 152.94,
+  "match": 1.0,
+  "heard": "almost a trillion dollars more"
+ },
+ {
+  "phrase": "two four seven",
+  "time": 159.09,
+  "match": 1.0,
+  "heard": "two four seven"
+ },
+ {
+  "phrase": "four point six per cent",
+  "time": 163.57,
+  "match": 1.0,
+  "heard": "four point six per cent"
+ },
+ {
+  "phrase": "tighter proposed rules",
+  "time": 166.77,
+  "match": 1.0,
+  "heard": "tighter proposed rules"
+ },
+ {
+  "phrase": "a downgrade from",
+  "time": 170.01,
+  "match": 1.0,
+  "heard": "a downgrade from"
+ },
+ {
+  "phrase": "fell about one per cent",
+  "time": 173.41,
+  "match": 1.0,
+  "heard": "fell about one per cent"
+ },
+ {
+  "phrase": "the house had passed",
+  "time": 176.53,
+  "match": 1.0,
+  "heard": "the house had passed"
+ },
+ {
+  "phrase": "thirty one votes to",
+  "time": 179.86,
+  "match": 1.0,
+  "heard": "thirty one votes to"
+ },
+ {
+  "phrase": "still needs the",
+  "time": 181.9,
+  "match": 1.0,
+  "heard": "still needs the"
+ },
+ {
+  "phrase": "three point three nine",
+  "time": 186.18,
+  "match": 1.0,
+  "heard": "three point three nine"
+ },
+ {
+  "phrase": "billion dollars behind",
+  "time": 190.46,
+  "match": 1.0,
+  "heard": "billion dollars behind"
+ },
+ {
+  "phrase": "four nine four",
+  "time": 199.58,
+  "match": 1.0,
+  "heard": "four nine four"
+ },
+ {
+  "phrase": "nine six eight",
+  "time": 204.46,
+  "match": 1.0,
+  "heard": "nine six eight"
+ },
+ {
+  "phrase": "put number seven",
+  "time": 207.01,
+  "match": 1.0,
+  "heard": "put number seven"
+ },
+ {
+  "phrase": "three point seven one",
+  "time": 211.44,
+  "match": 1.0,
+  "heard": "three point seven one"
+ },
+ {
+  "phrase": "apple alone is",
+  "time": 213.48,
+  "match": 1.0,
+  "heard": "apple alone is"
+ },
+ {
+  "phrase": "twenty seven point four",
+  "time": 218.08,
+  "match": 1.0,
+  "heard": "twenty seven point four"
+ },
+ {
+  "phrase": "the full list has",
+  "time": 221.0,
+  "match": 1.0,
+  "heard": "the full list has"
+ },
+ {
+  "phrase": "nineteen per cent",
+  "time": 230.02,
+  "match": 1.0,
+  "heard": "nineteen per cent"
+ },
+ {
+  "phrase": "nine of the ten",
+  "time": 231.82,
+  "match": 1.0,
+  "heard": "nine of the ten"
+ },
+ {
+  "phrase": "just outside the top",
+  "time": 233.86,
+  "match": 1.0,
+  "heard": "just outside the top"
+ },
+ {
+  "phrase": "one point five three six",
+  "time": 239.66,
+  "match": 1.0,
+  "heard": "one point five three six"
+ },
+ {
+  "phrase": "numbers move every",
+  "time": 241.98,
+  "match": 1.0,
+  "heard": "numbers move every"
+ },
+ {
+  "phrase": "in may this list",
+  "time": 244.05,
+  "match": 1.0,
+  "heard": "in may this list"
+ },
+ {
+  "phrase": "which company will be",
+  "time": 251.33,
+  "match": 1.0,
+  "heard": "which company will be"
+ },
+ {
+  "phrase": "follow the money",
+  "time": 256.41,
+  "match": 1.0,
+  "heard": "follow the money"
+ },
+ {
+  "phrase": "subscribe for a new",
+  "time": 257.57,
+  "match": 1.0,
+  "heard": "subscribe for a new"
+ },
+ {
+  "phrase": "first money story of",
+  "time": 262.75,
+  "match": 1.0,
+  "heard": "first money story of"
+ },
+ {
+  "phrase": "not investment advice",
+  "time": 265.67,
+  "match": 1.0,
+  "heard": "not investment advice"
+ }
+]

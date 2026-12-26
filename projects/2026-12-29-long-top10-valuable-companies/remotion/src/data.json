@@ -1,0 +1,136 @@
+{
+ "title": [
+  "THE 10 MOST VALUABLE COMPANIES ON EARTH",
+  "Market value at the close, Dec 22, 2026 (CompaniesMarketCap)"
+ ],
+ "valueLabel": "market value",
+ "source": "Source: CompaniesMarketCap.com, market cap at the US close, Dec 22, 2026",
+ "items": [
+  {
+   "rank": 10,
+   "name": "TSMC",
+   "short": "TSMC",
+   "tick": "TSM",
+   "home": "Taiwan",
+   "t": 1.778,
+   "label": "$1.778T",
+   "col": "#8fb6ff",
+   "seg": 4,
+   "cue": "seven seven eight"
+  },
+  {
+   "rank": 9,
+   "name": "Anthropic",
+   "short": "Anthropic",
+   "tick": "ANT",
+   "home": "US \u00b7 listed Nov 19, 2026",
+   "t": 1.837,
+   "label": "$1.837T",
+   "col": "#f2b544",
+   "seg": 5,
+   "cue": "eight three seven",
+   "isNew": true
+  },
+  {
+   "rank": 8,
+   "name": "Broadcom",
+   "short": "Broadcom",
+   "tick": "AVGO",
+   "home": "US",
+   "t": 1.838,
+   "label": "$1.838T",
+   "col": "#ff8a65",
+   "seg": 6,
+   "cue": "eight three eight"
+  },
+  {
+   "rank": 7,
+   "name": "Meta Platforms",
+   "short": "Meta",
+   "tick": "META",
+   "home": "US",
+   "t": 1.873,
+   "label": "$1.873T",
+   "col": "#b9a2ff",
+   "seg": 8,
+   "cue": "eight seven three"
+  },
+  {
+   "rank": 6,
+   "name": "SpaceX",
+   "short": "SpaceX",
+   "tick": "SPACEX",
+   "home": "US \u00b7 listed June 12, 2026",
+   "t": 2.008,
+   "label": "$2.008T",
+   "col": "#f2b544",
+   "seg": 9,
+   "cue": "zero zero eight",
+   "isNew": true
+  },
+  {
+   "rank": 5,
+   "name": "Amazon",
+   "short": "Amazon",
+   "tick": "AMZN",
+   "home": "US",
+   "t": 2.932,
+   "label": "$2.932T",
+   "col": "#ffcf70",
+   "seg": 12,
+   "cue": "nine three two"
+  },
+  {
+   "rank": 4,
+   "name": "Nvidia",
+   "short": "Nvidia",
+   "tick": "NVDA",
+   "home": "US",
+   "t": 3.247,
+   "label": "$3.247T",
+   "col": "#3fd6a0",
+   "seg": 13,
+   "cue": "two four seven"
+  },
+  {
+   "rank": 3,
+   "name": "Microsoft",
+   "short": "Microsoft",
+   "tick": "MSFT",
+   "home": "US",
+   "t": 3.39,
+   "label": "$3.390T",
+   "col": "#5fb0ff",
+   "seg": 14,
+   "cue": "three point three nine"
+  },
+  {
+   "rank": 2,
+   "name": "Alphabet (Google)",
+   "short": "Alphabet",
+   "tick": "GOOGL",
+   "home": "US",
+   "t": 3.494,
+   "label": "$3.494T",
+   "col": "#ff6b6b",
+   "seg": 16,
+   "cue": "four nine four"
+  },
+  {
+   "rank": 1,
+   "name": "Apple",
+   "short": "Apple",
+   "tick": "AAPL",
+   "home": "US",
+   "t": 4.968,
+   "label": "$4.968T",
+   "col": "#3fd6a0",
+   "seg": 17,
+   "cue": "nine six eight"
+  }
+ ],
+ "cta": {
+  "question": "Which company will be #1 at the end of 2027?",
+  "next": "A new money story every Tuesday and Saturday"
+ }
+}
