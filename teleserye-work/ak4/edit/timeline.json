@@ -1,0 +1,296 @@
+[
+ {
+  "id": "c01",
+  "start": 0,
+  "end": 5.04,
+  "line": "Ngayong araw, magsisimula na ang pinakamagandang yugto ng career ko!",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c02",
+  "start": 5.04,
+  "end": 8.75,
+  "line": "Babe, bagay na bagay sa 'yo ang bagong posisyon!",
+  "speaker": "Trixie"
+ },
+ {
+  "id": "c03",
+  "start": 8.75,
+  "end": 13.33,
+  "line": "Hintayin n'yo lang. Ako na ang susunod na lider dito.",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c04",
+  "start": 13.33,
+  "end": 19.08,
+  "line": "Ladies and gentlemen, salubungin natin ang CEO ng Saavedra Group!",
+  "speaker": "Host"
+ },
+ {
+  "id": "c05",
+  "start": 19.08,
+  "end": 23.88,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "c06",
+  "start": 23.88,
+  "end": 26.79,
+  "line": "Sir Elias, handa na po ang lahat.",
+  "speaker": "Teddy"
+ },
+ {
+  "id": "c07",
+  "start": 26.79,
+  "end": 30.96,
+  "line": "Sandali... Siya ba ang CEO?",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c08",
+  "start": 30.96,
+  "end": 34.96,
+  "line": "Carlo... si Ely 'yan! Ang asawa ni Isay!",
+  "speaker": "Trixie"
+ },
+ {
+  "id": "c09",
+  "start": 34.96,
+  "end": 37.54,
+  "line": "Magandang araw sa inyong lahat.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c10",
+  "start": 37.54,
+  "end": 43.0,
+  "line": "Mga panauhin, ipakikilala ko po si Mr. Elias Saavedra.",
+  "speaker": "Teddy"
+ },
+ {
+  "id": "c11",
+  "start": 43.0,
+  "end": 46.21,
+  "line": "Sir Elias... magandang araw po!",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c12",
+  "start": 46.21,
+  "end": 51.13,
+  "line": "Mr. Dizon. Magkasama lang tayo kagabi, hindi ba?",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c13",
+  "start": 51.13,
+  "end": 55.83,
+  "line": "Sir, excited na po akong simulan ang bagong responsibilidad.",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c14",
+  "start": 55.83,
+  "end": 59.58,
+  "line": "May desisyon akong kailangang ipaalam sa lahat ngayong araw.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c15",
+  "start": 59.58,
+  "end": 63.17,
+  "line": "Hindi matutuloy ang promotion ni Mr. Dizon.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c16",
+  "start": 63.17,
+  "end": 66.63,
+  "line": "Sir, may nagawa po ba akong mali?",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c17",
+  "start": 66.63,
+  "end": 71.67,
+  "line": "Ang lider, marunong rumespeto, hindi manghiya ng kapwa.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c18",
+  "start": 71.67,
+  "end": 76.75,
+  "line": "Sir, isang pagkakamali lang po iyon. Puwede pa bang ayusin?",
+  "speaker": "Carlo"
+ },
+ {
+  "id": "c19",
+  "start": 76.75,
+  "end": 81.42,
+  "line": "Ang paggalang ay hindi lang para sa mga taong may posisyon.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c20",
+  "start": 81.42,
+  "end": 86.96,
+  "line": "Sir Elias, congratulations po! Ang galing ninyo talaga!",
+  "speaker": "Trixie"
+ },
+ {
+  "id": "c21",
+  "start": 86.96,
+  "end": 91.75,
+  "line": "Magpinsan po kami ni Isay. Pamilya na po tayo!",
+  "speaker": "Trixie"
+ },
+ {
+  "id": "c22",
+  "start": 91.75,
+  "end": 98.46,
+  "line": "Salamat, Miss Montemayor. Excuse me, may aasikasuhin pa ako.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c23",
+  "start": 98.46,
+  "end": 102.13,
+  "line": "Carlo... siya 'yung minaliit natin.",
+  "speaker": "Trixie"
+ },
+ {
+  "id": "c24",
+  "start": 102.13,
+  "end": 107.67,
+  "line": "Bakit hindi mo sinabi sa akin ang totoo, Ely?",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c25",
+  "start": 107.67,
+  "end": 112.21,
+  "line": "Isay, sandali! Pakinggan mo naman ako.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c26",
+  "start": 112.21,
+  "end": 115.67,
+  "line": "Bakit mo itinago sa akin ang pagkatao mo?",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c27",
+  "start": 115.67,
+  "end": 124.0,
+  "line": "Gusto ko lang makita kung may magmamahal sa akin kahit walang-wala ako. Ikaw lang.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c28",
+  "start": 124.0,
+  "end": 128.25,
+  "line": "Kaya pala... gusto mong mahalin kita bilang ikaw lang.",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c29",
+  "start": 128.25,
+  "end": 131.54,
+  "line": "Hindi ko alam kung paano sasabihin nang hindi ka mawawala.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c30",
+  "start": 131.54,
+  "end": 136.21,
+  "line": "Ely, ikaw pa rin ang pipiliin ko. Palagi.",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c31",
+  "start": 136.21,
+  "end": 141.29,
+  "line": "Patawarin mo ako. Maaari ba kitang ligawan ulit?",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c32",
+  "start": 141.29,
+  "end": 145.75,
+  "line": "Hindi mo na kailangang magsimula sa ligaw. Nandito na ako.",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c33",
+  "start": 145.75,
+  "end": 152.46,
+  "line": "Isay, pakasalan mo ako ulit. Ngayon, sa simbahan naman.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c34",
+  "start": 152.46,
+  "end": 160.71,
+  "line": "Oo, Ely. Sa pagkakataong ito, buong puso kong oo.",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c35",
+  "start": 160.71,
+  "end": 168.54,
+  "line": "Salamat, misis. Panghabambuhay na kitang pipiliin.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c36",
+  "start": 168.54,
+  "end": 172.79,
+  "line": "Ngayon, wala nang sikreto sa pagitan nating dalawa.",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c37",
+  "start": 172.79,
+  "end": 177.88,
+  "line": "Ikaw ang pinakamagandang nangyari sa buhay ko, Isay.",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c38",
+  "start": 177.88,
+  "end": 184.88,
+  "line": "Salamat, Diyos ko. Napakasaya ko para sa anak ko.",
+  "speaker": "Nanay Cora"
+ },
+ {
+  "id": "c39",
+  "start": 184.88,
+  "end": 190.08,
+  "line": "Isay, tatanggapin mo ba akong makasama habang-buhay?",
+  "speaker": "Ely"
+ },
+ {
+  "id": "c40",
+  "start": 190.08,
+  "end": 196.88,
+  "line": "Oo. Sa hirap at ginhawa, at sa bawat Paskong darating.",
+  "speaker": "Clarisse"
+ },
+ {
+  "id": "c41",
+  "start": 196.88,
+  "end": 203.04,
+  "line": "Maaari na ninyong simulan ang inyong bagong buhay bilang mag-asawa.",
+  "speaker": "Pari"
+ },
+ {
+  "id": "c42",
+  "start": 203.04,
+  "end": 211.04,
+  "line": "",
+  "speaker": "SILENT"
+ }
+]

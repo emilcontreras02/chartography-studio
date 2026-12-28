@@ -1,0 +1,692 @@
+[
+ {
+  "id": "c01",
+  "in": 2.3,
+  "out": 7.35,
+  "cap": [
+   [
+    "Ngayong araw, magsisimula na ang pinakamagandang yugto ng career ko!",
+    3.37,
+    6.89
+   ]
+  ],
+  "z": 1.67,
+  "cy": 0,
+  "cx": 0.531,
+  "sp": "Carlo"
+ },
+ {
+  "id": "c02",
+  "in": 1.05,
+  "out": 4.75,
+  "cap": [
+   [
+    "Babe, bagay na bagay sa 'yo ang bagong posisyon!",
+    1.51,
+    4.29
+   ]
+  ],
+  "sp": "Trixie"
+ },
+ {
+  "id": "c03",
+  "in": 2.25,
+  "out": 6.85,
+  "cap": [
+   [
+    "Hintayin n'yo lang.",
+    2.63,
+    3.4
+   ],
+   [
+    "Ako na ang susunod na lider dito.",
+    4.46,
+    6.41
+   ]
+  ],
+  "sp": "Carlo"
+ },
+ {
+  "id": "c04",
+  "in": 0.95,
+  "out": 6.7,
+  "cap": [
+   [
+    "Ladies and gentlemen, salubungin natin ang CEO ng Saavedra Group!",
+    1.45,
+    6.21
+   ]
+  ],
+  "sp": "Host"
+ },
+ {
+  "id": "c05",
+  "in": 1.0,
+  "out": 5.8,
+  "cap": [],
+  "silent": 1,
+  "bg": 1,
+  "lev": -29,
+  "sp": "SILENT"
+ },
+ {
+  "id": "c06",
+  "in": 1.15,
+  "out": 4.05,
+  "cap": [
+   [
+    "Sir Elias, handa na po ang lahat.",
+    1.58,
+    3.56
+   ]
+  ],
+  "sp": "Teddy"
+ },
+ {
+  "id": "c07",
+  "in": 2.45,
+  "out": 6.6,
+  "cap": [
+   [
+    "Sandali...",
+    2.92,
+    3.69
+   ],
+   [
+    "Siya ba ang CEO?",
+    4.81,
+    6.09
+   ]
+  ],
+  "z": 1.25,
+  "cy": 0.12,
+  "sp": "Carlo"
+ },
+ {
+  "id": "c08",
+  "in": 1.95,
+  "out": 5.95,
+  "cap": [
+   [
+    "Carlo... si Ely 'yan! Ang asawa ni Isay!",
+    2.41,
+    5.48
+   ]
+  ],
+  "sp": "Trixie"
+ },
+ {
+  "id": "c09",
+  "in": 2.5,
+  "out": 5.1,
+  "cap": [
+   [
+    "Magandang araw sa inyong lahat.",
+    3.11,
+    4.61
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c10",
+  "in": 1.4,
+  "out": 6.85,
+  "cap": [
+   [
+    "Mga panauhin,",
+    1.83,
+    2.85
+   ],
+   [
+    "ipakikilala ko po si Mr. Elias Saavedra.",
+    3.47,
+    6.41
+   ]
+  ],
+  "sp": "Teddy"
+ },
+ {
+  "id": "c11",
+  "in": 1.0,
+  "out": 4.2,
+  "cap": [
+   [
+    "Sir Elias... magandang araw po!",
+    1.45,
+    3.72
+   ]
+  ],
+  "sp": "Carlo"
+ },
+ {
+  "id": "c12",
+  "in": 0.95,
+  "out": 5.85,
+  "cap": [
+   [
+    "Mr. Dizon.",
+    1.26,
+    2.02
+   ],
+   [
+    "Magkasama lang tayo kagabi, hindi ba?",
+    3.63,
+    5.38
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c13",
+  "in": 0.7,
+  "out": 5.4,
+  "cap": [
+   [
+    "Sir, excited na po akong simulan ang bagong responsibilidad.",
+    1.13,
+    4.97
+   ]
+  ],
+  "sp": "Carlo"
+ },
+ {
+  "id": "c14",
+  "in": 1.6,
+  "out": 5.35,
+  "cap": [
+   [
+    "May desisyon akong kailangang ipaalam sa lahat ngayong araw.",
+    2.06,
+    4.93
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c15",
+  "in": 1.6,
+  "out": 5.2,
+  "cap": [
+   [
+    "Hindi matutuloy ang promotion ni Mr. Dizon.",
+    2.03,
+    4.39
+   ]
+  ],
+  "z": 1.14,
+  "cy": 0.05,
+  "cx": 0.45,
+  "sp": "Ely"
+ },
+ {
+  "id": "c16",
+  "in": 0.85,
+  "out": 4.3,
+  "cap": [
+   [
+    "Sir, may nagawa po ba akong mali?",
+    1.29,
+    3.75
+   ]
+  ],
+  "z": 1.12,
+  "cy": 0.15,
+  "sp": "Carlo"
+ },
+ {
+  "id": "c17",
+  "in": 0.8,
+  "out": 5.85,
+  "cap": [
+   [
+    "Ang lider, marunong rumespeto,",
+    1.23,
+    3.37
+   ],
+   [
+    "hindi manghiya ng kapwa.",
+    3.95,
+    5.38
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c18",
+  "in": 0.9,
+  "out": 6.0,
+  "cap": [
+   [
+    "Sir, isang pagkakamali lang po iyon.",
+    1.35,
+    3.72
+   ],
+   [
+    "Puwede pa bang ayusin?",
+    4.49,
+    5.57
+   ]
+  ],
+  "sp": "Carlo"
+ },
+ {
+  "id": "c19",
+  "in": 1.2,
+  "out": 5.85,
+  "cap": [
+   [
+    "Ang paggalang ay hindi lang para sa mga taong may posisyon.",
+    1.64,
+    5.03
+   ]
+  ],
+  "z": 1.1,
+  "cy": 0.05,
+  "cx": 0.45,
+  "sp": "Ely"
+ },
+ {
+  "id": "c20",
+  "in": 2.0,
+  "out": 7.55,
+  "cap": [
+   [
+    "Sir Elias, congratulations po! Ang galing ninyo talaga!",
+    3.56,
+    7.14
+   ]
+  ],
+  "sp": "Trixie"
+ },
+ {
+  "id": "c21",
+  "in": 0.95,
+  "out": 5.75,
+  "cap": [
+   [
+    "Magpinsan po kami ni Isay.",
+    1.26,
+    3.11
+   ],
+   [
+    "Pamilya na po tayo!",
+    3.98,
+    5.32
+   ]
+  ],
+  "sp": "Trixie"
+ },
+ {
+  "id": "c22",
+  "in": 1.2,
+  "out": 7.9,
+  "cap": [
+   [
+    "Salamat, Miss Montemayor.",
+    1.67,
+    3.37
+   ],
+   [
+    "Excuse me, may aasikasuhin pa ako.",
+    4.49,
+    6.66
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c23",
+  "in": 3.0,
+  "out": 6.65,
+  "cap": [
+   [
+    "Carlo...",
+    3.43,
+    4.01
+   ],
+   [
+    "siya 'yung minaliit natin.",
+    4.71,
+    6.12
+   ]
+  ],
+  "sp": "Trixie"
+ },
+ {
+  "id": "c24",
+  "in": 1.05,
+  "out": 6.6,
+  "cap": [
+   [
+    "Bakit hindi mo sinabi sa akin ang totoo, Ely?",
+    1.51,
+    4.33
+   ]
+  ],
+  "fo": 0.35,
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c25",
+  "in": 1.0,
+  "out": 5.55,
+  "cap": [
+   [
+    "Isay, sandali!",
+    1.48,
+    2.73
+   ],
+   [
+    "Pakinggan mo naman ako.",
+    3.95,
+    5.0
+   ]
+  ],
+  "fi": 0.25,
+  "sp": "Ely"
+ },
+ {
+  "id": "c26",
+  "in": 1.05,
+  "out": 4.5,
+  "cap": [
+   [
+    "Bakit mo itinago sa akin ang pagkatao mo?",
+    1.48,
+    4.01
+   ]
+  ],
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c27",
+  "in": 1.1,
+  "out": 9.45,
+  "cap": [
+   [
+    "Gusto ko lang makita kung may magmamahal sa akin",
+    1.48,
+    4.07
+   ],
+   [
+    "kahit walang-wala ako.",
+    5.16,
+    6.53
+   ],
+   [
+    "Ikaw lang.",
+    8.17,
+    9.06
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c28",
+  "in": 3.05,
+  "out": 7.3,
+  "cap": [
+   [
+    "Kaya pala...",
+    3.56,
+    4.36
+   ],
+   [
+    "gusto mong mahalin kita bilang ikaw lang.",
+    4.75,
+    6.85
+   ]
+  ],
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c29",
+  "in": 4.0,
+  "out": 7.3,
+  "cap": [
+   [
+    "Hindi ko alam kung paano sasabihin nang hindi ka mawawala.",
+    4.46,
+    6.82
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c30",
+  "in": 1.85,
+  "out": 6.5,
+  "cap": [
+   [
+    "Ely, ikaw pa rin ang pipiliin ko.",
+    2.28,
+    4.9
+   ],
+   [
+    "Palagi.",
+    5.39,
+    5.99
+   ]
+  ],
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c31",
+  "in": 0.95,
+  "out": 6.05,
+  "cap": [
+   [
+    "Patawarin mo ako.",
+    1.39,
+    2.28
+   ],
+   [
+    "Maaari ba kitang ligawan ulit?",
+    3.91,
+    5.61
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c32",
+  "in": 1.55,
+  "out": 6.0,
+  "cap": [
+   [
+    "Hindi mo na kailangang magsimula sa ligaw.",
+    1.99,
+    4.1
+   ],
+   [
+    "Nandito na ako.",
+    4.55,
+    5.41
+   ]
+  ],
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c33",
+  "in": 0.7,
+  "out": 7.4,
+  "cap": [
+   [
+    "Isay,",
+    2.54,
+    3.01
+   ],
+   [
+    "pakasalan mo ako ulit.",
+    3.47,
+    4.77
+   ],
+   [
+    "Ngayon, sa simbahan naman.",
+    5.07,
+    6.79
+   ]
+  ],
+  "sp": "Ely"
+ },
+ {
+  "id": "c34",
+  "in": 0.35,
+  "out": 8.6,
+  "cap": [
+   [
+    "Oo, Ely.",
+    0.78,
+    1.77
+   ],
+   [
+    "Sa pagkakataong ito,",
+    2.06,
+    3.46
+   ],
+   [
+    "buong puso kong oo.",
+    4.23,
+    5.57
+   ]
+  ],
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c35",
+  "in": 0.95,
+  "out": 8.8,
+  "cap": [
+   [
+    "Salamat, misis.",
+    1.35,
+    2.5
+   ],
+   [
+    "Panghabambuhay na kitang pipiliin.",
+    3.34,
+    5.41
+   ]
+  ],
+  "fo": 0.4,
+  "sp": "Ely"
+ },
+ {
+  "id": "c36",
+  "in": 0.95,
+  "out": 5.2,
+  "cap": [
+   [
+    "Ngayon, wala nang sikreto sa pagitan nating dalawa.",
+    1.48,
+    4.61
+   ]
+  ],
+  "fi": 0.3,
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c37",
+  "in": 1.85,
+  "out": 6.95,
+  "cap": [
+   [
+    "Ikaw ang pinakamagandang nangyari sa buhay ko,",
+    2.28,
+    4.74
+   ],
+   [
+    "Isay.",
+    5.9,
+    6.41
+   ]
+  ],
+  "fx": "barong",
+  "sp": "Ely"
+ },
+ {
+  "id": "c38",
+  "in": 0.7,
+  "out": 7.7,
+  "cap": [
+   [
+    "Salamat, Diyos ko.",
+    1.13,
+    2.5
+   ],
+   [
+    "Napakasaya ko para sa anak ko.",
+    3.82,
+    6.18
+   ]
+  ],
+  "sp": "Nanay Cora"
+ },
+ {
+  "id": "c39",
+  "in": 1.05,
+  "out": 6.25,
+  "cap": [
+   [
+    "Isay, tatanggapin mo ba akong makasama habang-buhay?",
+    1.51,
+    5.77
+   ]
+  ],
+  "fx": "barong",
+  "sp": "Ely"
+ },
+ {
+  "id": "c40",
+  "in": 0.9,
+  "out": 7.7,
+  "cap": [
+   [
+    "Oo.",
+    1.32,
+    1.8
+   ],
+   [
+    "Sa hirap at ginhawa,",
+    3.27,
+    4.74
+   ],
+   [
+    "at sa bawat Paskong darating.",
+    5.29,
+    7.08
+   ]
+  ],
+  "sp": "Clarisse"
+ },
+ {
+  "id": "c41",
+  "in": 0.95,
+  "out": 7.1,
+  "cap": [
+   [
+    "Maaari na ninyong simulan ang inyong bagong buhay",
+    1.39,
+    5.03
+   ],
+   [
+    "bilang mag-asawa.",
+    5.29,
+    6.34
+   ]
+  ],
+  "sp": "Pari"
+ },
+ {
+  "id": "c42",
+  "in": 0.3,
+  "out": 8.3,
+  "cap": [],
+  "silent": 1,
+  "bg": 1,
+  "lev": -28,
+  "fo": 1.0,
+  "sp": "SILENT"
+ }
+]

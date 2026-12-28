@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat Medium,60,&H004ED3FF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,4.5,1,2,60,60,470,1
+Style: Title,Montserrat ExtraBold,80,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,8,60,60,70,1
+Style: Tag,Montserrat ExtraBold,52,&H00000000,&H000000FF,&H004ED3FF,&H004ED3FF,0,0,0,0,100,100,2,0,3,10,0,8,60,60,900,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:04.60,Title,,0,0,0,,{\fad(300,400)}ASAWA KONG\NPULUBI
+Dialogue: 1,0:00:00.40,0:00:04.60,Tag,,0,0,0,,{\fad(300,400)} EPISODE 4 
+Dialogue: 0,0:00:01.02,0:00:04.94,Sub,,0,0,0,,Ngayong araw, magsisimula na ang\Npinakamagandang yugto ng career ko!
+Dialogue: 0,0:00:05.45,0:00:08.63,Sub,,0,0,0,,Babe, bagay na bagay sa\N'yo ang bagong posisyon!
+Dialogue: 0,0:00:09.08,0:00:10.25,Sub,,0,0,0,,Hintayin n'yo lang.
+Dialogue: 0,0:00:10.91,0:00:13.26,Sub,,0,0,0,,Ako na ang susunod\Nna lider dito.
+Dialogue: 0,0:00:13.78,0:00:18.94,Sub,,0,0,0,,Ladies and gentlemen, salubungin\Nnatin ang CEO ng Saavedra Group!
+Dialogue: 0,0:00:24.25,0:00:26.64,Sub,,0,0,0,,Sir Elias, handa\Nna po ang lahat.
+Dialogue: 0,0:00:27.21,0:00:28.38,Sub,,0,0,0,,Sandali...
+Dialogue: 0,0:00:29.10,0:00:30.78,Sub,,0,0,0,,Siya ba ang CEO?
+Dialogue: 0,0:00:31.37,0:00:34.84,Sub,,0,0,0,,Carlo... si Ely 'yan!\NAng asawa ni Isay!
+Dialogue: 0,0:00:35.52,0:00:37.42,Sub,,0,0,0,,Magandang araw\Nsa inyong lahat.
+Dialogue: 0,0:00:37.92,0:00:39.34,Sub,,0,0,0,,Mga panauhin,
+Dialogue: 0,0:00:39.56,0:00:42.90,Sub,,0,0,0,,ipakikilala ko po si\NMr. Elias Saavedra.
+Dialogue: 0,0:00:43.40,0:00:46.07,Sub,,0,0,0,,Sir Elias...\Nmagandang araw po!
+Dialogue: 0,0:00:46.47,0:00:47.63,Sub,,0,0,0,,Mr. Dizon.
+Dialogue: 0,0:00:48.84,0:00:50.99,Sub,,0,0,0,,Magkasama lang tayo\Nkagabi, hindi ba?
+Dialogue: 0,0:00:51.51,0:00:55.75,Sub,,0,0,0,,Sir, excited na po akong simulan\Nang bagong responsibilidad.
+Dialogue: 0,0:00:56.24,0:00:59.51,Sub,,0,0,0,,May desisyon akong kailangang\Nipaalam sa lahat ngayong araw.
+Dialogue: 0,0:00:59.96,0:01:02.72,Sub,,0,0,0,,Hindi matutuloy ang\Npromotion ni Mr. Dizon.
+Dialogue: 0,0:01:03.56,0:01:06.42,Sub,,0,0,0,,Sir, may nagawa\Npo ba akong mali?
+Dialogue: 0,0:01:07.01,0:01:09.55,Sub,,0,0,0,,Ang lider,\Nmarunong rumespeto,
+Dialogue: 0,0:01:09.73,0:01:11.56,Sub,,0,0,0,,hindi manghiya ng kapwa.
+Dialogue: 0,0:01:12.07,0:01:14.84,Sub,,0,0,0,,Sir, isang pagkakamali\Nlang po iyon.
+Dialogue: 0,0:01:15.21,0:01:16.69,Sub,,0,0,0,,Puwede pa bang ayusin?
+Dialogue: 0,0:01:17.14,0:01:20.93,Sub,,0,0,0,,Ang paggalang ay hindi lang\Npara sa mga taong may posisyon.
+Dialogue: 0,0:01:22.93,0:01:26.91,Sub,,0,0,0,,Sir Elias, congratulations\Npo! Ang galing ninyo talaga!
+Dialogue: 0,0:01:27.22,0:01:29.47,Sub,,0,0,0,,Magpinsan po kami ni Isay.
+Dialogue: 0,0:01:29.94,0:01:31.68,Sub,,0,0,0,,Pamilya na po tayo!
+Dialogue: 0,0:01:32.17,0:01:34.27,Sub,,0,0,0,,Salamat, Miss Montemayor.
+Dialogue: 0,0:01:34.99,0:01:37.56,Sub,,0,0,0,,Excuse me, may\Naasikasuhin pa ako.
+Dialogue: 0,0:01:38.84,0:01:39.94,Sub,,0,0,0,,Carlo...
+Dialogue: 0,0:01:40.12,0:01:41.93,Sub,,0,0,0,,siya 'yung minaliit natin.
+Dialogue: 0,0:01:42.54,0:01:45.76,Sub,,0,0,0,,Bakit hindi mo sinabi\Nsa akin ang totoo, Ely?
+Dialogue: 0,0:01:48.10,0:01:49.75,Sub,,0,0,0,,Isay, sandali!
+Dialogue: 0,0:01:50.57,0:01:52.02,Sub,,0,0,0,,Pakinggan mo naman ako.
+Dialogue: 0,0:01:52.59,0:01:55.52,Sub,,0,0,0,,Bakit mo itinago sa\Nakin ang pagkatao mo?
+Dialogue: 0,0:01:56.00,0:01:58.99,Sub,,0,0,0,,Gusto ko lang makita kung\Nmay magmamahal sa akin
+Dialogue: 0,0:01:59.68,0:02:01.45,Sub,,0,0,0,,kahit walang-wala ako.
+Dialogue: 0,0:02:02.69,0:02:03.98,Sub,,0,0,0,,Ikaw lang.
+Dialogue: 0,0:02:04.46,0:02:05.65,Sub,,0,0,0,,Kaya pala...
+Dialogue: 0,0:02:05.65,0:02:08.15,Sub,,0,0,0,,gusto mong mahalin\Nkita bilang ikaw lang.
+Dialogue: 0,0:02:08.66,0:02:11.42,Sub,,0,0,0,,Hindi ko alam kung paano\Nsasabihin nang hindi ka mawawala.
+Dialogue: 0,0:02:11.92,0:02:14.94,Sub,,0,0,0,,Ely, ikaw pa rin\Nang pipiliin ko.
+Dialogue: 0,0:02:15.03,0:02:16.13,Sub,,0,0,0,,Palagi.
+Dialogue: 0,0:02:16.60,0:02:17.89,Sub,,0,0,0,,Patawarin mo ako.
+Dialogue: 0,0:02:19.12,0:02:21.22,Sub,,0,0,0,,Maaari ba kitang\Nligawan ulit?
+Dialogue: 0,0:02:21.68,0:02:24.19,Sub,,0,0,0,,Hindi mo na kailangang\Nmagsimula sa ligaw.
+Dialogue: 0,0:02:24.24,0:02:25.50,Sub,,0,0,0,,Nandito na ako.
+Dialogue: 0,0:02:27.54,0:02:28.47,Sub,,0,0,0,,Isay,
+Dialogue: 0,0:02:28.47,0:02:30.07,Sub,,0,0,0,,pakasalan mo ako ulit.
+Dialogue: 0,0:02:30.07,0:02:32.19,Sub,,0,0,0,,Ngayon, sa simbahan naman.
+Dialogue: 0,0:02:32.84,0:02:34.12,Sub,,0,0,0,,Oo, Ely.
+Dialogue: 0,0:02:34.12,0:02:35.92,Sub,,0,0,0,,Sa pagkakataong ito,
+Dialogue: 0,0:02:36.29,0:02:38.03,Sub,,0,0,0,,buong puso kong oo.
+Dialogue: 0,0:02:41.06,0:02:42.61,Sub,,0,0,0,,Salamat, misis.
+Dialogue: 0,0:02:43.05,0:02:45.52,Sub,,0,0,0,,Panghabambuhay na\Nkitang pipiliin.
+Dialogue: 0,0:02:49.02,0:02:52.55,Sub,,0,0,0,,Ngayon, wala nang sikreto\Nsa pagitan nating dalawa.
+Dialogue: 0,0:02:53.17,0:02:56.03,Sub,,0,0,0,,Ikaw ang pinakamagandang\Nnangyari sa buhay ko,
+Dialogue: 0,0:02:56.79,0:02:57.86,Sub,,0,0,0,,Isay.
+Dialogue: 0,0:02:58.26,0:03:00.03,Sub,,0,0,0,,Salamat, Diyos ko.
+Dialogue: 0,0:03:00.95,0:03:03.71,Sub,,0,0,0,,Napakasaya ko\Npara sa anak ko.
+Dialogue: 0,0:03:05.29,0:03:09.95,Sub,,0,0,0,,Isay, tatanggapin mo ba\Nakong makasama habang-buhay?
+Dialogue: 0,0:03:10.45,0:03:11.55,Sub,,0,0,0,,Oo.
+Dialogue: 0,0:03:12.40,0:03:14.27,Sub,,0,0,0,,Sa hirap at ginhawa,
+Dialogue: 0,0:03:14.42,0:03:16.61,Sub,,0,0,0,,at sa bawat\NPaskong darating.
+Dialogue: 0,0:03:17.27,0:03:21.17,Sub,,0,0,0,,Maaari na ninyong simulan\Nang inyong bagong buhay
+Dialogue: 0,0:03:21.17,0:03:22.62,Sub,,0,0,0,,bilang mag-asawa.
