@@ -28,7 +28,7 @@ def over(fr,o,k,n):
     x=int(o[1]-w/2);y=int(o[2]-h/2+6*np.sin(t*1.7));x0,y0=max(0,x),max(0,y);x1,y1=min(W,x+w),min(H,y+h);q=q[y0-y:y1-y,x0-x:x1-x]
     al=q[...,3:]/255*a*max(e,0);r=fr[y0:y1,x0:x1].astype(np.float32);fr[y0:y1,x0:x1]=np.clip(r*(1-al)+q[...,2::-1]*al,0,255).astype(np.uint8);return fr
 def vid(i,c):
-    sig=re.sub(r'\W','_',f"{i:02d}_{key(c)}_{c['in']}_{c['out']}_{c.get('z',1)}_{c.get('cy',0)}_{c.get('cx',.5)}_{c.get('fo',0)}_{c.get('fi',0)}{c.get('fw',0)}_{c.get('ov','')}{c.get('wi',0)}{c.get('bl','')}{c.get('z2','')}{c.get('wm','')}");out=f'render/{sig}.mp4'
+    sig=re.sub(r'\W','_',f"{i:02d}_{key(c)}_{c['in']}_{c['out']}_{c.get('z',1)}_{c.get('cy',0)}_{c.get('cx',.5)}_{c.get('fo',0)}_{c.get('fi',0)}{c.get('fw',0)}_{c.get('ov','')}{c.get('wi',0)}{'b2' if c.get('bl') else ''}{c.get('z2','')}{c.get('wm','')}");out=f'render/{sig}.mp4'
     n=int(round((c['out']-c['in'])*FPS));c['n']=n
     if os.path.exists(out): return out
     dec=subprocess.Popen(f"ffmpeg -v quiet -ss {c['in']} -i clips/{key(c)}.mp4 -frames:v {n} -vf fps={FPS} -f rawvideo -pix_fmt rgb24 -",shell=True,stdout=subprocess.PIPE)
@@ -44,7 +44,7 @@ def vid(i,c):
                 cw,ch=int(W/zz[0])//2*2,int(H/zz[0])//2*2;x=int((W-cw)*zz[2]);y=int((H-ch)*zz[1]);fr=cv2.resize(fr[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LANCZOS4)
             elif z!=1:
                 cw,ch=int(W/z)//2*2,int(H/z)//2*2;x=int((W-cw)*c.get('cx',.5));y=int((H-ch)*c.get('cy',.2));fr=cv2.resize(fr[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LANCZOS4)
-            if c.get('bl'): fr=(cv2.GaussianBlur(fr,(0,0),14).astype(np.float32)*.62).astype(np.uint8)
+            if c.get('bl'): fr=(cv2.GaussianBlur(fr,(0,0),22).astype(np.float32)*.42).astype(np.uint8)
             for o in c.get('ov',[]): fr=over(fr,o,k,n)
             last=fr
         elif last is None: raise SystemExit('no frames '+c['id'])
