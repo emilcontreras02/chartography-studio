@@ -1,0 +1,303 @@
+[
+ {
+  "id": "f2c27",
+  "start": 0,
+  "end": 7.42,
+  "line": "This is my grandmother's house. You will never walk through this door again.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c01",
+  "start": 7.42,
+  "end": 12.0,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c01",
+  "start": 12.0,
+  "end": 18.08,
+  "line": "Funny. I was about to ask you the same thing.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c02",
+  "start": 18.08,
+  "end": 28.08,
+  "line": "You're being paranoid, Claire. It's only November.",
+  "speaker": "Ryan"
+ },
+ {
+  "id": "f2c03",
+  "start": 28.08,
+  "end": 36.08,
+  "line": "That's exactly what you said the first time.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c04",
+  "start": 36.08,
+  "end": 43.08,
+  "line": "Relax, Tasha. Once the house is in both our names, she's out.",
+  "speaker": "Ryan"
+ },
+ {
+  "id": "f2c06",
+  "start": 43.08,
+  "end": 45.79,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c05",
+  "start": 45.79,
+  "end": 53.42,
+  "line": "No, she doesn't suspect a thing. She's too busy buying soup.",
+  "speaker": "Ryan"
+ },
+ {
+  "id": "f2c06",
+  "start": 53.42,
+  "end": 62.5,
+  "line": "Twenty days, Ryan. Enjoy the house while you can.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c07",
+  "start": 62.5,
+  "end": 70.96,
+  "line": "Okay. Stove's in. This room stays warm even if the power's out for weeks.",
+  "speaker": "Noah"
+ },
+ {
+  "id": "f2c08",
+  "start": 70.96,
+  "end": 76.29,
+  "line": "You gave up your whole weekend. Why are you helping me?",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c09",
+  "start": 76.29,
+  "end": 84.08,
+  "line": "Six winters ago, my truck got stuck in a storm. I called everyone I knew.",
+  "speaker": "Noah"
+ },
+ {
+  "id": "f2c11",
+  "start": 84.08,
+  "end": 86.88,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c10",
+  "start": 86.88,
+  "end": 95.79,
+  "line": "Nobody came. So when somebody says a storm is coming... I show up.",
+  "speaker": "Noah"
+ },
+ {
+  "id": "f2c11",
+  "start": 95.79,
+  "end": 104.67,
+  "line": "Then promise me something. On December third, be inside this house.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c12",
+  "start": 104.67,
+  "end": 111.58,
+  "line": "You sound like you've already lived it.",
+  "speaker": "Noah"
+ },
+ {
+  "id": "f2c13",
+  "start": 111.58,
+  "end": 113.5,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c13",
+  "start": 113.5,
+  "end": 115.71,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c14",
+  "start": 115.71,
+  "end": 122.29,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c15",
+  "start": 122.29,
+  "end": 130.33,
+  "line": "Five days left. Almost ready.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c16",
+  "start": 130.33,
+  "end": 136.25,
+  "line": "Claire! You're home early.",
+  "speaker": "Tasha"
+ },
+ {
+  "id": "f2c17",
+  "start": 136.25,
+  "end": 141.21,
+  "line": "That's my grandmother's necklace.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c18",
+  "start": 141.21,
+  "end": 146.83,
+  "line": "Come on, Claire. She was only looking at it.",
+  "speaker": "Ryan"
+ },
+ {
+  "id": "f2c19",
+  "start": 146.83,
+  "end": 153.21,
+  "line": "Give it back, Tasha. I'm not going to ask again.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c20",
+  "start": 153.21,
+  "end": 158.33,
+  "line": "Fine. It's just an old necklace.",
+  "speaker": "Tasha"
+ },
+ {
+  "id": "f2v21",
+  "start": 158.33,
+  "end": 165.62,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c21",
+  "start": 165.62,
+  "end": 174.25,
+  "line": "Sleep well tonight, Ryan. It's your last night here.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c28",
+  "start": 174.25,
+  "end": 175.58,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c22",
+  "start": 175.58,
+  "end": 183.08,
+  "line": "You packed my things? You're throwing me out over a necklace?",
+  "speaker": "Ryan"
+ },
+ {
+  "id": "f2c23",
+  "start": 183.08,
+  "end": 190.54,
+  "line": "No, Ryan. I'm throwing you out because of her.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c24",
+  "start": 190.54,
+  "end": 199.04,
+  "line": "Claire, please. I'm your best friend. It's not what you think!",
+  "speaker": "Tasha"
+ },
+ {
+  "id": "f2c25",
+  "start": 199.04,
+  "end": 206.25,
+  "line": "I heard the phone call. I heard all of it.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c26",
+  "start": 206.25,
+  "end": 212.96,
+  "line": "You'll be begging me to come back when your little storm hits.",
+  "speaker": "Ryan"
+ },
+ {
+  "id": "f2c27",
+  "start": 212.96,
+  "end": 221.71,
+  "line": "This is my grandmother's house. You will never walk through this door again.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c28",
+  "start": 221.71,
+  "end": 227.54,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c29",
+  "start": 227.54,
+  "end": 234.71,
+  "line": "December third. Not a cloud in the sky. Maybe you were wrong.",
+  "speaker": "Noah"
+ },
+ {
+  "id": "f2c30",
+  "start": 234.71,
+  "end": 239.88,
+  "line": "Give it ten minutes.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2s31",
+  "start": 239.88,
+  "end": 249.29,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c32",
+  "start": 249.29,
+  "end": 257.54,
+  "line": "The whole street just lost power. Claire... how did you know?",
+  "speaker": "Noah"
+ },
+ {
+  "id": "f2c33",
+  "start": 257.54,
+  "end": 268.79,
+  "line": "Because last time... I was the one outside.",
+  "speaker": "Claire"
+ },
+ {
+  "id": "f2c34",
+  "start": 268.79,
+  "end": 276.75,
+  "line": "The heater stopped! Ryan, do something! I can't feel my hands!",
+  "speaker": "Tasha"
+ },
+ {
+  "id": "f2c35",
+  "start": 276.75,
+  "end": 285.33,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "f2c36",
+  "start": 285.33,
+  "end": 297.12,
+  "line": "That's Claire's house. She knew... She knew this whole time.",
+  "speaker": "Ryan"
+ }
+]

@@ -1,0 +1,728 @@
+[
+ {
+  "id": "f2c27",
+  "in": 0.61,
+  "out": 8.04,
+  "cap": [
+   [
+    "This is my grandmother's house.",
+    1.51,
+    2.95
+   ],
+   [
+    "You will never walk through this door again.",
+    4.2,
+    6.44
+   ]
+  ],
+  "part": "cold",
+  "fo": 0.35,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c01",
+  "in": 8.6,
+  "out": 13.2,
+  "cap": [],
+  "part": "t",
+  "dim": 0.6,
+  "title": 1,
+  "fi": 0.7,
+  "fo": 0.3,
+  "lev": -85,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c01",
+  "in": 0.5,
+  "out": 6.58,
+  "cap": [
+   [
+    "Funny.",
+    1.77,
+    2.15
+   ],
+   [
+    "I was about to ask you the same thing.",
+    2.38,
+    3.88
+   ]
+  ],
+  "fi": 0.3,
+  "tag": "20 DAYS BEFORE THE STORM",
+  "part": "m",
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c02",
+  "in": 0.3,
+  "out": 10.3,
+  "cap": [
+   [
+    "You're being paranoid, Claire.",
+    1.16,
+    2.47
+   ],
+   [
+    "It's only November.",
+    3.11,
+    3.91
+   ]
+  ],
+  "sp": "Ryan"
+ },
+ {
+  "id": "f2c03",
+  "in": 3.0,
+  "out": 10.99,
+  "cap": [
+   [
+    "That's exactly what you said the first time.",
+    5.51,
+    7.59
+   ]
+  ],
+  "fo": 0.6,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c04",
+  "in": 0.3,
+  "out": 7.31,
+  "cap": [
+   [
+    "Relax, Tasha.",
+    1.35,
+    2.41
+   ],
+   [
+    "Once the house is in both our names, she's out.",
+    3.43,
+    5.61
+   ]
+  ],
+  "fi": 0.6,
+  "sp": "Ryan"
+ },
+ {
+  "id": "f2c06",
+  "in": 8.2,
+  "out": 10.9,
+  "cap": [],
+  "part": "r",
+  "lev": -85,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c05",
+  "in": 1.4,
+  "out": 9.02,
+  "cap": [
+   [
+    "No, she doesn't suspect a thing.",
+    2.51,
+    4.04
+   ],
+   [
+    "She's too busy buying soup.",
+    5.23,
+    6.82
+   ]
+  ],
+  "sp": "Ryan"
+ },
+ {
+  "id": "f2c06",
+  "in": 0.4,
+  "out": 9.49,
+  "cap": [
+   [
+    "Twenty days, Ryan.",
+    1.58,
+    2.73
+   ],
+   [
+    "Enjoy the house while you can.",
+    4.3,
+    5.89
+   ]
+  ],
+  "fo": 0.6,
+  "part": "m",
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c07",
+  "in": 0.4,
+  "out": 8.84,
+  "cap": [
+   [
+    "Okay. Stove's in.",
+    1.99,
+    3.53
+   ],
+   [
+    "This room stays warm even if the power's out for weeks.",
+    3.91,
+    6.44
+   ]
+  ],
+  "fi": 0.6,
+  "tag": "16 DAYS BEFORE THE STORM",
+  "sp": "Noah"
+ },
+ {
+  "id": "f2c08",
+  "in": 0.3,
+  "out": 5.62,
+  "cap": [
+   [
+    "You gave up your whole weekend.",
+    1.26,
+    2.79
+   ],
+   [
+    "Why are you helping me?",
+    3.98,
+    5.06
+   ]
+  ],
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c09",
+  "in": 0.4,
+  "out": 8.19,
+  "cap": [
+   [
+    "Six winters ago, my truck got stuck in a storm.",
+    1.64,
+    4.17
+   ],
+   [
+    "I called everyone I knew.",
+    4.75,
+    5.89
+   ]
+  ],
+  "sp": "Noah"
+ },
+ {
+  "id": "f2c11",
+  "in": 9.0,
+  "out": 11.8,
+  "cap": [],
+  "part": "r",
+  "lev": -85,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c10",
+  "in": 0.4,
+  "out": 9.31,
+  "cap": [
+   [
+    "Nobody came.",
+    1.51,
+    2.25
+   ],
+   [
+    "So when somebody says a storm is coming...",
+    3.34,
+    5.09
+   ],
+   [
+    "I show up.",
+    5.71,
+    6.31
+   ]
+  ],
+  "sp": "Noah"
+ },
+ {
+  "id": "f2c11",
+  "in": 0.4,
+  "out": 9.29,
+  "cap": [
+   [
+    "Then promise me something.",
+    1.48,
+    2.66
+   ],
+   [
+    "On December third, be inside this house.",
+    4.27,
+    6.89
+   ]
+  ],
+  "part": "m",
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c12",
+  "in": 0.3,
+  "out": 7.23,
+  "cap": [
+   [
+    "You sound like you've already lived it.",
+    2.15,
+    3.53
+   ]
+  ],
+  "fo": 0.6,
+  "sp": "Noah"
+ },
+ {
+  "id": "f2c13",
+  "in": 0.4,
+  "out": 2.3,
+  "cap": [],
+  "fi": 0.5,
+  "lev": -34,
+  "bg": 1,
+  "part": "a",
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c13",
+  "in": 4.1,
+  "out": 6.3,
+  "cap": [],
+  "lev": -34,
+  "bg": 1,
+  "part": "b",
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c14",
+  "in": 0.4,
+  "out": 7.0,
+  "cap": [],
+  "lev": -32,
+  "bg": 1,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c15",
+  "in": 0.3,
+  "out": 8.33,
+  "cap": [
+   [
+    "Five days left.",
+    2.38,
+    3.37
+   ],
+   [
+    "Almost ready.",
+    4.14,
+    4.93
+   ]
+  ],
+  "fo": 0.6,
+  "tag": "5 DAYS BEFORE THE STORM",
+  "wm": 1,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c16",
+  "in": 0.2,
+  "out": 6.12,
+  "cap": [
+   [
+    "Claire!",
+    1.39,
+    1.93
+   ],
+   [
+    "You're home early.",
+    2.76,
+    3.72
+   ]
+  ],
+  "fi": 0.6,
+  "sp": "Tasha"
+ },
+ {
+  "id": "f2c17",
+  "in": 0.3,
+  "out": 5.25,
+  "cap": [
+   [
+    "That's my grandmother's necklace.",
+    1.35,
+    2.95
+   ]
+  ],
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c18",
+  "in": 0.4,
+  "out": 6.04,
+  "cap": [
+   [
+    "Come on, Claire.",
+    1.35,
+    2.15
+   ],
+   [
+    "She was only looking at it.",
+    2.67,
+    3.94
+   ]
+  ],
+  "sp": "Ryan"
+ },
+ {
+  "id": "f2c19",
+  "in": 0.4,
+  "out": 6.79,
+  "cap": [
+   [
+    "Give it back, Tasha.",
+    1.16,
+    2.21
+   ],
+   [
+    "I'm not going to ask again.",
+    3.15,
+    4.29
+   ]
+  ],
+  "z": 1.08,
+  "cx": 0,
+  "cy": 0,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c20",
+  "in": 0.3,
+  "out": 5.42,
+  "cap": [
+   [
+    "Fine. It's just an old necklace.",
+    1.13,
+    3.27
+   ]
+  ],
+  "sp": "Tasha"
+ },
+ {
+  "id": "f2v21",
+  "in": 2.3,
+  "out": 9.6,
+  "cap": [],
+  "z": 1.4,
+  "cx": 0.26,
+  "cy": 0.3,
+  "lev": -85,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c21",
+  "in": 0.5,
+  "out": 9.14,
+  "cap": [
+   [
+    "Sleep well tonight, Ryan.",
+    1.67,
+    2.95
+   ],
+   [
+    "It's your last night here.",
+    4.14,
+    5.54
+   ]
+  ],
+  "z": 1.14,
+  "cx": 0,
+  "cy": 0,
+  "fo": 0.6,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c28",
+  "in": 0.1,
+  "out": 1.45,
+  "cap": [],
+  "part": "a",
+  "fi": 0.5,
+  "lev": -40,
+  "bg": 1,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c22",
+  "in": 0.6,
+  "out": 8.11,
+  "cap": [
+   [
+    "You packed my things?",
+    1.71,
+    2.92
+   ],
+   [
+    "You're throwing me out over a necklace?",
+    4.46,
+    6.21
+   ]
+  ],
+  "tag": "THE NEXT MORNING",
+  "sp": "Ryan"
+ },
+ {
+  "id": "f2c23",
+  "in": 0.7,
+  "out": 8.17,
+  "cap": [
+   [
+    "No, Ryan.",
+    1.67,
+    2.66
+   ],
+   [
+    "I'm throwing you out because of her.",
+    3.69,
+    5.67
+   ]
+  ],
+  "z": 1.13,
+  "cx": 0,
+  "cy": 0,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c24",
+  "in": 0.5,
+  "out": 8.98,
+  "cap": [
+   [
+    "Claire, please.",
+    1.51,
+    2.76
+   ],
+   [
+    "I'm your best friend.",
+    3.27,
+    4.42
+   ],
+   [
+    "It's not what you think!",
+    5.42,
+    6.98
+   ]
+  ],
+  "sp": "Tasha"
+ },
+ {
+  "id": "f2c25",
+  "in": 1.0,
+  "out": 8.21,
+  "cap": [
+   [
+    "I heard the phone call.",
+    2.44,
+    3.46
+   ],
+   [
+    "I heard all of it.",
+    4.3,
+    5.51
+   ]
+  ],
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c26",
+  "in": 0.3,
+  "out": 6.99,
+  "cap": [
+   [
+    "You'll be begging me to come back",
+    1.1,
+    2.57
+   ],
+   [
+    "when your little storm hits.",
+    2.83,
+    4.29
+   ]
+  ],
+  "sp": "Ryan"
+ },
+ {
+  "id": "f2c27",
+  "in": 0.4,
+  "out": 9.14,
+  "cap": [
+   [
+    "This is my grandmother's house.",
+    1.51,
+    2.95
+   ],
+   [
+    "You will never walk through this door again.",
+    4.2,
+    6.44
+   ]
+  ],
+  "part": "m",
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c28",
+  "in": 3.0,
+  "out": 8.85,
+  "cap": [],
+  "part": "b",
+  "fo": 0.8,
+  "lev": -38,
+  "bg": 1,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c29",
+  "in": 0.4,
+  "out": 7.55,
+  "cap": [
+   [
+    "December third.",
+    1.39,
+    2.31
+   ],
+   [
+    "Not a cloud in the sky.\\NMaybe you were wrong.",
+    3.11,
+    5.25
+   ]
+  ],
+  "fi": 0.8,
+  "tag": "DECEMBER 3",
+  "sp": "Noah"
+ },
+ {
+  "id": "f2c30",
+  "in": 0.4,
+  "out": 5.55,
+  "cap": [
+   [
+    "Give it ten minutes.",
+    1.29,
+    2.25
+   ]
+  ],
+  "fo": 0.5,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2s31",
+  "in": 0,
+  "out": 9.4,
+  "cap": [],
+  "nostar": 1,
+  "fi": 0.5,
+  "fo": 0.45,
+  "lev": -85,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c32",
+  "in": 0.3,
+  "out": 8.55,
+  "cap": [
+   [
+    "The whole street just lost power.",
+    1.74,
+    3.24
+   ],
+   [
+    "Claire... how did you know?",
+    4.62,
+    6.25
+   ]
+  ],
+  "fi": 0.4,
+  "sp": "Noah"
+ },
+ {
+  "id": "f2c33",
+  "in": 0.4,
+  "out": 11.65,
+  "cap": [
+   [
+    "Because last time...",
+    4.14,
+    5.06
+   ],
+   [
+    "I was the one outside.",
+    6.28,
+    7.75
+   ]
+  ],
+  "fo": 0.7,
+  "sp": "Claire"
+ },
+ {
+  "id": "f2c34",
+  "in": 0.3,
+  "out": 8.26,
+  "cap": [
+   [
+    "The heater stopped! Ryan, do something!",
+    2.12,
+    5.96
+   ],
+   [
+    "I can't feel my hands!",
+    3.47,
+    5.96
+   ]
+  ],
+  "fi": 0.6,
+  "sp": "Tasha"
+ },
+ {
+  "id": "f2c35",
+  "in": 0.4,
+  "out": 9.0,
+  "cap": [],
+  "lev": -34,
+  "silent": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "f2c36",
+  "in": 0.95,
+  "out": 12.76,
+  "cap": [
+   [
+    "That's Claire's house.",
+    3.05,
+    3.97
+   ],
+   [
+    "She knew...",
+    5.74,
+    6.41
+   ],
+   [
+    "She knew this whole time.",
+    7.56,
+    9.16
+   ]
+  ],
+  "fo": 0.7,
+  "sp": "Ryan"
+ }
+]
