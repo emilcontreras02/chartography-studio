@@ -13,10 +13,10 @@ c('c16',.8,4.6,silent=1,lev=-40,part='a',ov=[['bahay_big',790,420,.44,1.3]],sp=S
 c('c16',4.6,7.4,silent=1,lev=-40,part='b',bl=1,ov=[['bahay_big',540,760,.92,-.6]],sp=S)
 two('c17',"Kunin mo na.","Lahat.",post=1.6,sp='Sabel')
 c('c18',1.2,7.0,silent=1,lev=-30,sp=S)
-c('c19',.8,12.6,silent=1,lev=-28,sp=S)
+c('c19',.8,10.4,silent=1,lev=-28,sp=S)  # house pops back at 10.48
 two('c20',"Isang gabi lang pala","ang kailangan ko.",pre=1.6,post=1.6,sp='Sabel')
 two('c21',"Dito po tayo, Lola.","Walang makakahanap sa atin dito.",pre=1.2,post=.9,tag='TANAY, RIZAL',sp='Sabel')
-c('c22',1.0,7.6,silent=1,lev=-30,sp=S)
+c('c22',.8,5.1,silent=1,lev=-30,sp=S)
 c('c23',.8,6.2,silent=1,lev=-36,part='a',sp=S)
 c('c23',6.2,9.0,silent=1,lev=-40,part='b',bl=1,ov=[['kuta_big',540,760,.92,.05]],sp=S)
 two('c24',"May ilaw, may tubig, may pagkain.","Ligtas na tayo, Lola.",post=1.2,sp='Sabel')

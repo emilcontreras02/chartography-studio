@@ -1,0 +1,25 @@
+Continue our drama "She Left Me to Freeze... So I Locked the Door". Same four people and same faces as in this chat: Claire (played by Pashyy), Ryan, Tasha, Noah. No pictures yet. Write the full shot script of EPISODE 2, "Thirty Days", in simple, natural American English for US viewers.
+
+LENGTH: 31 clips, each generated as a 14 second video and cut after the line. The finished episode must run at least 5 minutes, calm, never rushed.
+
+RULES
+- One speaker per clip. 6 to 16 words per clip. Two short sentences are fine. Real people talking, no speeches, no cliches, no overacting.
+- The other person in the shot stays silent and only reacts.
+- Every clip moves the story. Every scene ends on a small twist or a sting line.
+- No words about money, payment, killing, blood or death. It is "my grandmother's house".
+- 5 clips may be silent (picture only).
+- Landscape 16:9. Locked camera or a very slow dolly. Same positions inside a scene.
+
+STORY
+1. Garage, night, right after Episode 1. Ryan asked "Is there something you're not telling me?" Claire: "Funny. I was about to ask you the same thing." He laughs it off and calls her paranoid. (3 clips)
+2. Dark hallway, later that night. Claire stands behind a half open door and hears Ryan on the phone with Tasha: once the house is in both names, Claire is out. Claire is calm. She already lived this once. (3 clips)
+3. Living room, day. Noah installs the wood stove. Why does he help her? A small, honest moment. He was once stuck in a storm and nobody came. (5 clips)
+4. Silent preparation: Claire and Noah stack firewood, board a window, fill shelves; she crosses days off a calendar until one is left before December. (3 clips, mostly silent)
+5. Living room, evening. Claire comes home early. Tasha is on the couch wearing Claire's grandmother's pearl necklace. Ryan is beside her. Claire asks her to take off the necklace. Quiet and cold. (4 clips)
+6. Front lawn, next day. Suitcases on dry grass. Claire on the porch steps on the LEFT, Ryan and Tasha on the lawn on the RIGHT. She throws them out. The strongest scene of the episode. Ryan mocks the storm. Claire's last line is: "This is my grandmother's house. And neither of you is ever coming back inside." Door shuts. (6 clips)
+7. December 3, evening. Living room with the stove burning, Claire at the window on the LEFT, Noah on the RIGHT. Clear sky at first, Noah gently doubts her. Then the first snow, the lights on the street go out. (4 clips)
+8. Inside Ryan's stuck car, night, blizzard. Ryan driving, Tasha beside him in the hot pink puffer. The whole street is dark. Then they see one house with warm light: Claire's. Ryan understands: "She knew." TO BE CONTINUED. (3 clips; one is a silent wide shot of the dark street with one glowing house)
+
+The first 5 seconds of the video will be a teaser cut from scene 6, so make those lines hit hard.
+
+OUTPUT: only one JSON array in a code block, 31 objects, with these keys: "id" ("f2c01" to "f2c31"), "scene" (1 to 8), "place", "time", "positions" (who is LEFT, CENTER, RIGHT), "speaker" (or "none"), "line", "action" (one sentence, small natural movement), "face" (the speaker's feeling in a few words), "wardrobe".
