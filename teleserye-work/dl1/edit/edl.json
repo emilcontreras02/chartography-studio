@@ -1,0 +1,631 @@
+[
+ {
+  "id": "d1c01",
+  "in": 0.85,
+  "out": 5.0,
+  "cap": [
+   [
+    "Ma, huwag!",
+    1.29,
+    2.37
+   ],
+   [
+    "Anak n'yo rin ako!",
+    2.99,
+    4.45
+   ]
+  ],
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c02",
+  "in": 1.0,
+  "out": 6.1,
+  "cap": [
+   [
+    "Masyado tayong mabigat.",
+    1.29,
+    2.63
+   ],
+   [
+    "May kailangang bumaba... at hindi si Bianca.",
+    3.18,
+    5.54
+   ]
+  ],
+  "sp": "Mama"
+ },
+ {
+  "id": "d1c01",
+  "in": 6.0,
+  "out": 10.25,
+  "cap": [
+   [
+    "Ate, ikaw na lang, ha?",
+    6.449999999999999,
+    7.7299999999999995
+   ],
+   [
+    "Kaya mo naman 'yan, 'di ba?",
+    8.37,
+    9.75
+   ]
+  ],
+  "silent": 1,
+  "bg": 0,
+  "part": "b",
+  "vo": {
+   "k": "d1c03",
+   "a": 1.2000000000000002,
+   "b": 4.7700000000000005,
+   "at": 0.3
+  },
+  "sp": "Bianca (off screen)"
+ },
+ {
+  "id": "d1c04",
+  "in": 0.95,
+  "out": 6.7,
+  "cap": [
+   [
+    "Sabel, ikaw na.",
+    1.23,
+    3.05
+   ],
+   [
+    "Sanay ka namang mag-isa.",
+    4.59,
+    6.21
+   ]
+  ],
+  "sp": "Papa"
+ },
+ {
+  "id": "d1c05",
+  "in": 1.3,
+  "out": 7.1,
+  "cap": [
+   [
+    "Pa... tingnan n'yo naman ako.",
+    2.63,
+    4.26
+   ],
+   [
+    "Kahit ngayon lang.",
+    5.19,
+    6.53
+   ]
+  ],
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c06",
+  "in": 2.1,
+  "out": 6.3,
+  "cap": [],
+  "silent": 1,
+  "lev": -30,
+  "part": "a",
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c30",
+  "in": 1.2,
+  "out": 5.7,
+  "cap": [],
+  "silent": 1,
+  "lev": -28,
+  "part": "a",
+  "wm": 2,
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c08",
+  "in": 0.2,
+  "out": 2.4,
+  "cap": [],
+  "silent": 1,
+  "lev": -31,
+  "part": "a",
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c30",
+  "in": 7.75,
+  "out": 13.95,
+  "cap": [
+   [
+    "Sa una kong buhay,",
+    8.27,
+    9.61
+   ],
+   [
+    "sariling pamilya ko\\Nang nagtulak sa akin.",
+    10.86,
+    13.610000000000001
+   ]
+  ],
+  "silent": 1,
+  "lev": -33,
+  "part": "b",
+  "wm": 2,
+  "fw": 0.55,
+  "vo": {
+   "k": "d1v08",
+   "a": 1.27,
+   "b": 6.8500000000000005,
+   "at": 0.4
+  },
+  "sp": "Sabel (voice-over)"
+ },
+ {
+  "id": "d1c09",
+  "in": 0.95,
+  "out": 6.9,
+  "cap": [
+   [
+    "Ha?",
+    1.39,
+    1.77
+   ],
+   [
+    "Kwarto ko 'to...",
+    2.95,
+    3.91
+   ],
+   [
+    "sa bahay ni Lola.",
+    5.07,
+    6.34
+   ]
+  ],
+  "wi": 0.6,
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c10",
+  "in": 1.8,
+  "out": 5.95,
+  "cap": [
+   [
+    "Anong petsa na?",
+    2.25,
+    3.24
+   ],
+   [
+    "Hindi... hindi pwede 'to.",
+    3.75,
+    5.32
+   ]
+  ],
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c11",
+  "in": 1.05,
+  "out": 7.3,
+  "cap": [
+   [
+    "Labinlimang araw.",
+    1.45,
+    2.66
+   ],
+   [
+    "Labinlimang araw bago ang delubyo.",
+    3.98,
+    6.44
+   ]
+  ],
+  "ov": [
+   [
+    "days",
+    540,
+    225,
+    1.0,
+    3.0
+   ]
+  ],
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c12",
+  "in": 1.0,
+  "out": 3.9,
+  "cap": [],
+  "silent": 1,
+  "lev": -40,
+  "part": "a",
+  "ov": [
+   [
+    "panel",
+    790,
+    470,
+    0.8,
+    1.1
+   ]
+  ],
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c12",
+  "in": 3.9,
+  "out": 6.9,
+  "cap": [],
+  "silent": 1,
+  "lev": -40,
+  "part": "b",
+  "bl": 1,
+  "ov": [
+   [
+    "panel_big",
+    540,
+    760,
+    0.92,
+    -0.6
+   ]
+  ],
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c13",
+  "in": 0.65,
+  "out": 6.5,
+  "cap": [
+   [
+    "Sistema ng Kuta?",
+    1.03,
+    2.31
+   ],
+   [
+    "Tutulungan mo ba ako?",
+    4.27,
+    5.89
+   ]
+  ],
+  "wm": 1,
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c14",
+  "in": 0.45,
+  "out": 6.28,
+  "cap": [
+   [
+    "Bianca, sa 'yo na 'tong huling tocino.",
+    1.16,
+    3.53
+   ],
+   [
+    "Si Sabel, busog na 'yan.",
+    4.04,
+    5.38
+   ]
+  ],
+  "sp": "Mama"
+ },
+ {
+  "id": "d1c15",
+  "in": 0.95,
+  "out": 6.2,
+  "cap": [
+   [
+    "Ate,\\Nkanin na lang sa 'yo, ha?",
+    1.26,
+    3.27
+   ],
+   [
+    "Hindi ka naman maarte, 'di ba?",
+    4.17,
+    5.64
+   ]
+  ],
+  "z": 1.08,
+  "cy": 0,
+  "sp": "Bianca"
+ },
+ {
+  "id": "d1c18",
+  "in": 6.3,
+  "out": 8.5,
+  "cap": [],
+  "silent": 1,
+  "lev": -42,
+  "part": "r",
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c16",
+  "in": 0.7,
+  "out": 5.9,
+  "cap": [
+   [
+    "Sabel, ano ba 'yang mukha mo?",
+    1.0,
+    2.47
+   ],
+   [
+    "Umagang-umaga,\\Nang bigat mong tingnan.",
+    3.02,
+    5.41
+   ]
+  ],
+  "z": 1.08,
+  "cy": 0,
+  "sp": "Papa"
+ },
+ {
+  "id": "d1c17",
+  "in": 1.5,
+  "out": 7.4,
+  "cap": [
+   [
+    "Ibigay mo na kay Bianca 'tong bahay ni Lola.",
+    1.83,
+    4.04
+   ],
+   [
+    "Ikaw naman, kaya mo nang mag-isa.",
+    4.75,
+    6.92
+   ]
+  ],
+  "sp": "Mama"
+ },
+ {
+  "id": "d1c18",
+  "in": 0.55,
+  "out": 4.5,
+  "cap": [
+   [
+    "Sige po.",
+    1.26,
+    1.89
+   ],
+   [
+    "Ibibigay ko.",
+    2.67,
+    3.49
+   ]
+  ],
+  "part": "a",
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c19",
+  "in": 1.2,
+  "out": 5.4,
+  "cap": [
+   [
+    "O, ayan!",
+    1.67,
+    2.53
+   ],
+   [
+    "Marunong ka rin palang maging anak.",
+    3.21,
+    4.77
+   ]
+  ],
+  "z": 1.08,
+  "cy": 0,
+  "sp": "Papa"
+ },
+ {
+  "id": "d1c20",
+  "in": 2.6,
+  "out": 8.4,
+  "cap": [
+   [
+    "Sa ikatlong araw, pipirma ako.",
+    3.27,
+    5.16
+   ],
+   [
+    "Pero may isa lang akong hihilingin.",
+    6.35,
+    8.01
+   ]
+  ],
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c21",
+  "in": 0.8,
+  "out": 7.6,
+  "cap": [
+   [
+    "Isang gabi.",
+    1.16,
+    2.25
+   ],
+   [
+    "Ako lang mag-isa rito.",
+    3.24,
+    4.61
+   ],
+   [
+    "Magpapaalam lang ako kay Lola.",
+    5.29,
+    7.14
+   ]
+  ],
+  "z": 1.15,
+  "cy": 0.05,
+  "cx": 0.5,
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c22",
+  "in": 0.8,
+  "out": 7.5,
+  "cap": [
+   [
+    "Isang gabi lang pala, Ate!",
+    1.1,
+    2.73
+   ],
+   [
+    "Basta pagbalik namin, akin na ang kwarto mo.",
+    4.27,
+    6.69
+   ]
+  ],
+  "z": 1.08,
+  "cy": 0,
+  "sp": "Bianca"
+ },
+ {
+  "id": "d1c23",
+  "in": 0.98,
+  "out": 4.79,
+  "cap": [
+   [
+    "Kailangan ko ng lugar na walang makakahanap sa akin.",
+    1.48,
+    4.29
+   ]
+  ],
+  "z2": [
+   2.3333,
+   1.2,
+   0.1,
+   0.5
+  ],
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c24",
+  "in": 0.8,
+  "out": 3.6,
+  "cap": [],
+  "silent": 1,
+  "lev": -40,
+  "part": "a",
+  "ov": [
+   [
+    "map",
+    790,
+    470,
+    0.8,
+    1.1
+   ]
+  ],
+  "wm": 1,
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c24",
+  "in": 3.6,
+  "out": 6.3,
+  "cap": [],
+  "silent": 1,
+  "lev": -40,
+  "part": "b",
+  "bl": 1,
+  "ov": [
+   [
+    "map_big",
+    540,
+    760,
+    0.92,
+    -0.6
+   ]
+  ],
+  "sp": "SILENT"
+ },
+ {
+  "id": "d1c25",
+  "in": 1.0,
+  "out": 8.3,
+  "cap": [
+   [
+    "Tanay...",
+    1.35,
+    2.09
+   ],
+   [
+    "Isang lumang tunnel.",
+    3.21,
+    4.52
+   ],
+   [
+    "Dito ako magsisimula.",
+    5.83,
+    7.27
+   ]
+  ],
+  "z": 1.17,
+  "cy": 0,
+  "cx": 0.45,
+  "sp": "Sabel"
+ },
+ {
+  "id": "d1c26",
+  "in": 0.8,
+  "out": 6.6,
+  "cap": [
+   [
+    "Pagkapirma niya, palayasin na natin siya.",
+    1.19,
+    3.81
+   ],
+   [
+    "Hindi na natin siya kailangan.",
+    4.78,
+    6.21
+   ]
+  ],
+  "sp": "Mama"
+ },
+ {
+  "id": "d1c27",
+  "in": 0.75,
+  "out": 3.0,
+  "cap": [
+   [
+    "Eh kung umiyak siya, Ma?",
+    1.07,
+    2.28
+   ]
+  ],
+  "z": 1.55,
+  "cx": 1,
+  "cy": 0.35,
+  "sp": "Bianca"
+ },
+ {
+  "id": "d1c28",
+  "in": 0.95,
+  "out": 5.1,
+  "cap": [
+   [
+    "Hayaan mo siyang umiyak.",
+    1.23,
+    2.41
+   ],
+   [
+    "Sanay naman 'yan.",
+    3.27,
+    4.29
+   ]
+  ],
+  "z": 1.55,
+  "cx": 0,
+  "cy": 0.35,
+  "sp": "Mama"
+ },
+ {
+  "id": "d1c29",
+  "in": 2.3,
+  "out": 9.68,
+  "cap": [
+   [
+    "Hindi na ako ang maiiwan sa kalsada ngayon.",
+    5.48,
+    7.78
+   ]
+  ],
+  "fo": 0.5,
+  "sp": "Sabel"
+ }
+]

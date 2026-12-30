@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat Medium,60,&H004ED3FF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,4.5,1,2,60,60,470,1
+Style: Title,Montserrat ExtraBold,80,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,8,60,60,70,1
+Style: Tag,Montserrat ExtraBold,52,&H00000000,&H000000FF,&H004ED3FF,&H004ED3FF,0,0,0,0,100,100,2,0,3,10,0,8,60,60,285,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:04.60,Title,,0,0,0,,{\fad(300,400)}15 ARAW BAGO\NANG DELUBYO
+Dialogue: 1,0:00:00.40,0:00:04.60,Tag,,0,0,0,,{\fad(300,400)} EPISODE 1 
+Dialogue: 0,0:00:00.39,0:00:01.87,Sub,,0,0,0,,Ma, huwag!
+Dialogue: 0,0:00:02.09,0:00:03.95,Sub,,0,0,0,,Anak n'yo rin ako!
+Dialogue: 0,0:00:04.41,0:00:06.15,Sub,,0,0,0,,Masyado tayong mabigat.
+Dialogue: 0,0:00:06.30,0:00:09.06,Sub,,0,0,0,,May kailangang bumaba...\Nat hindi si Bianca.
+Dialogue: 0,0:00:09.65,0:00:11.33,Sub,,0,0,0,,Ate, ikaw na lang, ha?
+Dialogue: 0,0:00:11.57,0:00:13.35,Sub,,0,0,0,,Kaya mo naman 'yan, 'di ba?
+Dialogue: 0,0:00:13.73,0:00:15.95,Sub,,0,0,0,,Sabel, ikaw na.
+Dialogue: 0,0:00:17.09,0:00:19.11,Sub,,0,0,0,,Sanay ka namang mag-isa.
+Dialogue: 0,0:00:20.53,0:00:22.56,Sub,,0,0,0,,Pa... tingnan\Nn'yo naman ako.
+Dialogue: 0,0:00:23.09,0:00:24.83,Sub,,0,0,0,,Kahit ngayon lang.
+Dialogue: 0,0:00:36.43,0:00:38.17,Sub,,0,0,0,,Sa una kong buhay,
+Dialogue: 0,0:00:39.02,0:00:42.15,Sub,,0,0,0,,sariling pamilya ko\Nang nagtulak sa akin.
+Dialogue: 0,0:00:42.56,0:00:43.66,Sub,,0,0,0,,Ha?
+Dialogue: 0,0:00:44.12,0:00:45.48,Sub,,0,0,0,,Kwarto ko 'to...
+Dialogue: 0,0:00:46.24,0:00:47.91,Sub,,0,0,0,,sa bahay ni Lola.
+Dialogue: 0,0:00:48.53,0:00:49.92,Sub,,0,0,0,,Anong petsa na?
+Dialogue: 0,0:00:50.03,0:00:52.00,Sub,,0,0,0,,Hindi... hindi pwede 'to.
+Dialogue: 0,0:00:52.64,0:00:54.25,Sub,,0,0,0,,Labinlimang araw.
+Dialogue: 0,0:00:55.17,0:00:58.03,Sub,,0,0,0,,Labinlimang araw\Nbago ang delubyo.
+Dialogue: 0,0:01:04.79,0:01:06.47,Sub,,0,0,0,,Sistema ng Kuta?
+Dialogue: 0,0:01:08.03,0:01:10.05,Sub,,0,0,0,,Tutulungan mo ba ako?
+Dialogue: 0,0:01:10.95,0:01:13.72,Sub,,0,0,0,,Bianca, sa 'yo na\N'tong huling tocino.
+Dialogue: 0,0:01:13.83,0:01:15.57,Sub,,0,0,0,,Si Sabel, busog na 'yan.
+Dialogue: 0,0:01:16.39,0:01:18.80,Sub,,0,0,0,,Ate,\Nkanin na lang sa 'yo, ha?
+Dialogue: 0,0:01:19.30,0:01:21.16,Sub,,0,0,0,,Hindi ka naman\Nmaarte, 'di ba?
+Dialogue: 0,0:01:23.83,0:01:25.70,Sub,,0,0,0,,Sabel, ano ba\N'yang mukha mo?
+Dialogue: 0,0:01:25.85,0:01:28.64,Sub,,0,0,0,,Umagang-umaga,\Nang bigat mong tingnan.
+Dialogue: 0,0:01:29.07,0:01:31.68,Sub,,0,0,0,,Ibigay mo na kay Bianca\N'tong bahay ni Lola.
+Dialogue: 0,0:01:31.99,0:01:34.56,Sub,,0,0,0,,Ikaw naman, kaya\Nmo nang mag-isa.
+Dialogue: 0,0:01:35.37,0:01:36.47,Sub,,0,0,0,,Sige po.
+Dialogue: 0,0:01:36.78,0:01:38.00,Sub,,0,0,0,,Ibibigay ko.
+Dialogue: 0,0:01:39.09,0:01:40.35,Sub,,0,0,0,,O, ayan!
+Dialogue: 0,0:01:40.63,0:01:42.59,Sub,,0,0,0,,Marunong ka rin\Npalang maging anak.
+Dialogue: 0,0:01:43.49,0:01:45.78,Sub,,0,0,0,,Sa ikatlong araw,\Npipirma ako.
+Dialogue: 0,0:01:46.57,0:01:48.63,Sub,,0,0,0,,Pero may isa lang\Nakong hihilingin.
+Dialogue: 0,0:01:48.98,0:01:50.47,Sub,,0,0,0,,Isang gabi.
+Dialogue: 0,0:01:51.06,0:01:52.83,Sub,,0,0,0,,Ako lang mag-isa rito.
+Dialogue: 0,0:01:53.11,0:01:55.36,Sub,,0,0,0,,Magpapaalam lang\Nako kay Lola.
+Dialogue: 0,0:01:55.71,0:01:57.74,Sub,,0,0,0,,Isang gabi lang pala, Ate!
+Dialogue: 0,0:01:58.88,0:02:01.70,Sub,,0,0,0,,Basta pagbalik namin,\Nakin na ang kwarto mo.
+Dialogue: 0,0:02:02.62,0:02:05.83,Sub,,0,0,0,,Kailangan ko ng lugar na\Nwalang makakahanap sa akin.
+Dialogue: 0,0:02:11.76,0:02:12.90,Sub,,0,0,0,,Tanay...
+Dialogue: 0,0:02:13.62,0:02:15.33,Sub,,0,0,0,,Isang lumang tunnel.
+Dialogue: 0,0:02:16.24,0:02:18.08,Sub,,0,0,0,,Dito ako magsisimula.
+Dialogue: 0,0:02:19.09,0:02:22.11,Sub,,0,0,0,,Pagkapirma niya,\Npalayasin na natin siya.
+Dialogue: 0,0:02:22.68,0:02:24.51,Sub,,0,0,0,,Hindi na natin\Nsiya kailangan.
+Dialogue: 0,0:02:24.81,0:02:26.42,Sub,,0,0,0,,Eh kung umiyak siya, Ma?
+Dialogue: 0,0:02:27.02,0:02:28.60,Sub,,0,0,0,,Hayaan mo siyang umiyak.
+Dialogue: 0,0:02:29.06,0:02:30.48,Sub,,0,0,0,,Sanay naman 'yan.
+Dialogue: 0,0:02:34.09,0:02:36.79,Sub,,0,0,0,,Hindi na ako ang maiiwan\Nsa kalsada ngayon.

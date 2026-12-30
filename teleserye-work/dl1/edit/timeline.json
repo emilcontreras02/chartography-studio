@@ -1,0 +1,233 @@
+[
+ {
+  "id": "d1c01",
+  "start": 0,
+  "end": 4.17,
+  "line": "Ma, huwag! Anak n'yo rin ako!",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c02",
+  "start": 4.17,
+  "end": 9.25,
+  "line": "Masyado tayong mabigat. May kailangang bumaba... at hindi si Bianca.",
+  "speaker": "Mama"
+ },
+ {
+  "id": "d1c01",
+  "start": 9.25,
+  "end": 13.5,
+  "line": "Ate, ikaw na lang, ha? Kaya mo naman 'yan, 'di ba?",
+  "speaker": "Bianca (off screen)"
+ },
+ {
+  "id": "d1c04",
+  "start": 13.5,
+  "end": 19.25,
+  "line": "Sabel, ikaw na. Sanay ka namang mag-isa.",
+  "speaker": "Papa"
+ },
+ {
+  "id": "d1c05",
+  "start": 19.25,
+  "end": 25.04,
+  "line": "Pa... tingnan n'yo naman ako. Kahit ngayon lang.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c06",
+  "start": 25.04,
+  "end": 29.25,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c30",
+  "start": 29.25,
+  "end": 33.75,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c08",
+  "start": 33.75,
+  "end": 35.96,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c30",
+  "start": 35.96,
+  "end": 42.17,
+  "line": "Sa una kong buhay, sariling pamilya ko ang nagtulak sa akin.",
+  "speaker": "Sabel (voice-over)"
+ },
+ {
+  "id": "d1c09",
+  "start": 42.17,
+  "end": 48.13,
+  "line": "Ha? Kwarto ko 'to... sa bahay ni Lola.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c10",
+  "start": 48.13,
+  "end": 52.29,
+  "line": "Anong petsa na? Hindi... hindi pwede 'to.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c11",
+  "start": 52.29,
+  "end": 58.54,
+  "line": "Labinlimang araw. Labinlimang araw bago ang delubyo.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c12",
+  "start": 58.54,
+  "end": 61.46,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c12",
+  "start": 61.46,
+  "end": 64.46,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c13",
+  "start": 64.46,
+  "end": 70.29,
+  "line": "Sistema ng Kuta? Tutulungan mo ba ako?",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c14",
+  "start": 70.29,
+  "end": 76.12,
+  "line": "Bianca, sa 'yo na 'tong huling tocino. Si Sabel, busog na 'yan.",
+  "speaker": "Mama"
+ },
+ {
+  "id": "d1c15",
+  "start": 76.12,
+  "end": 81.38,
+  "line": "Ate, kanin na lang sa 'yo, ha? Hindi ka naman maarte, 'di ba?",
+  "speaker": "Bianca"
+ },
+ {
+  "id": "d1c18",
+  "start": 81.38,
+  "end": 83.58,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c16",
+  "start": 83.58,
+  "end": 88.79,
+  "line": "Sabel, ano ba 'yang mukha mo? Umagang-umaga, ang bigat mong tingnan.",
+  "speaker": "Papa"
+ },
+ {
+  "id": "d1c17",
+  "start": 88.79,
+  "end": 94.71,
+  "line": "Ibigay mo na kay Bianca 'tong bahay ni Lola. Ikaw naman, kaya mo nang mag-isa.",
+  "speaker": "Mama"
+ },
+ {
+  "id": "d1c18",
+  "start": 94.71,
+  "end": 98.67,
+  "line": "Sige po. Ibibigay ko.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c19",
+  "start": 98.67,
+  "end": 102.87,
+  "line": "O, ayan! Marunong ka rin palang maging anak.",
+  "speaker": "Papa"
+ },
+ {
+  "id": "d1c20",
+  "start": 102.87,
+  "end": 108.67,
+  "line": "Sa ikatlong araw, pipirma ako. Pero may isa lang akong hihilingin.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c21",
+  "start": 108.67,
+  "end": 115.46,
+  "line": "Isang gabi. Ako lang mag-isa rito. Magpapaalam lang ako kay Lola.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c22",
+  "start": 115.46,
+  "end": 122.17,
+  "line": "Isang gabi lang pala, Ate! Basta pagbalik namin, akin na ang kwarto mo.",
+  "speaker": "Bianca"
+ },
+ {
+  "id": "d1c23",
+  "start": 122.17,
+  "end": 125.96,
+  "line": "Kailangan ko ng lugar na walang makakahanap sa akin.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c24",
+  "start": 125.96,
+  "end": 128.75,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c24",
+  "start": 128.75,
+  "end": 131.46,
+  "line": "",
+  "speaker": "SILENT"
+ },
+ {
+  "id": "d1c25",
+  "start": 131.46,
+  "end": 138.75,
+  "line": "Tanay... Isang lumang tunnel. Dito ako magsisimula.",
+  "speaker": "Sabel"
+ },
+ {
+  "id": "d1c26",
+  "start": 138.75,
+  "end": 144.54,
+  "line": "Pagkapirma niya, palayasin na natin siya. Hindi na natin siya kailangan.",
+  "speaker": "Mama"
+ },
+ {
+  "id": "d1c27",
+  "start": 144.54,
+  "end": 146.79,
+  "line": "Eh kung umiyak siya, Ma?",
+  "speaker": "Bianca"
+ },
+ {
+  "id": "d1c28",
+  "start": 146.79,
+  "end": 150.96,
+  "line": "Hayaan mo siyang umiyak. Sanay naman 'yan.",
+  "speaker": "Mama"
+ },
+ {
+  "id": "d1c29",
+  "start": 150.96,
+  "end": 158.33,
+  "line": "Hindi na ako ang maiiwan sa kalsada ngayon.",
+  "speaker": "Sabel"
+ }
+]
