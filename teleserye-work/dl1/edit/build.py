@@ -75,7 +75,7 @@ def bed(parts,total,db):
 files=[];st=[];t=0
 for i,c in enumerate(E): files.append(vid(i,c));st.append(t);t+=c['n']/FPS
 body=t;CARD=3.5;total=t+CARD
-sh(f"ffmpeg -v error -y -f lavfi -i color=black:s={W}x{H}:r={FPS}:d={CARD} -vf \"drawtext=fontfile={FD}/anton/Anton-Regular.ttf:text='ITUTULOY':fontcolor=0xFFD34E:fontsize=150:x=(w-tw)/2:y=(h-th)/2:alpha='min(1,t/0.6)',drawtext=fontfile=gfx/mont.ttf:text='Abangan ang Episode 2':fontcolor=white:fontsize=50:x=(w-tw)/2:y=(h/2)+120:alpha='min(1,max(0,(t-0.5)/0.6))'\" -c:v libx264 -preset veryfast -crf 15 -pix_fmt yuv420p render/card.mp4")
+sh(f"ffmpeg -v error -y -f lavfi -i color=black:s={W}x{H}:r={FPS}:d={CARD} -vf \"drawtext=fontfile={FD}/anton/Anton-Regular.ttf:text='ITUTULOY':fontcolor=0xFFD34E:fontsize=150:x=(w-tw)/2:y=(h-th)/2:alpha='min(1,t/0.6)',drawtext=fontfile=gfx/mont700.ttf:text='Abangan ang Episode 2':fontcolor=white:fontsize=60:x=(w-tw)/2:y=(h/2)+120:alpha='min(1,max(0,(t-0.5)/0.6))'\" -c:v libx264 -preset veryfast -crf 15 -pix_fmt yuv420p render/card.mp4")
 open('concat.txt','w').write(''.join(f"file '{f}'\n" for f in files+['render/card.mp4']))
 sh('ffmpeg -v error -y -f concat -safe 0 -i concat.txt -c copy joined.mp4')
 # ---- audio
@@ -129,10 +129,13 @@ put(sp0('d1c29')-.3,hit(2,48),.16)
 a,b=T('d1c08','a'),T('d1c30','b');put(a-1.2,beat(b-a+3.0),.28)
 a=T('d1c10');b=T('d1c12','a');put(a,beat(b-a),.21)
 put(body-.25,WW,.30);put(body+.15,hit(2.6,50),.17)
-np.concatenate([mix+fx[:,None]]).astype(np.float32).tofile('mix.raw')
+eng=raw('d1c07')[int(.9*SR):int(4.6*SR)];eng=eng*(10**(-27/20)/rms(eng));q=len(eng);eng*=np.interp(np.arange(q)/SR,[0,.25,1.4,3.7],[0,1,.7,0])[:,None].astype(np.float32);p=int((T('d1c30','a')-.3)*SR);mix[p:p+q]+=eng
+mix.astype(np.float32).tofile('mix.raw')
 I=f"-f f32le -ar {SR} -ac 2 -i mix.raw";LN="highpass=f=60,acompressor=threshold=-22dB:ratio=2.2:attack=12:release=180:makeup=2"
 r=subprocess.run(f"ffmpeg -hide_banner {I} -af {LN},loudnorm=I=-14:TP=-2:LRA=9:print_format=json -f null -",shell=True,capture_output=True,text=True).stderr;m=json.loads(r[r.rfind('{'):r.rfind('}')+1])
 sh(f"ffmpeg -v error -y {I} -af \"{LN},loudnorm=I=-14:TP=-2:LRA=9:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.78:level=false\" -ar {SR} -c:a pcm_s16le mixn.wav")
+import soundfile as sf
+vx,_=sf.read('mixn.wav',dtype='float32');n_=min(len(vx),len(fx));pk=10**(-15/20);f2=fx[:n_]*1.6;env=np.maximum.reduceat(np.abs(f2),np.arange(0,n_,SR//20)).repeat(SR//20)[:n_];kk=np.hanning(SR//10);env=np.maximum(env,np.convolve(env,kk/kk.sum(),'same'));f2=f2*np.minimum(1,pk/np.maximum(env,1e-6));vx[:n_]+=f2[:,None].astype(np.float32);sf.write('mixn.wav',np.clip(vx,-.82,.82),SR,subtype='PCM_16')
 # ---- captions
 def ts(x):return f"{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}"
 def wrap(s,n=27):
