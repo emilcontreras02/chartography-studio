@@ -1,0 +1,123 @@
+{
+ "title": [
+  "THE 10 BIGGEST LOTTERY JACKPOTS IN US HISTORY",
+  "Ranked by advertised jackpot (Powerball + Mega Millions)"
+ ],
+ "source": "Sources: Wikipedia, Lottery jackpot records (Dec 14, 2026) \u00b7 Powerball.com all-time list via IndyStar (Dec 27, 2026)",
+ "items": [
+  {
+   "rank": 10,
+   "game": "Powerball",
+   "when": "April 2024",
+   "where": "Oregon",
+   "adv": 1.326,
+   "cash": 621.0,
+   "tickets": 1,
+   "seg": 4,
+   "cue": "three two six"
+  },
+  {
+   "rank": 9,
+   "game": "Mega Millions",
+   "when": "July 29, 2022",
+   "where": "Illinois",
+   "adv": 1.337,
+   "cash": 780.5,
+   "tickets": 1,
+   "seg": 5,
+   "cue": "point three seven billion"
+  },
+  {
+   "rank": 8,
+   "game": "Mega Millions",
+   "when": "Jan 13, 2023",
+   "where": "Maine",
+   "adv": 1.35,
+   "cash": 724.6,
+   "tickets": 1,
+   "seg": 6,
+   "cue": "three five billion"
+  },
+  {
+   "rank": 7,
+   "game": "Mega Millions",
+   "when": "Oct 23, 2018",
+   "where": "South Carolina",
+   "adv": 1.537,
+   "cash": 877.8,
+   "tickets": 1,
+   "seg": 7,
+   "cue": "five three seven"
+  },
+  {
+   "rank": 6,
+   "game": "Powerball",
+   "when": "Jan 13, 2016",
+   "where": "CA \u00b7 FL \u00b7 TN",
+   "adv": 1.586,
+   "cash": 983.5,
+   "tickets": 3,
+   "seg": 9,
+   "cue": "five eight six"
+  },
+  {
+   "rank": 5,
+   "game": "Mega Millions",
+   "when": "Aug 8, 2023",
+   "where": "Florida",
+   "adv": 1.602,
+   "cash": 794.2,
+   "tickets": 1,
+   "seg": 12,
+   "cue": "six o two"
+  },
+  {
+   "rank": 4,
+   "game": "Powerball",
+   "when": "Oct 11, 2023",
+   "where": "California",
+   "adv": 1.765,
+   "cash": 774.1,
+   "tickets": 1,
+   "seg": 13,
+   "cue": "seven six five"
+  },
+  {
+   "rank": 3,
+   "game": "Powerball",
+   "when": "Sep 6, 2025",
+   "where": "Missouri \u00b7 Texas",
+   "adv": 1.787,
+   "cash": 820.6,
+   "tickets": 2,
+   "seg": 14,
+   "cue": "seven eight seven"
+  },
+  {
+   "rank": 2,
+   "game": "Powerball",
+   "when": "Dec 24, 2025",
+   "where": "Arkansas",
+   "adv": 1.817,
+   "cash": 834.9,
+   "tickets": 1,
+   "seg": 16,
+   "cue": "eight one seven"
+  },
+  {
+   "rank": 1,
+   "game": "Powerball",
+   "when": "Nov 7, 2022",
+   "where": "California",
+   "adv": 2.04,
+   "cash": 997.6,
+   "tickets": 1,
+   "seg": 17,
+   "cue": "two point o four"
+  }
+ ],
+ "cta": {
+  "question": "Lump sum or 30 payments: which would you take?",
+  "next": "A new money story every Tuesday and Saturday"
+ }
+}

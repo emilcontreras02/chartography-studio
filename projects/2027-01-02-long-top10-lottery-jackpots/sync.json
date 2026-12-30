@@ -1,0 +1,464 @@
+[
+ {
+  "phrase": "november seventh",
+  "time": 0.0,
+  "match": 1.0,
+  "heard": "november seventh"
+ },
+ {
+  "phrase": "technical problems",
+  "time": 4.7,
+  "match": 1.0,
+  "heard": "technical problems"
+ },
+ {
+  "phrase": "one ticket sold",
+  "time": 7.42,
+  "match": 1.0,
+  "heard": "one ticket sold"
+ },
+ {
+  "phrase": "two point o four",
+  "time": 12.86,
+  "match": 1.0,
+  "heard": "two point o four"
+ },
+ {
+  "phrase": "less than half of",
+  "time": 17.75,
+  "match": 1.0,
+  "heard": "less than half of"
+ },
+ {
+  "phrase": "before taxes",
+  "time": 19.51,
+  "match": 1.0,
+  "heard": "before taxes"
+ },
+ {
+  "phrase": "these are the ten",
+  "time": 22.99,
+  "match": 0.75,
+  "heard": "are the ten biggest"
+ },
+ {
+  "phrase": "one measure for all",
+  "time": 29.43,
+  "match": 1.0,
+  "heard": "one measure for all"
+ },
+ {
+  "phrase": "number on the billboard",
+  "time": 33.22,
+  "match": 1.0,
+  "heard": "number on the billboard"
+ },
+ {
+  "phrase": "record lists on",
+  "time": 35.82,
+  "match": 1.0,
+  "heard": "record lists on"
+ },
+ {
+  "phrase": "rank them again",
+  "time": 40.26,
+  "match": 1.0,
+  "heard": "rank them again"
+ },
+ {
+  "phrase": "actually existed",
+  "time": 43.06,
+  "match": 1.0,
+  "heard": "actually existed"
+ },
+ {
+  "phrase": "three two six",
+  "time": 53.76,
+  "match": 1.0,
+  "heard": "three two six"
+ },
+ {
+  "phrase": "six hundred twenty one",
+  "time": 57.36,
+  "match": 1.0,
+  "heard": "six hundred twenty one"
+ },
+ {
+  "phrase": "less than half",
+  "time": 59.24,
+  "match": 1.0,
+  "heard": "less than half"
+ },
+ {
+  "phrase": "point three seven billion",
+  "time": 66.33,
+  "match": 1.0,
+  "heard": "point three seven billion"
+ },
+ {
+  "phrase": "seven hundred eighty point",
+  "time": 69.93,
+  "match": 1.0,
+  "heard": "seven hundred eighty point"
+ },
+ {
+  "phrase": "three five billion",
+  "time": 79.49,
+  "match": 1.0,
+  "heard": "three five billion"
+ },
+ {
+  "phrase": "seven hundred and twenty four",
+  "time": 81.97,
+  "match": 1.0,
+  "heard": "seven hundred and twenty four"
+ },
+ {
+  "phrase": "five three seven",
+  "time": 91.17,
+  "match": 1.0,
+  "heard": "five three seven"
+ },
+ {
+  "phrase": "eight hundred and seventy seven",
+  "time": 94.61,
+  "match": 1.0,
+  "heard": "eight hundred and seventy seven"
+ },
+ {
+  "phrase": "keep that number",
+  "time": 97.45,
+  "match": 1.0,
+  "heard": "keep that number"
+ },
+ {
+  "phrase": "five eight six",
+  "time": 107.25,
+  "match": 1.0,
+  "heard": "five eight six"
+ },
+ {
+  "phrase": "first american jackpot",
+  "time": 109.78,
+  "match": 1.0,
+  "heard": "first american jackpot"
+ },
+ {
+  "phrase": "three tickets shared",
+  "time": 112.86,
+  "match": 1.0,
+  "heard": "three tickets shared"
+ },
+ {
+  "phrase": "three hundred and twenty seven",
+  "time": 119.06,
+  "match": 1.0,
+  "heard": "three hundred and twenty seven"
+ },
+ {
+  "phrase": "not a pile of",
+  "time": 123.1,
+  "match": 1.0,
+  "heard": "not a pile of"
+ },
+ {
+  "phrase": "thirty yearly payments",
+  "time": 124.9,
+  "match": 1.0,
+  "heard": "thirty yearly payments"
+ },
+ {
+  "phrase": "twenty nine years",
+  "time": 127.02,
+  "match": 1.0,
+  "heard": "twenty nine years"
+ },
+ {
+  "phrase": "five per cent bigger",
+  "time": 129.05,
+  "match": 1.0,
+  "heard": "five per cent bigger"
+ },
+ {
+  "phrase": "buys an annuity",
+  "time": 131.89,
+  "match": 1.0,
+  "heard": "buys an annuity"
+ },
+ {
+  "phrase": "interest rates are higher",
+  "time": 134.57,
+  "match": 1.0,
+  "heard": "interest rates are higher"
+ },
+ {
+  "phrase": "sixty one per cent",
+  "time": 142.05,
+  "match": 1.0,
+  "heard": "sixty one per cent"
+ },
+ {
+  "phrase": "nine hundred and eighty three",
+  "time": 146.13,
+  "match": 1.0,
+  "heard": "nine hundred and eighty three"
+ },
+ {
+  "phrase": "almost as much",
+  "time": 149.97,
+  "match": 1.0,
+  "heard": "almost as much"
+ },
+ {
+  "phrase": "six o two",
+  "time": 165.44,
+  "match": 1.0,
+  "heard": "six o two"
+ },
+ {
+  "phrase": "seven hundred ninety four",
+  "time": 168.0,
+  "match": 1.0,
+  "heard": "seven hundred ninety four"
+ },
+ {
+  "phrase": "seven six five",
+  "time": 177.52,
+  "match": 1.0,
+  "heard": "seven six five"
+ },
+ {
+  "phrase": "seven hundred and seventy four",
+  "time": 180.68,
+  "match": 1.0,
+  "heard": "seven hundred and seventy four"
+ },
+ {
+  "phrase": "two point two eight",
+  "time": 184.76,
+  "match": 1.0,
+  "heard": "two point two eight"
+ },
+ {
+  "phrase": "biggest gap",
+  "time": 187.72,
+  "match": 1.0,
+  "heard": "biggest gap"
+ },
+ {
+  "phrase": "seven eight seven",
+  "time": 197.75,
+  "match": 1.0,
+  "heard": "seven eight seven"
+ },
+ {
+  "phrase": "two tickets one",
+  "time": 193.55,
+  "match": 1.0,
+  "heard": "two tickets one"
+ },
+ {
+  "phrase": "seven eight seven",
+  "time": 197.75,
+  "match": 1.0,
+  "heard": "seven eight seven"
+ },
+ {
+  "phrase": "four hundred ten point",
+  "time": 201.79,
+  "match": 1.0,
+  "heard": "four hundred ten point"
+ },
+ {
+  "phrase": "christmas eve",
+  "time": 208.35,
+  "match": 1.0,
+  "heard": "christmas eve"
+ },
+ {
+  "phrase": "eight one seven",
+  "time": 213.96,
+  "match": 1.0,
+  "heard": "eight one seven"
+ },
+ {
+  "phrase": "eight hundred and thirty four",
+  "time": 217.47,
+  "match": 1.0,
+  "heard": "eight hundred and thirty four"
+ },
+ {
+  "phrase": "two point o four",
+  "time": 226.37,
+  "match": 1.0,
+  "heard": "two point o four"
+ },
+ {
+  "phrase": "nine hundred ninety seven",
+  "time": 230.49,
+  "match": 1.0,
+  "heard": "nine hundred ninety seven"
+ },
+ {
+  "phrase": "withholds twenty four",
+  "time": 234.41,
+  "match": 1.0,
+  "heard": "withholds twenty four"
+ },
+ {
+  "phrase": "seven hundred fifty eight",
+  "time": 238.05,
+  "match": 1.0,
+  "heard": "seven hundred fifty eight"
+ },
+ {
+  "phrase": "final tax bill",
+  "time": 240.45,
+  "match": 1.0,
+  "heard": "final tax bill"
+ },
+ {
+  "phrase": "add up all ten",
+  "time": 241.47,
+  "match": 1.0,
+  "heard": "add up all ten"
+ },
+ {
+  "phrase": "sixteen point one",
+  "time": 244.15,
+  "match": 1.0,
+  "heard": "sixteen point one"
+ },
+ {
+  "phrase": "eight point two billion",
+  "time": 248.43,
+  "match": 1.0,
+  "heard": "eight point two billion"
+ },
+ {
+  "phrase": "roughly half",
+  "time": 249.79,
+  "match": 1.0,
+  "heard": "roughly half"
+ },
+ {
+  "phrase": "rank them by cash",
+  "time": 251.55,
+  "match": 1.0,
+  "heard": "rank them by cash"
+ },
+ {
+  "phrase": "three way split jumps",
+  "time": 255.55,
+  "match": 1.0,
+  "heard": "three way split jumps"
+ },
+ {
+  "phrase": "south carolina climbs",
+  "time": 258.51,
+  "match": 1.0,
+  "heard": "south carolina climbs"
+ },
+ {
+  "phrase": "falls to number eight",
+  "time": 265.35,
+  "match": 1.0,
+  "heard": "falls to number eight"
+ },
+ {
+  "phrase": "biggest jackpot of",
+  "time": 267.15,
+  "match": 1.0,
+  "heard": "biggest jackpot of"
+ },
+ {
+  "phrase": "number fifteen of",
+  "time": 274.48,
+  "match": 1.0,
+  "heard": "number fifteen of"
+ },
+ {
+  "phrase": "on december thirtieth",
+  "time": 276.64,
+  "match": 1.0,
+  "heard": "on december thirtieth"
+ },
+ {
+  "phrase": "forty six million",
+  "time": 281.56,
+  "match": 1.0,
+  "heard": "forty six million"
+ },
+ {
+  "phrase": "sixty one point three",
+  "time": 284.72,
+  "match": 1.0,
+  "heard": "sixty one point three"
+ },
+ {
+  "phrase": "fed raised interest",
+  "time": 286.96,
+  "match": 1.0,
+  "heard": "fed raised interest"
+ },
+ {
+  "phrase": "when rates go up",
+  "time": 289.66,
+  "match": 1.0,
+  "heard": "when rates go up"
+ },
+ {
+  "phrase": "is a promise",
+  "time": 295.94,
+  "match": 1.0,
+  "heard": "is a promise"
+ },
+ {
+  "phrase": "the cash is the prize",
+  "time": 297.1,
+  "match": 1.0,
+  "heard": "the cash is the prize"
+ },
+ {
+  "phrase": "lump sum or",
+  "time": 299.26,
+  "match": 1.0,
+  "heard": "lump sum or"
+ },
+ {
+  "phrase": "tell us in",
+  "time": 302.75,
+  "match": 1.0,
+  "heard": "tell us in"
+ },
+ {
+  "phrase": "follow the money",
+  "time": 304.06,
+  "match": 1.0,
+  "heard": "follow the money"
+ },
+ {
+  "phrase": "subscribe for a new",
+  "time": 305.22,
+  "match": 1.0,
+  "heard": "subscribe for a new"
+ },
+ {
+  "phrase": "next tuesday the",
+  "time": 308.94,
+  "match": 1.0,
+  "heard": "next tuesday the"
+ },
+ {
+  "phrase": "not advice",
+  "time": 314.06,
+  "match": 1.0,
+  "heard": "not advice"
+ },
+ {
+  "phrase": "odds are terrible",
+  "time": 315.34,
+  "match": 1.0,
+  "heard": "odds are terrible"
+ }
+]
