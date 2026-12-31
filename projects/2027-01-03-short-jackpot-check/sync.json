@@ -1,0 +1,98 @@
+[
+ {
+  "phrase": "number two",
+  "time": 0.0,
+  "match": 1.0,
+  "heard": "number two"
+ },
+ {
+  "phrase": "christmas eve",
+  "time": 1.91,
+  "match": 1.0,
+  "heard": "christmas eve"
+ },
+ {
+  "phrase": "sold in arkansas",
+  "time": 5.36,
+  "match": 1.0,
+  "heard": "sold in arkansas"
+ },
+ {
+  "phrase": "one point eight one seven billion",
+  "time": 6.8,
+  "match": 1.0,
+  "heard": "one point eight one seven billion"
+ },
+ {
+  "phrase": "cash value eight hundred",
+  "time": 9.92,
+  "match": 1.0,
+  "heard": "cash value eight hundred"
+ },
+ {
+  "phrase": "and number one",
+  "time": 13.84,
+  "match": 1.0,
+  "heard": "and number one"
+ },
+ {
+  "phrase": "november twenty twenty two",
+  "time": 16.16,
+  "match": 1.0,
+  "heard": "november twenty twenty two"
+ },
+ {
+  "phrase": "the ticket from california",
+  "time": 18.0,
+  "match": 1.0,
+  "heard": "the ticket from california"
+ },
+ {
+  "phrase": "two point oh four billion",
+  "time": 19.94,
+  "match": 0.8,
+  "heard": "two point o four billion"
+ },
+ {
+  "phrase": "the cash value was nine hundred",
+  "time": 22.82,
+  "match": 1.0,
+  "heard": "the cash value was nine hundred"
+ },
+ {
+  "phrase": "ninety seven point six million",
+  "time": 24.74,
+  "match": 1.0,
+  "heard": "ninety seven point six million"
+ },
+ {
+  "phrase": "the irs then withholds",
+  "time": 26.86,
+  "match": 0.75,
+  "heard": "the iross then withholds"
+ },
+ {
+  "phrase": "withholds twenty four",
+  "time": 27.98,
+  "match": 1.0,
+  "heard": "withholds twenty four"
+ },
+ {
+  "phrase": "that leaves about",
+  "time": 30.7,
+  "match": 1.0,
+  "heard": "that leaves about"
+ },
+ {
+  "phrase": "about seven hundred",
+  "time": 31.3,
+  "match": 1.0,
+  "heard": "about seven hundred"
+ },
+ {
+  "phrase": "before the final tax bill",
+  "time": 33.5,
+  "match": 1.0,
+  "heard": "before the final tax bill"
+ }
+]
