@@ -1,0 +1,392 @@
+[
+ {
+  "phrase": "twelve months of price",
+  "time": 1.94,
+  "match": 1.0,
+  "heard": "twelve months of price"
+ },
+ {
+  "phrase": "three point seven per",
+  "time": 8.26,
+  "match": 1.0,
+  "heard": "three point seven per"
+ },
+ {
+  "phrase": "normal looking year",
+  "time": 10.14,
+  "match": 1.0,
+  "heard": "normal looking year"
+ },
+ {
+  "phrase": "ten prices ran far",
+  "time": 12.46,
+  "match": 1.0,
+  "heard": "ten prices ran far"
+ },
+ {
+  "phrase": "fifty one point nine per",
+  "time": 16.89,
+  "match": 1.0,
+  "heard": "fifty one point nine per"
+ },
+ {
+  "phrase": "and it isn't gas",
+  "time": 19.01,
+  "match": 1.0,
+  "heard": "and it isn't gas"
+ },
+ {
+  "phrase": "these are the ten prices",
+  "time": 23.49,
+  "match": 1.0,
+  "heard": "these are the ten prices"
+ },
+ {
+  "phrase": "bureau of labor statistics",
+  "time": 32.14,
+  "match": 1.0,
+  "heard": "bureau of labor statistics"
+ },
+ {
+  "phrase": "november twenty twenty five",
+  "time": 34.74,
+  "match": 1.0,
+  "heard": "november twenty twenty five"
+ },
+ {
+  "phrase": "we left out",
+  "time": 38.38,
+  "match": 1.0,
+  "heard": "we left out"
+ },
+ {
+  "phrase": "two point nine per",
+  "time": 47.9,
+  "match": 1.0,
+  "heard": "two point nine per"
+ },
+ {
+  "phrase": "every item on this list",
+  "time": 51.12,
+  "match": 1.0,
+  "heard": "every item on this list"
+ },
+ {
+  "phrase": "up twelve point one",
+  "time": 59.27,
+  "match": 1.0,
+  "heard": "up twelve point one"
+ },
+ {
+  "phrase": "about three times",
+  "time": 63.67,
+  "match": 1.0,
+  "heard": "about three times"
+ },
+ {
+  "phrase": "up twelve point five",
+  "time": 68.54,
+  "match": 1.0,
+  "heard": "up twelve point five"
+ },
+ {
+  "phrase": "about an eighth",
+  "time": 72.38,
+  "match": 1.0,
+  "heard": "about an eighth"
+ },
+ {
+  "phrase": "thirteen point three",
+  "time": 79.5,
+  "match": 1.0,
+  "heard": "thirteen point three"
+ },
+ {
+  "phrase": "up sixteen point five",
+  "time": 91.74,
+  "match": 1.0,
+  "heard": "up sixteen point five"
+ },
+ {
+  "phrase": "the bus the train",
+  "time": 88.34,
+  "match": 1.0,
+  "heard": "the bus the train"
+ },
+ {
+  "phrase": "more than four times",
+  "time": 95.18,
+  "match": 1.0,
+  "heard": "more than four times"
+ },
+ {
+  "phrase": "up nineteen point two",
+  "time": 100.78,
+  "match": 1.0,
+  "heard": "up nineteen point two"
+ },
+ {
+  "phrase": "almost a fifth",
+  "time": 104.74,
+  "match": 1.0,
+  "heard": "almost a fifth"
+ },
+ {
+  "phrase": "up twenty two point two",
+  "time": 108.5,
+  "match": 1.0,
+  "heard": "up twenty two point two"
+ },
+ {
+  "phrase": "gas fell eleven",
+  "time": 113.22,
+  "match": 1.0,
+  "heard": "gas fell eleven"
+ },
+ {
+  "phrase": "by christmas eve",
+  "time": 115.65,
+  "match": 1.0,
+  "heard": "by christmas eve"
+ },
+ {
+  "phrase": "thirty five cents",
+  "time": 120.29,
+  "match": 1.0,
+  "heard": "thirty five cents"
+ },
+ {
+  "phrase": "fifty cents more",
+  "time": 122.29,
+  "match": 1.0,
+  "heard": "fifty cents more"
+ },
+ {
+  "phrase": "three eighty four",
+  "time": 127.49,
+  "match": 1.0,
+  "heard": "three eighty four"
+ },
+ {
+  "phrase": "twelve cents short",
+  "time": 128.69,
+  "match": 1.0,
+  "heard": "twelve cents short"
+ },
+ {
+  "phrase": "up twenty four per",
+  "time": 141.63,
+  "match": 1.0,
+  "heard": "up twenty four per"
+ },
+ {
+  "phrase": "only grocery item",
+  "time": 143.71,
+  "match": 1.0,
+  "heard": "only grocery item"
+ },
+ {
+  "phrase": "food at home",
+  "time": 146.03,
+  "match": 1.0,
+  "heard": "food at home"
+ },
+ {
+  "phrase": "eleven point seven",
+  "time": 151.48,
+  "match": 1.0,
+  "heard": "eleven point seven"
+ },
+ {
+  "phrase": "up twenty five point four",
+  "time": 156.2,
+  "match": 1.0,
+  "heard": "up twenty five point four"
+ },
+ {
+  "phrase": "almost seven times",
+  "time": 159.64,
+  "match": 1.0,
+  "heard": "almost seven times"
+ },
+ {
+  "phrase": "before the top two",
+  "time": 162.6,
+  "match": 1.0,
+  "heard": "before the top two"
+ },
+ {
+  "phrase": "remember eggs",
+  "time": 165.07,
+  "match": 1.0,
+  "heard": "remember eggs"
+ },
+ {
+  "phrase": "down eleven point eight",
+  "time": 172.43,
+  "match": 1.0,
+  "heard": "down eleven point eight"
+ },
+ {
+  "phrase": "phones calculators",
+  "time": 174.75,
+  "match": 1.0,
+  "heard": "phones calculators"
+ },
+ {
+  "phrase": "health insurance down",
+  "time": 179.23,
+  "match": 1.0,
+  "heard": "health insurance down"
+ },
+ {
+  "phrase": "butter down",
+  "time": 181.75,
+  "match": 1.0,
+  "heard": "butter down"
+ },
+ {
+  "phrase": "used cars down",
+  "time": 184.31,
+  "match": 1.0,
+  "heard": "used cars down"
+ },
+ {
+  "phrase": "prescription drugs down",
+  "time": 186.99,
+  "match": 1.0,
+  "heard": "prescription drugs down"
+ },
+ {
+  "phrase": "so plenty of prices",
+  "time": 189.87,
+  "match": 1.0,
+  "heard": "so plenty of prices"
+ },
+ {
+  "phrase": "twenty nine point seven",
+  "time": 197.91,
+  "match": 1.0,
+  "heard": "twenty nine point seven"
+ },
+ {
+  "phrase": "about eight times",
+  "time": 202.71,
+  "match": 1.0,
+  "heard": "about eight times"
+ },
+ {
+  "phrase": "three hundred dollars",
+  "time": 206.59,
+  "match": 1.0,
+  "heard": "three hundred dollars"
+ },
+ {
+  "phrase": "three hundred and ninety",
+  "time": 208.39,
+  "match": 1.0,
+  "heard": "three hundred and ninety"
+ },
+ {
+  "phrase": "that's an illustration",
+  "time": 209.83,
+  "match": 1.0,
+  "heard": "that's an illustration"
+ },
+ {
+  "phrase": "and number one",
+  "time": 212.91,
+  "match": 1.0,
+  "heard": "and number one"
+ },
+ {
+  "phrase": "up fifty one point nine",
+  "time": 219.72,
+  "match": 1.0,
+  "heard": "up fifty one point nine"
+ },
+ {
+  "phrase": "fuel oil the heating",
+  "time": 214.43,
+  "match": 1.0,
+  "heard": "fuel oil the heating"
+ },
+ {
+  "phrase": "heating oil many",
+  "time": 215.83,
+  "match": 1.0,
+  "heard": "heating oil many"
+ },
+ {
+  "phrase": "about fourteen times",
+  "time": 223.48,
+  "match": 1.0,
+  "heard": "about fourteen times"
+ },
+ {
+  "phrase": "electricity the other",
+  "time": 226.76,
+  "match": 1.0,
+  "heard": "electricity the other"
+ },
+ {
+  "phrase": "a quick recap",
+  "time": 231.56,
+  "match": 1.0,
+  "heard": "a quick recap"
+ },
+ {
+  "phrase": "energy as a group",
+  "time": 238.07,
+  "match": 1.0,
+  "heard": "energy as a group"
+ },
+ {
+  "phrase": "shelter three point",
+  "time": 241.59,
+  "match": 1.0,
+  "heard": "shelter three point"
+ },
+ {
+  "phrase": "rent three",
+  "time": 243.79,
+  "match": 1.0,
+  "heard": "rent three"
+ },
+ {
+  "phrase": "the average was three",
+  "time": 245.35,
+  "match": 1.0,
+  "heard": "the average was three"
+ },
+ {
+  "phrase": "which price hurt you",
+  "time": 249.67,
+  "match": 1.0,
+  "heard": "which price hurt you"
+ },
+ {
+  "phrase": "tell us in the",
+  "time": 252.63,
+  "match": 1.0,
+  "heard": "tell us in the"
+ },
+ {
+  "phrase": "follow the money",
+  "time": 253.95,
+  "match": 1.0,
+  "heard": "follow the money"
+ },
+ {
+  "phrase": "subscribe for a new",
+  "time": 255.11,
+  "match": 1.0,
+  "heard": "subscribe for a new"
+ },
+ {
+  "phrase": "next saturday another",
+  "time": 258.75,
+  "match": 1.0,
+  "heard": "next saturday another"
+ }
+]

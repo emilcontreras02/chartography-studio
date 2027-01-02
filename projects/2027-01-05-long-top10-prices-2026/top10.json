@@ -1,0 +1,103 @@
+{
+ "title": [
+  "THE 10 PRICES THAT JUMPED THE MOST IN 2026",
+  "BLS consumer price index, Nov 2025 to Nov 2026"
+ ],
+ "source": "Source: BLS CPI-U Table 2, 12-month % change, Nov 2025 to Nov 2026 (not seasonally adjusted)",
+ "items": [
+  {
+   "rank": 10,
+   "name": "Dishes and flatware",
+   "short": "Dishes & flatware",
+   "group": "home",
+   "pct": 12.1,
+   "seg": 4,
+   "cue": "up twelve point one"
+  },
+  {
+   "rank": 9,
+   "name": "Jewelry",
+   "short": "Jewelry",
+   "group": "home",
+   "pct": 12.5,
+   "seg": 5,
+   "cue": "up twelve point five"
+  },
+  {
+   "rank": 8,
+   "name": "Postage",
+   "short": "Postage",
+   "group": "home",
+   "pct": 13.3,
+   "seg": 6,
+   "cue": "thirteen point three"
+  },
+  {
+   "rank": 7,
+   "name": "Local rides and transit",
+   "short": "Local rides & transit",
+   "group": "travel",
+   "pct": 16.5,
+   "seg": 8,
+   "cue": "up sixteen point five"
+  },
+  {
+   "rank": 6,
+   "name": "Newspapers and magazines",
+   "short": "News & magazines",
+   "group": "home",
+   "pct": 19.2,
+   "seg": 9,
+   "cue": "up nineteen point two"
+  },
+  {
+   "rank": 5,
+   "name": "Gasoline",
+   "short": "Gasoline",
+   "group": "energy",
+   "pct": 22.2,
+   "seg": 10,
+   "cue": "up twenty two point two"
+  },
+  {
+   "rank": 4,
+   "name": "Tomatoes",
+   "short": "Tomatoes",
+   "group": "food",
+   "pct": 24.0,
+   "seg": 13,
+   "cue": "up twenty four per"
+  },
+  {
+   "rank": 3,
+   "name": "Computer software & accessories",
+   "short": "Computer software",
+   "group": "tech",
+   "pct": 25.4,
+   "seg": 14,
+   "cue": "up twenty five point four"
+  },
+  {
+   "rank": 2,
+   "name": "Airline fares",
+   "short": "Airline fares",
+   "group": "travel",
+   "pct": 29.7,
+   "seg": 16,
+   "cue": "twenty nine point seven"
+  },
+  {
+   "rank": 1,
+   "name": "Fuel oil",
+   "short": "Fuel oil",
+   "group": "energy",
+   "pct": 51.9,
+   "seg": 17,
+   "cue": "up fifty one point nine"
+  }
+ ],
+ "cta": {
+  "question": "Which price hurt you the most in 2026?",
+  "next": "A new money story every Tuesday and Saturday"
+ }
+}
